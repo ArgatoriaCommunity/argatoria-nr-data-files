@@ -1,11 +1,11 @@
 Argatoria Wargame
 =================
 
-[![Latest release](https://img.shields.io/github/release/BSData/argatoria.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/releases/latest)
-[![Commits (since latest release)](https://img.shields.io/github/commits-since/BSData/argatoria/latest.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/releases)
-[![Open bugs](https://img.shields.io/github/issues/BSData/argatoria/bug.svg?style=flat-square&label=bugs)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
-[![Contributors](https://img.shields.io/github/contributors/BSData/argatoria.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/graphs/contributors)
-[![Commit activity the past year](https://img.shields.io/github/commit-activity/y/BSData/argatoria.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/pulse/monthly)
+[![Latest release](https://img.shields.io/github/release/ArgatoriaCommunity/argatoria-nr-data-files.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/releases/latest)
+[![Commits (since latest release)](https://img.shields.io/github/commits-since/ArgatoriaCommunity/argatoria-nr-data-files/latest.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/releases)
+[![Open bugs](https://img.shields.io/github/issues/ArgatoriaCommunity/argatoria-nr-data-files/bug.svg?style=flat-square&label=bugs)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+[![Contributors](https://img.shields.io/github/contributors/ArgatoriaCommunity/argatoria-nr-data-files.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/graphs/contributors)
+[![Commit activity the past year](https://img.shields.io/github/commit-activity/y/ArgatoriaCommunity/argatoria-nr-data-files.svg?style=flat-square)](https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/pulse/monthly)
 [![Chat on Discord](https://img.shields.io/discord/558412685981777922.svg?logo=discord&style=popout-square)](https://discord.com/channels/1085186335234600980/)
 
 ## Important ##
@@ -26,14 +26,12 @@ Try Argatoria Discord and drop us a line on International #chat channel, you won
 * [Spellcrow – Creators of Argatoria Wargame][Spellcrow]
 * [Spellcrow Community Group][Spellcrow Community Group]
 * [Argatoria Discord][Argatoria Discord]
-* [BattleScribe homepage][BattleScribe homepage]
-* [BattleScribe Data on Appspot][]
-* [Getting Started wiki][]
+* [NewRecruit Homepage][NewRecruit Homepage]
 
 [Spellcrow]: https://www.spellcrow.com/
 [Spellcrow Community Group]: https://www.facebook.com/groups/155087831991825/
 [Argatoria Discord]: https://discord.com/channels/1085186335234600980/
-[NewRecruit homepage]: https://www.newrecruit.eu
+[NewRecruit Homepage]: https://www.newrecruit.eu
 
 [Open Issue directly]: https://github.com/ArgatoriaCommunity/argatoria-nr-data-files/issues
 
