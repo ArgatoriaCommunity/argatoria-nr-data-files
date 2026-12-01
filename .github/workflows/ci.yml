@@ -1,15 +1,16 @@
 # This action continuously checks all pushes and Pull requests
 # for validity, integrity and bugs in datafiles.
-# For details, visit https://github.com/BSData/check-datafiles
+# Uses a vendored copy of the BSData/check-datafiles action,
+# see .github/actions/check-datafiles
 name: CI
 on: [ push, pull_request ]
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
 
-    - uses: BSData/check-datafiles@v1
+    - uses: ./.github/actions/check-datafiles
       id: check
 
     - uses: actions/upload-artifact@v4

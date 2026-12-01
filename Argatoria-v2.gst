@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="sys-151e-f433-5ee7-6686" name="Argatoria v 2.2" battleScribeVersion="2.03" revision="7" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="sys-151e-f433-5ee7-6686" name="Argatoria II" battleScribeVersion="2.03" revision="8" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="General" id="e196-2339-4bc0-2d4f" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
       <description>As long as General is on the battlefield, his army may use the army special rule and add General’s LD during Initiative Tests.</description>
@@ -208,7 +208,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
   </categoryEntries>
   <publications>
     <publication name="Argatoria 2nd Edition Rulebook (PDF)" id="30f0-6ecb-d1bf-eb3e" hidden="false" shortName="rulebook" publisherUrl="https://www.spellcrow.com/argatoria-2nd-edition-rulebook-pdf-english-p-1242.html" publisher="Argatoria 2nd Edition Rulebook (PDF) – English" publicationDate="2025-09-27"/>
-    <publication name="GitHub" id="7431-bb6f-32ed-bd7f" hidden="false" publisherUrl="https://github.com/BSData/argatoria"/>
+    <publication name="GitHub" id="7431-bb6f-32ed-bd7f" hidden="false" publisherUrl="https://github.com/ArgatoriaCommunity/argatoria-nr-data-files"/>
   </publications>
   <costTypes>
     <costType name="Points" id="78f2-651d-2f2e-98bf" defaultCostLimit="750"/>

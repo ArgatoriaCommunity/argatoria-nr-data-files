@@ -1,12 +1,15 @@
-# This workflow adds the necessary assets to every release
-# For more details, visit https://github.com/BSData/publish-catpkg
+# This workflow adds the necessary assets to every release.
+# Uses a vendored copy of the BSData/publish-catpkg action,
+# see .github/actions/publish-catpkg
 name: Publish catpkg
 on:
   release:
     types: [ published, edited ]
+permissions:
+  contents: write
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
-    - uses: BSData/publish-catpkg@v1
+    - uses: actions/checkout@v4
+    - uses: ./.github/actions/publish-catpkg

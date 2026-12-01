@@ -1,0 +1,421 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://raw.githubusercontent.com/ArgatoriaCommunity/argatoria-nr-data-files/main/.github/actions/publish-catpkg/schemas/catpkg.schema.json",
+    "title": "CatPkg Gallery API schema.",
+    "description": "Schema for an index of either repository source (aka gallery) or repository itself.",
+    "oneOf": [
+        {
+            "$ref": "#/definitions/repositorySource"
+        },
+        {
+            "$ref": "#/definitions/repository"
+        }
+    ],
+    "definitions": {
+        "$schema": {
+            "type": "string",
+            "default": "https://raw.githubusercontent.com/ArgatoriaCommunity/argatoria-nr-data-files/main/.github/actions/publish-catpkg/schemas/catpkg.schema.json"
+        },
+        "repositorySource": {
+            "type": "object",
+            "title": "BSData repository metadata and index schema",
+            "required": [
+                "name",
+                "repositorySourceUrl"
+            ],
+            "additionalProperties": false,
+            "properties": {
+                "$schema": {
+                    "$ref": "#/definitions/$schema"
+                },
+                "name": {
+                    "type": "string",
+                    "description": "Short name/title for repository source.",
+                    "minLength": 1,
+                    "examples": [
+                        "BattleScribe Data"
+                    ]
+                },
+                "description": {
+                    "type": "string",
+                    "title": "Repository source description",
+                    "description": "Repository source description.",
+                    "examples": [
+                        "Community created data repositories for BattleScribe"
+                    ]
+                },
+                "battleScribeVersion": {
+                    "$ref": "#/definitions/battleScribeVersion"
+                },
+                "repositorySourceUrl": {
+                    "$ref": "#/definitions/repositorySourceUrl"
+                },
+                "repositorySourceGzipUrl": {
+                    "$ref": "#/definitions/repositorySourceGzipUrl"
+                },
+                "websiteUrl": {
+                    "$ref": "#/definitions/websiteUrl"
+                },
+                "githubUrl": {
+                    "$ref": "#/definitions/githubUrl"
+                },
+                "discordUrl": {
+                    "$ref": "#/definitions/discordUrl"
+                },
+                "feedUrl": {
+                    "$ref": "#/definitions/feedUrl"
+                },
+                "twitterUrl": {
+                    "$ref": "#/definitions/twitterUrl"
+                },
+                "facebookUrl": {
+                    "$ref": "#/definitions/facebookUrl"
+                },
+                "repositories": {
+                    "type": "array",
+                    "description": "List of repositories in this source.",
+                    "items": {
+                        "$ref": "#/definitions/repository"
+                    }
+                }
+            }
+        },
+        "repository": {
+            "type": "object",
+            "title": "BSData repository metadata and index schema",
+            "required": [
+                "name",
+                "repositoryUrl"
+            ],
+            "additionalProperties": false,
+            "properties": {
+                "$schema": {
+                    "$ref": "#/definitions/$schema"
+                },
+                "name": {
+                    "type": "string",
+                    "description": "Short identifier-like name, used in URLs etc., no spaces allowed. Most often not visible to users.",
+                    "examples": [
+                        "wh40k",
+                        "the-9th-age"
+                    ],
+                    "pattern": "^[\\S]+$"
+                },
+                "description": {
+                    "type": "string",
+                    "title": "Repository display name (pretty)",
+                    "description": "Full name of the repository, displayed for users in the UI elements.",
+                    "examples": [
+                        "Warhammer 40,000",
+                        "The 9th Age"
+                    ]
+                },
+                "battleScribeVersion": {
+                    "$ref": "#/definitions/battleScribeVersion"
+                },
+                "version": {
+                    "$ref": "#/definitions/version"
+                },
+                "lastUpdated": {
+                    "$ref": "#/definitions/lastUpdated"
+                },
+                "lastUpdateDescription": {
+                    "$ref": "#/definitions/lastUpdateDescription"
+                },
+                "indexUrl": {
+                    "$ref": "#/definitions/indexUrl"
+                },
+                "repositoryUrl": {
+                    "$ref": "#/definitions/repositoryUrl"
+                },
+                "repositoryGzipUrl": {
+                    "$ref": "#/definitions/repositoryGzipUrl"
+                },
+                "repositoryBsrUrl": {
+                    "$ref": "#/definitions/repositoryBsrUrl"
+                },
+                "githubUrl": {
+                    "$ref": "#/definitions/githubUrl"
+                },
+                "feedUrl": {
+                    "$ref": "#/definitions/feedUrl"
+                },
+                "bugTrackerUrl": {
+                    "$ref": "#/definitions/bugTrackerUrl"
+                },
+                "reportBugUrl": {
+                    "$ref": "#/definitions/reportBugUrl"
+                },
+                "archived": {
+                    "$ref": "#/definitions/archived"
+                },
+                "repositoryFiles": {
+                    "type": "array",
+                    "description": "List of datafiles.",
+                    "items": {
+                        "$ref": "#/definitions/file"
+                    }
+                }
+            }
+        },
+        "version": {
+            "type": "string",
+            "description": "Repository release's semantic version (plus optional leading 'v'), often a tag of the release.",
+            "default": "v1.0.0",
+            "examples": [
+                "v1.0.0"
+            ],
+            "$comment": "The pattern below is a regex taken from https://semver.org/#is-there-a-suggested-regular-expression-regex-to-check-a-semver-string",
+            "pattern": "^v?(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\\+([0-9a-zA-Z-]+(?:\\.[0-9a-zA-Z-]+)*))?$"
+        },
+        "battleScribeVersion": {
+            "type": "string",
+            "description": "Opaque string representing minimum BattleScribe(tm) version that can read this format, theoretically alphanumeric-comparable.",
+            "default": "2.02",
+            "examples": [
+                "2.02"
+            ],
+            "minLength": 1
+        },
+        "lastUpdated": {
+            "type": "string",
+            "description": "Timestamp of the latest update (latest release).",
+            "format": "date-time",
+            "examples": [
+                "2018-02-13T03:35:26.000Z"
+            ]
+        },
+        "lastUpdateDescription": {
+            "type": "string",
+            "description": "Displayable description of the latest update, commonly release title.",
+            "examples": [
+                "Initial release"
+            ]
+        },
+        "indexUrl": {
+            "type": "string",
+            "description": "URL of 'index.bsi' used as a fallback when GET of 'repositoryUrl' failed.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos/test-data/index.bsi"
+            ]
+        },
+        "repositoryUrl": {
+            "type": "string",
+            "description": "URL of repository's 'catpkg.json'.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos/test-data"
+            ]
+        },
+        "repositoryGzipUrl": {
+            "type": "string",
+            "description": "URL of repository's 'catpkg.json.gz' which is just a compressed 'catpkg.json'",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos/test-data.gz"
+            ]
+        },
+        "repositoryBsrUrl": {
+            "type": "string",
+            "description": "URL of repository's '.bsr' file which is a ZIP archive of datafiles.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos/test-data.bsr"
+            ]
+        },
+        "repositorySourceUrl": {
+            "type": "string",
+            "description": "URL of repository source's 'gallery-catpkg.json'.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos"
+            ]
+        },
+        "repositorySourceGzipUrl": {
+            "type": "string",
+            "description": "URL of repository source's 'gallery-catpkg.json.gz' which is just a compressed 'gallery-catpkg.json'.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos.gz"
+            ]
+        },
+        "websiteUrl": {
+            "type": "string",
+            "description": "URL of website for the repository source.",
+            "format": "uri",
+            "examples": [
+                "https://battlescribedata.appspot.com"
+            ]
+        },
+        "githubUrl": {
+            "type": "string",
+            "description": "GitHub URL where the attributed element (repository or file) is hosted.",
+            "format": "uri",
+            "examples": [
+                "https://github.com/BSData/test-data",
+                "https://github.com/BSData/ronin/blob/master/Ronin.gst"
+            ]
+        },
+        "discordUrl": {
+            "type": "string",
+            "description": "Discord invitation URL of the owner community.",
+            "format": "uri",
+            "examples": [
+                "https://github.com/BSData/test-data",
+                "https://github.com/BSData/ronin/blob/master/Ronin.gst"
+            ]
+        },
+        "twitterUrl": {
+            "type": "string",
+            "description": "Twitter URL of the owner account.",
+            "format": "uri",
+            "examples": [
+                "https://github.com/BSData/test-data",
+                "https://github.com/BSData/ronin/blob/master/Ronin.gst"
+            ]
+        },
+        "facebookUrl": {
+            "type": "string",
+            "description": "Facebook URL of the owner page.",
+            "format": "uri",
+            "examples": [
+                "https://github.com/BSData/test-data",
+                "https://github.com/BSData/ronin/blob/master/Ronin.gst"
+            ]
+        },
+        "feedUrl": {
+            "type": "string",
+            "description": "URL of Atom feed with latest releases.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/repos/feeds/test-data.atom"
+            ]
+        },
+        "bugTrackerUrl": {
+            "type": "string",
+            "description": "URL of bug tracker for the repository.",
+            "format": "uri",
+            "examples": [
+                "https://github.com/BSData/test-data/issues"
+            ]
+        },
+        "reportBugUrl": {
+            "type": "string",
+            "description": "URL for reporting bugs in this repository's datafiles.",
+            "format": "uri",
+            "examples": [
+                "http://battlescribedata.appspot.com/#/repo/test-data"
+            ]
+        },
+        "archived": {
+            "type": "boolean",
+            "description": "Whether the repository on GitHub was archived and is no longer maintained."
+        },
+        "sha256": {
+            "type": "string",
+            "description": "SHA256 hash string.",
+            "pattern": "^[A-F0-9]{64}$",
+            "examples": [
+                "9AB6D2AD3EDD8C7315D567E69F2750356C825447274C245782EF44E6C10AA324"
+            ]
+        },
+        "file": {
+            "type": "object",
+            "description": "Repository file description",
+            "required": [
+                "id",
+                "type",
+                "revision",
+                "fileUrl"
+            ],
+            "properties": {
+                "id": {
+                    "type": "string",
+                    "description": "Datafile identifier ('id' attribute).",
+                    "examples": [
+                        "3eb6-1682-4a4c-ece0"
+                    ]
+                },
+                "name": {
+                    "type": "string",
+                    "description": "Datafile name ('name' attribute).",
+                    "examples": [
+                        "Test Data"
+                    ]
+                },
+                "type": {
+                    "enum": [
+                        "gamesystem",
+                        "catalogue",
+                        "roster"
+                    ],
+                    "description": "Type of described file",
+                    "default": "catalogue"
+                },
+                "revision": {
+                    "type": "integer",
+                    "description": "Revision number in the form of a non-negative integer.",
+                    "default": 1
+                },
+                "battleScribeVersion": {
+                    "$ref": "#/definitions/battleScribeVersion"
+                },
+                "fileUrl": {
+                    "type": "string",
+                    "description": "URL of the datafile.",
+                    "format": "uri",
+                    "examples": [
+                        "http://battlescribedata.appspot.com/repos/ronin/Ronin.gstz"
+                    ]
+                },
+                "githubUrl": {
+                    "$ref": "#/definitions/githubUrl"
+                },
+                "bugTrackerUrl": {
+                    "$ref": "#/definitions/bugTrackerUrl"
+                },
+                "reportBugUrl": {
+                    "$ref": "#/definitions/reportBugUrl"
+                },
+                "authorName": {
+                    "type": [
+                        "string",
+                        "null"
+                    ],
+                    "description": "Display name of the datafile author",
+                    "examples": [
+                        "BSData developers"
+                    ]
+                },
+                "authorContact": {
+                    "type": [
+                        "string",
+                        "null"
+                    ],
+                    "description": "Some kind of contact detail, e.g. Twitter handle, chatroom username, email",
+                    "examples": [
+                        "@bsdata"
+                    ]
+                },
+                "authorUrl": {
+                    "type": [
+                        "string",
+                        "null"
+                    ],
+                    "description": "URL of datafile author's website.",
+                    "format": "uri",
+                    "examples": [
+                        "https://github.com/BSData"
+                    ]
+                },
+                "sourceSha256": {
+                    "$ref": "#/definitions/sha256",
+                    "title": "File contents hash.",
+                    "description": "SHA256 hash of the uncompressed file content."
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}
