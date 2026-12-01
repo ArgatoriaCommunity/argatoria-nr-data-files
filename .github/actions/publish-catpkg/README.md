@@ -18,7 +18,7 @@ jobs:
   publish-catpkg:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: ./.github/actions/publish-catpkg
         with:
         # GitHub OAuth token to authorize API requests for upload of assets
