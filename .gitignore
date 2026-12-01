@@ -18,3 +18,10 @@
 
 # Don't ignore .yml for CI build definitions
 !*.yml
+
+# Don't ignore README images
+!/img
+!/img/*.png
+
+# Always ignore macOS metadata
+.DS_Store
