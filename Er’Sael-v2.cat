@@ -8,7 +8,7 @@
     <catalogueLink type="catalogue" name="Default Force Organization" id="3345-00d3-46a3-bb8d" targetId="9521-bb0a-af4b-497a"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Clanlord of Er’Sael" hidden="false" id="c160-3a65-6128-0e63" publicationId="30f0-6ecb-d1bf-eb3e" page="99" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Clanlord of Er’Sael" hidden="false" id="c160-3a65-6128-0e63" publicationId="37fe-5fde-92c8-655e" page="41" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="30"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -22,19 +22,19 @@
         <entryLink import="true" name="Artefacts" hidden="false" id="51b3-e6ef-2867-80d9" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
       <profiles>
-        <profile name="Clanlord of Er’Sael" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="376a-5fa9-33df-7867" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Clanlord of Er’Sael" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="376a-5fa9-33df-7867" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">2</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <rules>
-        <rule name="Arcane Knowledge" id="cc51-3249-ecec-c41b" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="98">
+        <rule name="Arcane Knowledge" id="cc51-3249-ecec-c41b" hidden="false" publicationId="37fe-5fde-92c8-655e" page="40">
           <description>Mages in the Er’Sael army may re-roll a failed Magic Test.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="4d2f-267c-7ed1-a80d" publicationId="30f0-6ecb-d1bf-eb3e" page="99" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="4d2f-267c-7ed1-a80d" publicationId="37fe-5fde-92c8-655e" page="41" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -48,7 +48,7 @@
         <entryLink import="true" name="Magic Banners" hidden="false" id="eb13-fb4f-3c7b-06ae" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Shadow" hidden="false" id="d3ea-d39d-b4b8-9ed4" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Champion of Shadow" hidden="false" id="d3ea-d39d-b4b8-9ed4" publicationId="37fe-5fde-92c8-655e" page="41">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -69,14 +69,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Shadow" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="27de-3142-37f1-0724" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Champion of Shadow" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="27de-3142-37f1-0724" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Roll a D6 if an enemy unit charged a unit and is within 20 cm of Champion of Shadow. A score of 3 or less means that each 6 the enemy unit obtains in the Wound Test will inflict 1 Wound upon it..</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Sael" hidden="false" id="dab3-85fa-de0b-6c11" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Champion of Sael" hidden="false" id="dab3-85fa-de0b-6c11" publicationId="37fe-5fde-92c8-655e" page="41">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -97,14 +97,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Sael" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="7bff-f79f-6a57-56f7" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Champion of Sael" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="7bff-f79f-6a57-56f7" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">At any point in the cycle, Champion of Sael attached to a unit of Fangs of Sael may roll a D6. A score of 3 or less means that the unit is allowed to use one chosen prayer. This ability is not treated as praying by any means.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Slaughter" hidden="false" id="a986-09ce-5299-16eb" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Champion of Slaughter" hidden="false" id="a986-09ce-5299-16eb" publicationId="37fe-5fde-92c8-655e" page="41">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -125,14 +125,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Slaughter" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c359-3e77-996c-4333" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Champion of Slaughter" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c359-3e77-996c-4333" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If Champion of Slaughter is attached to a friendly unit that inflicted Wounds upon the enemy unit, roll a D6. A score of 2 or less allows the friendly unit to immediately perform as many new attacks as the number of Wounds it inflicted upon the enemy. The new Wounds dealt this way do not generate further attacks.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Black Shepherd" hidden="false" id="8e1e-aa03-a71b-b5c8" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Black Shepherd" hidden="false" id="8e1e-aa03-a71b-b5c8" publicationId="37fe-5fde-92c8-655e" page="41">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -147,14 +147,14 @@
         <entryLink import="true" name="Magic items" hidden="false" id="778e-6832-616f-4d55" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="1"/>
       </entryLinks>
       <profiles>
-        <profile name="Black Shepherd" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2228-ae0c-adaf-362e" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Black Shepherd" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2228-ae0c-adaf-362e" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Black Shepherd attached to a friendly unit adds +3 attacks instead of +1 and the unit has LD 7 when praying.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Alchemist" hidden="false" id="f674-3563-cad6-e22d" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Alchemist" hidden="false" id="f674-3563-cad6-e22d" publicationId="37fe-5fde-92c8-655e" page="41">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -169,12 +169,12 @@
         <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="7c3d-6d90-9095-f172" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Elixir" id="7e11-63ad-78b3-2111" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <selectionEntryGroup name="Elixir" id="7e11-63ad-78b3-2111" hidden="false" publicationId="37fe-5fde-92c8-655e" page="41">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4d97-6b86-f903-b5dc" includeChildSelections="false"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Elixir of Audacity" hidden="false" id="9fa2-c891-9036-a502" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+            <selectionEntry type="upgrade" import="true" name="Elixir of Audacity" hidden="false" id="9fa2-c891-9036-a502" publicationId="37fe-5fde-92c8-655e" page="41">
               <costs>
                 <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="1"/>
                 <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -183,17 +183,17 @@
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="3d75-587d-6e5f-9d9e" includeChildSelections="true"/>
               </constraints>
               <rules>
-                <rule name="Elixir of Audacity" id="4c35-8d83-a279-2c62" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+                <rule name="Elixir of Audacity" id="4c35-8d83-a279-2c62" hidden="false" publicationId="37fe-5fde-92c8-655e" page="41">
                   <description>The opponent must re-roll both results obtained in the Activation Roll.</description>
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Elixir of Foresight" hidden="false" id="1bfd-6eef-383e-91d0" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+            <selectionEntry type="upgrade" import="true" name="Elixir of Foresight" hidden="false" id="1bfd-6eef-383e-91d0" publicationId="37fe-5fde-92c8-655e" page="41">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="3389-d4a9-0941-36f7" includeChildSelections="true"/>
               </constraints>
               <rules>
-                <rule name="Elixir of Foresight" id="9454-ce80-f739-7d7f" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+                <rule name="Elixir of Foresight" id="9454-ce80-f739-7d7f" hidden="false" publicationId="37fe-5fde-92c8-655e" page="41">
                   <description>General’s LD is increased to 5.</description>
                 </rule>
               </rules>
@@ -202,13 +202,13 @@
                 <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Elixir of Insolence" hidden="false" id="eb8f-e0fb-1406-49f9" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+            <selectionEntry type="upgrade" import="true" name="Elixir of Insolence" hidden="false" id="eb8f-e0fb-1406-49f9" publicationId="37fe-5fde-92c8-655e" page="41">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="277f-f181-0b12-f50e" includeChildSelections="true"/>
               </constraints>
               <rules>
-                <rule name="Elixir of Insolence" id="d4f5-81a8-dc47-1e95" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
-                  <description>Use this elixir after the successful order issued by the enemy General. The order must be re-rolled with a -1 modifier.</description>
+                <rule name="Elixir of Insolence" id="d4f5-81a8-dc47-1e95" hidden="false" publicationId="37fe-5fde-92c8-655e" page="41">
+                  <description>Use this elixir after the enemy General issued the successful order. The order must be re-rolled and its difficulty raises by 1.</description>
                 </rule>
               </rules>
               <costs>
@@ -220,13 +220,13 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Nerh" hidden="false" id="3a4f-96a5-cc69-40a2" publicationId="30f0-6ecb-d1bf-eb3e" page="98">
+    <selectionEntry type="unit" import="true" name="Nerh" hidden="false" id="3a4f-96a5-cc69-40a2" publicationId="37fe-5fde-92c8-655e" page="40">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="7d8e-532d-cbc9-c0da" targetId="4813-f768-c66b-e833" primary="true"/>
         <categoryLink name="Er’Sael" hidden="false" id="464d-e49a-f80a-d556" targetId="59da-0cc8-65e1-9196" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Black Orcs" hidden="false" id="d061-470f-e240-0659" publicationId="30f0-6ecb-d1bf-eb3e" page="98">
+        <selectionEntry type="model" import="true" name="Black Orcs" hidden="false" id="d061-470f-e240-0659" publicationId="37fe-5fde-92c8-655e" page="40">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -236,7 +236,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="97a8-2e21-d894-7119" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Black Orcs" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="7d5e-648c-cbe0-cc1b" publicationId="30f0-6ecb-d1bf-eb3e" page="98">
+            <profile name="Black Orcs" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="7d5e-648c-cbe0-cc1b" publicationId="37fe-5fde-92c8-655e" page="40">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -249,7 +249,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Nerh" hidden="true" id="3403-d8ad-84bf-e62b" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Nerh" hidden="true" id="3403-d8ad-84bf-e62b" publicationId="37fe-5fde-92c8-655e" page="40">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -284,13 +284,13 @@
         <infoLink name="Rage" id="c57b-7333-d166-a334" hidden="false" type="rule" targetId="128c-1b54-3d42-c529"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Monks of the Shadow Temple" hidden="false" id="3198-afbe-df39-92a4" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="unit" import="true" name="Monks of the Shadow Temple" hidden="false" id="3198-afbe-df39-92a4" publicationId="37fe-5fde-92c8-655e" page="41">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="db9f-fc5a-bfdb-d894" targetId="4813-f768-c66b-e833" primary="true"/>
         <categoryLink name="Er’Sael" hidden="false" id="0dff-a310-5c3d-f503" targetId="59da-0cc8-65e1-9196" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Monks of the Shadow Temple" hidden="false" id="d2a7-9ef3-b0ea-7803" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <selectionEntry type="model" import="true" name="Monks of the Shadow Temple" hidden="false" id="d2a7-9ef3-b0ea-7803" publicationId="37fe-5fde-92c8-655e" page="41">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="17"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -300,7 +300,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="7fca-4087-d3f7-8ed7" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Monks of the Shadow Temple" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="d2b0-86ee-47e1-ceba" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+            <profile name="Monks of the Shadow Temple" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="d2b0-86ee-47e1-ceba" publicationId="37fe-5fde-92c8-655e" page="41">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">5</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -313,7 +313,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Monks of the Shadow Temple" hidden="true" id="5b29-ba1b-8b9b-ad8f" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Monks of the Shadow Temple" hidden="true" id="5b29-ba1b-8b9b-ad8f" publicationId="37fe-5fde-92c8-655e" page="41">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -348,7 +348,7 @@
         <infoLink name="Master Ambush" id="238a-6504-85cf-2a7f" hidden="false" type="rule" targetId="1640-d67f-6d92-a6e6"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Larva of Nalharap" hidden="false" id="279b-b675-d7fc-7a65" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Larva of Nalharap" hidden="false" id="279b-b675-d7fc-7a65" publicationId="37fe-5fde-92c8-655e" page="41">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="62"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -358,7 +358,7 @@
         <categoryLink name="Er’Sael" hidden="false" id="7523-ecb6-bef9-3f21" targetId="59da-0cc8-65e1-9196" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Larva of Nalharap" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="c9fc-d7f4-bfef-8183" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Larva of Nalharap" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="c9fc-d7f4-bfef-8183" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -383,7 +383,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Prophet on Varanor" hidden="false" id="6e09-b6ea-c1da-086d" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="model" import="true" name="Prophet on Varanor" hidden="false" id="6e09-b6ea-c1da-086d" publicationId="37fe-5fde-92c8-655e" page="41">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="3d68-4214-ca7d-eda1" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Er’Sael" hidden="false" id="9bf6-f335-3c41-9156" targetId="59da-0cc8-65e1-9196" primary="false"/>
@@ -403,7 +403,7 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Prophet on Varanor" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="9afa-464a-b0dc-fd01" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <profile name="Prophet on Varanor" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="9afa-464a-b0dc-fd01" publicationId="37fe-5fde-92c8-655e" page="41">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -422,13 +422,13 @@
         <infoLink name="Monster" id="6365-285a-c0dd-9e72" hidden="false" type="rule" targetId="69b5-89b0-410a-8e8b"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Priests of Sael" hidden="false" id="1f7d-f07e-2b8b-3ae7" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+    <selectionEntry type="unit" import="true" name="Priests of Sael" hidden="false" id="1f7d-f07e-2b8b-3ae7" publicationId="37fe-5fde-92c8-655e" page="41">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="1be5-8978-61ab-d852" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Er’Sael" hidden="false" id="c37a-a43e-77de-6aec" targetId="59da-0cc8-65e1-9196" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Priests of Sael" hidden="false" id="47eb-5cd1-66cc-8db5" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+        <selectionEntry type="model" import="true" name="Priests of Sael" hidden="false" id="47eb-5cd1-66cc-8db5" publicationId="37fe-5fde-92c8-655e" page="41">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="18"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -438,7 +438,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="0308-555c-d1a4-ef35" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Priests of Sael" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="6b02-4af5-7d20-6b96" publicationId="30f0-6ecb-d1bf-eb3e" page="99">
+            <profile name="Priests of Sael" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="6b02-4af5-7d20-6b96" publicationId="37fe-5fde-92c8-655e" page="41">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">5</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -451,7 +451,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Priests of Sael" hidden="true" id="239d-d54a-5b57-b860" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Priests of Sael" hidden="true" id="239d-d54a-5b57-b860" publicationId="37fe-5fde-92c8-655e" page="41">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -486,7 +486,7 @@
         <infoLink name="Hammer Strike" id="ab16-f399-b393-fd37" hidden="false" type="rule" targetId="ae68-4a4b-e028-ccc9"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Gidrak" hidden="false" id="9b91-dfc0-b3c2-9eea" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+    <selectionEntry type="model" import="true" name="Gidrak" hidden="false" id="9b91-dfc0-b3c2-9eea" publicationId="37fe-5fde-92c8-655e" page="69">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="42"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -505,22 +505,22 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="a402-94db-ded3-9415" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Ting Chi Skull Mask" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="e561-973b-8667-679a" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Ting Chi Skull Mask" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="e561-973b-8667-679a" publicationId="37fe-5fde-92c8-655e" page="69">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If the Er’Sael army ties with an enemy during the Initiative Test, it gains a +1 bonus when re-rolling.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Priestly Sash" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="3716-fe09-faa5-e7eb" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Priestly Sash" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="3716-fe09-faa5-e7eb" publicationId="37fe-5fde-92c8-655e" page="69">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">Instead of moving normally, Gidrak may perform a special teleportation to join any friendly Priests of Sael unit on the battlefield. If the Priests of Sael unit with Gidrak attached becomes the target of an enemy spell or magic item, roll a D6. On a result of 4 or less, the spell or item is dispersed.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Storm Staff &amp; Ritual Scythe" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="24e8-261e-f974-4838" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Storm Staff &amp; Ritual Scythe" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="24e8-261e-f974-4838" publicationId="37fe-5fde-92c8-655e" page="69">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">When Gidrak is attached to a friendly unit, he grants it +4 attacks instead of +1. Additionally, no saves are permitted against the attacks of the unit with Gidrak attached.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Spell Thief" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="695a-5a1a-9ea3-4eb2" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Spell Thief" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="695a-5a1a-9ea3-4eb2" publicationId="37fe-5fde-92c8-655e" page="69">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">While within 30 cm of an enemy mage, Gidrak may cast that mage’s spells.</characteristic>
           </characteristics>

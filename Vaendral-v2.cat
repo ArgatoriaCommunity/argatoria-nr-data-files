@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="d73c-f332-202c-fade" name="Vaendral" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="d73c-f332-202c-fade" name="Vaendral" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="7" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Banners" id="f59a-6830-9b04-b553" targetId="e6d3-3757-73e4-6ec4"/>
     <catalogueLink type="catalogue" name="Spells" id="e80f-b52b-29b0-7920" targetId="9324-73b3-9935-4102"/>
@@ -9,9 +9,9 @@
     <catalogueLink type="catalogue" name="Default Force Organization" id="e076-e19e-cf7c-956e" targetId="9521-bb0a-af4b-497a"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Bloody Chieftain" hidden="false" id="3f3f-ecf9-b4c5-0a8e" publicationId="30f0-6ecb-d1bf-eb3e" page="89" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Bloody Chieftain" hidden="false" id="3f3f-ecf9-b4c5-0a8e" publicationId="37fe-5fde-92c8-655e" page="31" defaultAmount="1">
       <rules>
-        <rule name="Born Warriors" id="2754-90b9-bcab-0715" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="88">
+        <rule name="Born Warriors" id="2754-90b9-bcab-0715" hidden="false" publicationId="37fe-5fde-92c8-655e" page="30">
           <description>The Vaendral army may re-roll any score of 1 or 6 obtained during Activation Roll.</description>
         </rule>
       </rules>
@@ -20,7 +20,7 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
       </costs>
       <profiles>
-        <profile name="Bloody Chieftain" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="4701-e2e8-08c1-b85b" page="89" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Bloody Chieftain" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="4701-e2e8-08c1-b85b" page="31" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">2</characteristic>
           </characteristics>
@@ -32,10 +32,10 @@
         <categoryLink name="Vaendral" hidden="false" id="cd25-bf1b-f4d9-7975" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Artefacts" hidden="false" id="3195-5a1c-3520-2db5" type="selectionEntryGroup" targetId="6502-887c-b695-528f" page="69" publicationId="30f0-6ecb-d1bf-eb3e"/>
+        <entryLink import="true" name="Artefacts" hidden="false" id="3195-5a1c-3520-2db5" type="selectionEntryGroup" targetId="6502-887c-b695-528f" page="59" publicationId="30f0-6ecb-d1bf-eb3e"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="237a-e7d5-c5a0-4ce4" publicationId="30f0-6ecb-d1bf-eb3e" page="89" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="237a-e7d5-c5a0-4ce4" publicationId="37fe-5fde-92c8-655e" page="31" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -49,7 +49,7 @@
         <entryLink import="true" name="Magic Banners" hidden="false" id="b02c-6708-04a0-699b" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Blood" hidden="false" id="e0b8-7353-6d9e-521f" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="model" import="true" name="Champion of Blood" hidden="false" id="e0b8-7353-6d9e-521f" publicationId="37fe-5fde-92c8-655e" page="31">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -70,14 +70,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Blood" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="60ae-80d4-ec03-86f8" page="89" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Blood" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="60ae-80d4-ec03-86f8" page="31" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">At any point during the cycle, Champion of Blood may take a D6 test. A score of 3 or less means that all friendly units within 20 cm of Champion of Blood are granted +2 attacks to the pool if they do not have Bloodshed (This unit may re-roll all failed scores in the Wound Test). If they have Bloodshed, they are granted a +1 to S bonus instead. These bonuses last until the end of the cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Earth" hidden="false" id="1a97-ec3d-1d43-3e5b" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="model" import="true" name="Champion of Earth" hidden="false" id="1a97-ec3d-1d43-3e5b" publicationId="37fe-5fde-92c8-655e" page="31">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -98,14 +98,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Earth" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="10b8-b82f-5efd-427a" page="89" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Earth" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="10b8-b82f-5efd-427a" page="31" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Choose target enemy unit within 30 cm that is not engaged in combat and roll a D6. A score of 3 or less means the chosen unit can be moved by 10 cm in any direction, without turning.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Darkness" hidden="false" id="b459-abdd-ed04-00cb" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="model" import="true" name="Champion of Darkness" hidden="false" id="b459-abdd-ed04-00cb" publicationId="37fe-5fde-92c8-655e" page="31">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -126,14 +126,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Darkness" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="99f0-3886-d1fd-4880" page="89" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Darkness" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="99f0-3886-d1fd-4880" page="31" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
-            <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Darkness is attached to a friendly unit engaged in combat, he can roll a D6 each time the enemy unit loses its bases in this cycle. A score of 3 or less means the enemy unit must immediately take a Panic Test for as many bases as it lost in this cycle.</characteristic>
+            <characteristic name="Description" typeId="0061-13d8-7fda-179e">Once per cycle, when Champion of Darkness is attached to a friendly unit engaged in combat, he can roll a D6 when the enemy unit loses its bases in this cycle. A result of 3 or less means the enemy unit must immediately take a Panic Test for as many bases as it lost in this cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Priestess of Lust" hidden="false" id="766e-c25e-c5ae-1485" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="model" import="true" name="Priestess of Lust" hidden="false" id="766e-c25e-c5ae-1485" publicationId="37fe-5fde-92c8-655e" page="31">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -148,14 +148,14 @@
         <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="0e79-4282-80e5-e2f8" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Priestess of Lust" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="1c6c-036f-efb3-4a49" page="89" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Priestess of Lust" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="1c6c-036f-efb3-4a49" page="31" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">All friendly units within 10 cm of Priestess of Lust may re-roll a move range, or a failed Cold Blood Test.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Old Hag" hidden="false" id="a237-c50c-0a4f-bef9" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="model" import="true" name="Old Hag" hidden="false" id="a237-c50c-0a4f-bef9" publicationId="37fe-5fde-92c8-655e" page="31">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -170,7 +170,7 @@
         <entryLink import="true" name="Magic items" hidden="false" id="307a-55c1-61ef-de84" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Voutars" hidden="false" id="32f3-d1f3-4580-6e16" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="unit" import="true" name="Voutars" hidden="false" id="32f3-d1f3-4580-6e16" publicationId="37fe-5fde-92c8-655e" page="31">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="0b4b-2b8f-5f68-7e72" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Vaendral" hidden="false" id="c599-b8e1-16a8-afec" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
@@ -180,7 +180,7 @@
         <infoLink name="Brutal Trap" id="a218-d7f4-8348-fee5" hidden="false" type="rule" targetId="c61d-728a-3fbc-a3f5"/>
       </infoLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Voutars" hidden="false" id="2998-fab2-4ae9-3e9c" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+        <selectionEntry type="model" import="true" name="Voutars" hidden="false" id="2998-fab2-4ae9-3e9c" publicationId="37fe-5fde-92c8-655e" page="31">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="16"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -190,7 +190,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="f918-b3cf-ff5a-0815" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Voutars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="5d46-bd07-e2cf-9f94" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+            <profile name="Voutars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="5d46-bd07-e2cf-9f94" publicationId="37fe-5fde-92c8-655e" page="31">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -203,7 +203,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Voutars" hidden="true" id="658b-dd66-25ee-6506" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Voutars" hidden="true" id="658b-dd66-25ee-6506" publicationId="37fe-5fde-92c8-655e" page="31">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -234,13 +234,13 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="White Witches" hidden="false" id="5faa-6bd8-c95c-de60" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="unit" import="true" name="White Witches" hidden="false" id="5faa-6bd8-c95c-de60" publicationId="37fe-5fde-92c8-655e" page="31">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="b217-ba87-4f52-0cbb" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Vaendral" hidden="false" id="4ed2-272c-1418-074d" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="White Witches" hidden="false" id="1428-3f56-6813-ef2d" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+        <selectionEntry type="model" import="true" name="White Witches" hidden="false" id="1428-3f56-6813-ef2d" publicationId="37fe-5fde-92c8-655e" page="31">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -250,7 +250,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="23a7-61bb-413c-43e2" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="White Witches" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="c08f-1eb8-f19d-b8fd">
+            <profile name="White Witches" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="c08f-1eb8-f19d-b8fd" publicationId="37fe-5fde-92c8-655e" page="31">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">7</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -263,7 +263,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: White Witches" hidden="true" id="49b5-7315-e28c-1d1a" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: White Witches" hidden="true" id="49b5-7315-e28c-1d1a" publicationId="37fe-5fde-92c8-655e" page="31">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -301,7 +301,7 @@
         <infoLink name="Light Shield Defence (Save)" id="012f-eace-bda2-eadd" hidden="false" type="rule" targetId="baab-8767-181d-76e6"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Valeria" hidden="false" id="75ba-957d-4299-495a" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+    <selectionEntry type="model" import="true" name="Valeria" hidden="false" id="75ba-957d-4299-495a" publicationId="37fe-5fde-92c8-655e" page="75">
       <categoryLinks>
         <categoryLink name="Legendary Hero" hidden="false" id="520f-94b5-ae8e-e856" targetId="b8ea-5e96-acf3-4bca" primary="true"/>
         <categoryLink name="Hero" hidden="false" id="3766-c446-b3ff-951e" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
@@ -316,34 +316,34 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="982f-3978-531d-6ab8" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Valeria" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="74a1-3998-cd6b-873c" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+        <profile name="Valeria" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="74a1-3998-cd6b-873c" publicationId="37fe-5fde-92c8-655e" page="75">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Valeria is always accompanied by Andras and Iluar, who fight fiercely along her side in the Vaendral army. Thanks to them, Valeria grants the unit she is attached to +8 attacks.</characteristic>
           </characteristics>
         </profile>
-        <profile name="The Chosen of the Bathed in Blood" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="b804-cf2e-ab54-dcbf" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+        <profile name="The Chosen of the Bathed in Blood" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="b804-cf2e-ab54-dcbf" publicationId="37fe-5fde-92c8-655e" page="75">
           <characteristics>
-            <characteristic name="Description" typeId="0061-13d8-7fda-179e">If the friendly General has left the battlefield, Valeria immediately takes command. The army can still use the Born Warriors special rule and use Valeria’s LD 2. Valeria cannot issue orders.</characteristic>
+            <characteristic name="Description" typeId="0061-13d8-7fda-179e">If the friendly General has left the battlefield, Valeria immediately takes command and becomes the new General. Valeria cannot issue orders, but the army can still use the Born Warriors special rule and use Valeria’s LD 2 during Initiative Tests.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Slayer’s Axe" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="7813-99cd-dfec-d47d" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+        <profile name="Slayer’s Axe" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="7813-99cd-dfec-d47d" publicationId="37fe-5fde-92c8-655e" page="75">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">When the unit Valeria is attached to is to make a Wound Test, take up to 2 dice from the pool and roll them separately. Each score of 3 or less means the enemy unit is dealt 3 Wounds.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Feisty Savage" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="62fa-f0fd-fa14-a23d" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+        <profile name="Feisty Savage" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="62fa-f0fd-fa14-a23d" publicationId="37fe-5fde-92c8-655e" page="75">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If an enemy unit successfully charges the unit with an Action Die that Valeria is attached to, the unit may immediately remove the Action Die, position itself facing the enemy, and perform its attacks before the enemy does.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Skull of the Priest Esn" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="754c-881c-d9f0-31ff" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+        <profile name="Skull of the Priest Esn" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="754c-881c-d9f0-31ff" publicationId="37fe-5fde-92c8-655e" page="75">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">The power of the skull powder allows Valeria to attempt to dispel an enemy spell once per battle. A score of 3 or less means the spell has been dispelled.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Krakkars (bonus)" hidden="false" id="92e8-3e42-7dc6-0316" publicationId="30f0-6ecb-d1bf-eb3e" page="156">
+    <selectionEntry type="unit" import="true" name="Krakkars (bonus)" hidden="false" id="92e8-3e42-7dc6-0316" publicationId="37fe-5fde-92c8-655e" page="76">
       <constraints>
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="5fe4-0763-679f-3d04" includeChildSelections="true"/>
       </constraints>
@@ -358,17 +358,17 @@
         <categoryLink name="Unique Unit Without Limits" hidden="false" id="343f-ee3f-c2e5-4689" targetId="10d2-30d7-d100-62ec" primary="true"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Krakkars" hidden="false" id="2670-9b7c-e482-5476" type="selectionEntry" targetId="1465-f9c2-054e-b91f" publicationId="30f0-6ecb-d1bf-eb3e" page="156"/>
+        <entryLink import="true" name="Krakkars" hidden="false" id="2670-9b7c-e482-5476" type="selectionEntry" targetId="1465-f9c2-054e-b91f" publicationId="37fe-5fde-92c8-655e" page="76"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Gladiators of the Black Sun" hidden="false" id="12cc-38d7-a3c4-ed5a" publicationId="30f0-6ecb-d1bf-eb3e" page="157">
+    <selectionEntry type="unit" import="true" name="Gladiators of the Black Sun" hidden="false" id="12cc-38d7-a3c4-ed5a" publicationId="37fe-5fde-92c8-655e" page="77">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="cc6b-220a-e981-00a7" targetId="4813-f768-c66b-e833" primary="true"/>
         <categoryLink name="Vaendral" hidden="false" id="cad0-13c8-279b-2319" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
         <categoryLink name="Appendix" hidden="false" id="9bbf-45d0-9d49-1fe9" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Gladiators of the Black Sun" hidden="false" id="09d8-a231-ec24-4973" publicationId="30f0-6ecb-d1bf-eb3e" page="157">
+        <selectionEntry type="model" import="true" name="Gladiators of the Black Sun" hidden="false" id="09d8-a231-ec24-4973" publicationId="37fe-5fde-92c8-655e" page="77">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -378,7 +378,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="e35f-35d1-3b3e-8a79" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Gladiators of the Black Sun" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="3d39-8459-1bee-4ff2" publicationId="30f0-6ecb-d1bf-eb3e" page="157">
+            <profile name="Gladiators of the Black Sun" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="3d39-8459-1bee-4ff2" publicationId="37fe-5fde-92c8-655e" page="77">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -391,7 +391,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Gladiators of the Black Sun" hidden="true" id="111d-4660-676e-2a56" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Gladiators of the Black Sun" hidden="true" id="111d-4660-676e-2a56" publicationId="37fe-5fde-92c8-655e" page="77">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -426,12 +426,12 @@
         <infoLink name="Enslaved" id="3e9d-d946-3e09-3642" hidden="false" type="rule" targetId="341d-a83d-4e7a-c9df"/>
       </infoLinks>
       <rules>
-        <rule name="Rapid Strike" id="8c0d-e3b3-967c-ff4e" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="157">
+        <rule name="Rapid Strike" id="8c0d-e3b3-967c-ff4e" hidden="false" publicationId="37fe-5fde-92c8-655e" page="77">
           <description>If the Gladiators unit attacks an enemy unit that has an Action Die, the Gladiators’ WS is increased to 4.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Krakkars" hidden="false" id="e00a-f04f-1a83-60b0" publicationId="30f0-6ecb-d1bf-eb3e" page="156">
+    <selectionEntry type="unit" import="true" name="Krakkars" hidden="false" id="e00a-f04f-1a83-60b0" publicationId="37fe-5fde-92c8-655e" page="76">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="fee4-8e2f-9f41-c80c" targetId="9972-b434-5f13-e94b" primary="true"/>
       </categoryLinks>
@@ -485,7 +485,7 @@
         <categoryLink name="Vaendral" hidden="false" id="0597-19c5-5bfd-440f" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Zadukats" hidden="false" id="8a56-a080-a66c-0e65" type="selectionEntry" targetId="3a85-eb99-4ce9-37f1" publicationId="30f0-6ecb-d1bf-eb3e" page="153">
+    <entryLink import="true" name="Zadukats" hidden="false" id="8a56-a080-a66c-0e65" type="selectionEntry" targetId="3a85-eb99-4ce9-37f1" publicationId="37fe-5fde-92c8-655e" page="79">
       <categoryLinks>
         <categoryLink name="Mercenary Unit" hidden="false" id="1989-d044-57c0-bc69" targetId="4eea-ffdb-6cfc-9aa0" primary="true"/>
         <categoryLink name="Vaendral" hidden="false" id="6b66-539f-94ac-eded" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
@@ -500,7 +500,7 @@
     </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
-    <selectionEntry type="model" import="true" name="Krakkars" hidden="false" id="1465-f9c2-054e-b91f" publicationId="30f0-6ecb-d1bf-eb3e" page="156" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Krakkars" hidden="false" id="1465-f9c2-054e-b91f" publicationId="37fe-5fde-92c8-655e" page="76" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="38"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -510,7 +510,7 @@
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d838-c548-79db-e694-max" includeChildSelections="false"/>
       </constraints>
       <profiles>
-        <profile name="Krakkars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="3e77-5444-36d1-c0b0" publicationId="30f0-6ecb-d1bf-eb3e" page="156">
+        <profile name="Krakkars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="3e77-5444-36d1-c0b0" publicationId="37fe-5fde-92c8-655e" page="76">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">30</characteristic>
@@ -523,9 +523,9 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Agile Flight" id="94e6-dfd1-5507-bb7c" hidden="false" type="rule" targetId="ae73-be14-42e7-1290" publicationId="30f0-6ecb-d1bf-eb3e" page="156"/>
-        <infoLink name="Fearless" id="064e-87e8-f8ac-1e87" hidden="false" type="rule" targetId="94ec-74f8-3927-8a0a" publicationId="30f0-6ecb-d1bf-eb3e" page="156"/>
-        <infoLink name="Predator" id="cee7-4545-4f4c-cf72" hidden="false" type="rule" targetId="1e3d-b7eb-0c9f-2d12" page="156" publicationId="30f0-6ecb-d1bf-eb3e"/>
+        <infoLink name="Agile Flight" id="94e6-dfd1-5507-bb7c" hidden="false" type="rule" targetId="ae73-be14-42e7-1290" publicationId="37fe-5fde-92c8-655e" page="76"/>
+        <infoLink name="Fearless" id="064e-87e8-f8ac-1e87" hidden="false" type="rule" targetId="94ec-74f8-3927-8a0a" publicationId="37fe-5fde-92c8-655e" page="76"/>
+        <infoLink name="Predator" id="cee7-4545-4f4c-cf72" hidden="false" type="rule" targetId="1e3d-b7eb-0c9f-2d12" page="76" publicationId="37fe-5fde-92c8-655e"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Appendix" hidden="false" id="7857-46e8-a113-3aa8" targetId="3337-e6b7-f06f-9aec" primary="false"/>

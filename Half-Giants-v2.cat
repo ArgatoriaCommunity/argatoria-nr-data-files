@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="001e-221b-d752-9e75" name="Half-Giants" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="001e-221b-d752-9e75" name="Half-Giants" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Banners" id="9389-6c40-daad-d816" targetId="e6d3-3757-73e4-6ec4"/>
     <catalogueLink type="catalogue" name="Spells" id="7412-7043-55b9-e024" targetId="9324-73b3-9935-4102"/>
     <catalogueLink type="catalogue" name="Items" id="32a6-0b89-fab2-7076" targetId="9fd1-abc6-119d-b5a5"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Half-Giants Command Group" hidden="false" id="c3f1-599e-d7c3-79fb" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntry type="model" import="true" name="Half-Giants Command Group" hidden="false" id="c3f1-599e-d7c3-79fb" publicationId="37fe-5fde-92c8-655e" page="71">
       <categoryLinks>
         <categoryLink name="Command Group" hidden="false" id="70ac-f79f-d238-35aa" targetId="ebd4-eb4c-38d6-ee11" primary="true"/>
         <categoryLink name="Hero" hidden="false" id="df53-d59d-4298-608a" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
@@ -26,7 +26,7 @@
         </modifier>
       </modifiers>
       <rules>
-        <rule name="Half-Giants Command Group" id="3149-8176-448c-54dd" hidden="false" page="147" publicationId="30f0-6ecb-d1bf-eb3e">
+        <rule name="Half-Giants Command Group" id="3149-8176-448c-54dd" hidden="false" page="71" publicationId="37fe-5fde-92c8-655e">
           <description>As long as this Command Group is attached to a friendly Half-Giants unit or a Basic Unit in the army, any orders issued to the unit by the General can be re-rolled. For more rules see Heroes – Command Group.
 
 
@@ -34,7 +34,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Banner of Avantur" hidden="false" id="f636-7d23-f3e0-ec50" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+        <selectionEntry type="upgrade" import="true" name="Banner of Avantur" hidden="false" id="f636-7d23-f3e0-ec50" publicationId="37fe-5fde-92c8-655e" page="71">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="1"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -65,7 +65,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Arena" hidden="false" id="a74a-36fa-4fd0-7193" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntry type="model" import="true" name="Champion of Arena" hidden="false" id="a74a-36fa-4fd0-7193" publicationId="37fe-5fde-92c8-655e" page="71">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -95,14 +95,14 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Arena" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="416e-0229-b94e-ded4" page="147" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Arena" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="416e-0229-b94e-ded4" page="71" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When attached to a friendly unit, Champion of Arena grants +5 attacks instead of +4. In addition, before the enemy unit’s attacks, Champion of Arena may roll 2D6. The higher result of the two dice determines the number of attacks the enemy unit loses from its pool.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of the Boundless" hidden="false" id="411d-4f0f-980e-8751" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntry type="model" import="true" name="Champion of the Boundless" hidden="false" id="411d-4f0f-980e-8751" publicationId="37fe-5fde-92c8-655e" page="71">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="23"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -132,14 +132,14 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of the Boundless" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="31c5-fb27-f7bf-a5f1" page="147" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of the Boundless" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="31c5-fb27-f7bf-a5f1" page="71" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When attached to a friendly unit, Champion of the Boundless grants +5 attacks instead of +4. In addition, in his own activation, when attached to a friendly unit that was not issued an order in this cycle, he may roll a D6. A score of 2 or less means that the unit regains an Action Die and must be activated immediately.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Spellweaver" hidden="false" id="4b3d-547e-a489-3a89" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntry type="model" import="true" name="Spellweaver" hidden="false" id="4b3d-547e-a489-3a89" publicationId="37fe-5fde-92c8-655e" page="71">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="16"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -159,18 +159,18 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Spellweaver Spells" hidden="false" id="7f7b-cfec-eb38-a511" type="selectionEntryGroup" targetId="fea0-25ef-eab0-908f" publicationId="30f0-6ecb-d1bf-eb3e" page="147" sortIndex="1"/>
+        <entryLink import="true" name="Spellweaver Spells" hidden="false" id="7f7b-cfec-eb38-a511" type="selectionEntryGroup" targetId="fea0-25ef-eab0-908f" publicationId="37fe-5fde-92c8-655e" page="71" sortIndex="1"/>
         <entryLink import="true" name="Magic items" hidden="false" id="9c4f-3185-5610-0519" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6"/>
       </entryLinks>
       <profiles>
-        <profile name="Spellweaver" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c90b-97bc-0a75-65f2" page="147" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Spellweaver" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c90b-97bc-0a75-65f2" page="71" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">May buy magic spells and items of any value. When attached to a friendly unit, Spellweaver grants +4 attacks instead of +1. A friendly Half-Giants unit to which Spellweaver is attached may roll 3D6 for a Prayer Test and choose any two results.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Pakun" hidden="false" id="5fba-eb86-faf5-1561" publicationId="30f0-6ecb-d1bf-eb3e" page="148">
+    <selectionEntry type="model" import="true" name="Pakun" hidden="false" id="5fba-eb86-faf5-1561" publicationId="37fe-5fde-92c8-655e" page="72">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="42"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -183,17 +183,17 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="de99-13f2-fc9c-f82e" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
       <profiles>
-        <profile name="Oklar" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="d7e9-b36f-1bae-2257" page="148" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Oklar" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="d7e9-b36f-1bae-2257" page="72" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">An enemy unit attacking a unit that Pakun is attached to must subtract 3 dice from the pool.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Dark Humour" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="5019-6e08-6de4-81c9" page="148" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Dark Humour" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="5019-6e08-6de4-81c9" page="72" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If Pakun is attached to a friendly Half-Giants unit, the unit may add or subtract 1 from its LD during any test.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Crusher" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="f0b4-96d3-8acc-e551" publicationId="30f0-6ecb-d1bf-eb3e" page="148">
+        <profile name="Crusher" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="f0b4-96d3-8acc-e551" publicationId="37fe-5fde-92c8-655e" page="72">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">Thanks to this mysterious artefact hammer, Pakun grants the unit he is attached to additional D6+6 attacks. In addition, the unit Pakun is attached to changes its Strength (S) to 4 if it has lesser.</characteristic>
           </characteristics>
@@ -202,13 +202,13 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Toughening" hidden="false" id="3e7f-0cd1-aafa-ba79" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntry type="upgrade" import="true" name="Toughening" hidden="false" id="3e7f-0cd1-aafa-ba79" publicationId="37fe-5fde-92c8-655e" page="71">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="3"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Toughening" typeId="c24f-eb97-d49f-12c9" typeName="Spell" hidden="false" id="e398-1c4d-6da3-310e" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+        <profile name="Toughening" typeId="c24f-eb97-d49f-12c9" typeName="Spell" hidden="false" id="e398-1c4d-6da3-310e" publicationId="37fe-5fde-92c8-655e" page="71">
           <characteristics>
             <characteristic name="Description" typeId="fada-0619-6d75-fefe">Choose target unit (but not single model) within 20 cm of the Mage and perform a Magic Test. If successful, in the subsequent cycle, the chosen unit’s Toughness (T) is doubled.</characteristic>
             <characteristic name="Test" typeId="bf6f-5cc5-80ba-b400">4-</characteristic>
@@ -217,13 +217,13 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Drowsiness" hidden="false" id="9820-88ae-83f8-11d9" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntry type="upgrade" import="true" name="Drowsiness" hidden="false" id="9820-88ae-83f8-11d9" publicationId="37fe-5fde-92c8-655e" page="71">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="2"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Drowsiness" typeId="c24f-eb97-d49f-12c9" typeName="Spell" hidden="false" id="77a4-1594-6a07-4667" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+        <profile name="Drowsiness" typeId="c24f-eb97-d49f-12c9" typeName="Spell" hidden="false" id="77a4-1594-6a07-4667" publicationId="37fe-5fde-92c8-655e" page="71">
           <characteristics>
             <characteristic name="Description" typeId="fada-0619-6d75-fefe">Choose target enemy unit within 30 cm of the Mage and perform a Magic Test. If successful, in the subsequent cycle, the chosen unit’s Mobility (M) is halved, rounded down.</characteristic>
             <characteristic name="Test" typeId="bf6f-5cc5-80ba-b400">3-</characteristic>
@@ -232,12 +232,12 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Half-Giants" hidden="false" id="de9f-fbf5-cf27-3781" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <selectionEntry type="unit" import="true" name="Half-Giants" hidden="false" id="de9f-fbf5-cf27-3781" publicationId="37fe-5fde-92c8-655e" page="31">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="4f08-751f-7bb4-707a" targetId="4813-f768-c66b-e833" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Half-Giants" hidden="false" id="752b-7939-32cc-edc4" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+        <selectionEntry type="model" import="true" name="Half-Giants" hidden="false" id="752b-7939-32cc-edc4" publicationId="37fe-5fde-92c8-655e" page="31">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="20"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -247,10 +247,10 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="edf1-d621-ddbd-55cb" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Half-Giants" id="fdd9-6383-40b3-073d" hidden="false" type="profile" targetId="20ca-c7e4-a805-a34c"/>
+            <infoLink name="Half-Giants" id="fdd9-6383-40b3-073d" hidden="false" type="profile" targetId="20ca-c7e4-a805-a34c" publicationId="37fe-5fde-92c8-655e" page="31"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Half-Giants" hidden="true" id="27ca-a135-f9fd-2fd3" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Half-Giants" hidden="true" id="27ca-a135-f9fd-2fd3" publicationId="37fe-5fde-92c8-655e" page="31">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -287,7 +287,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Spellweaver Spells" id="fea0-25ef-eab0-908f" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="147">
+    <selectionEntryGroup name="Spellweaver Spells" id="fea0-25ef-eab0-908f" hidden="false" publicationId="37fe-5fde-92c8-655e" page="71">
       <entryLinks>
         <entryLink import="true" name="Toughening" hidden="false" id="0405-8848-86c2-00f9" type="selectionEntry" targetId="3e7f-0cd1-aafa-ba79">
           <constraints>

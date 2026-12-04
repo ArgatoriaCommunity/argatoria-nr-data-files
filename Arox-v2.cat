@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="97e8-608f-9a83-af5b" name="Arox" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="97e8-608f-9a83-af5b" name="Arox" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="5" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Sox’Augatir" hidden="false" id="6800-f216-bdb6-d8ff" publicationId="30f0-6ecb-d1bf-eb3e" page="85" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Sox’Augatir" hidden="false" id="6800-f216-bdb6-d8ff" publicationId="37fe-5fde-92c8-655e" page="27" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="30"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -12,22 +12,22 @@
         <categoryLink name="Arox" hidden="false" id="9a14-6631-4dfb-e36a" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Sox’Augatir" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="410b-8835-7d88-d161" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+        <profile name="Sox’Augatir" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="410b-8835-7d88-d161" publicationId="37fe-5fde-92c8-655e" page="27">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">3</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <rules>
-        <rule name="Hot Blood" id="17c9-e009-e135-0a1f" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="84">
+        <rule name="Hot Blood" id="17c9-e009-e135-0a1f" hidden="false" publicationId="37fe-5fde-92c8-655e" page="27">
           <description>The Arox army may re-roll an Initiative Test.</description>
         </rule>
       </rules>
       <entryLinks>
-        <entryLink import="true" name="Artefacts" hidden="false" id="4742-689a-9ed9-fdf4" type="selectionEntryGroup" publicationId="30f0-6ecb-d1bf-eb3e" page="69" targetId="6502-887c-b695-528f"/>
+        <entryLink import="true" name="Artefacts" hidden="false" id="4742-689a-9ed9-fdf4" type="selectionEntryGroup" page="" targetId="6502-887c-b695-528f"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="d78a-d715-e983-44ff" publicationId="30f0-6ecb-d1bf-eb3e" page="85" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="d78a-d715-e983-44ff" publicationId="37fe-5fde-92c8-655e" page="27" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -38,10 +38,10 @@
         <categoryLink name="Arox" hidden="false" id="f9e0-9caf-a54c-64af" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic Banners" hidden="false" id="6a61-accf-2d1e-984e" type="selectionEntryGroup" publicationId="30f0-6ecb-d1bf-eb3e" page="74" targetId="a82d-5866-f907-b48a"/>
+        <entryLink import="true" name="Magic Banners" hidden="false" id="6a61-accf-2d1e-984e" type="selectionEntryGroup" page="" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Sun" hidden="false" id="a2fc-2b3c-c4bb-1523" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="model" import="true" name="Champion of Sun" hidden="false" id="a2fc-2b3c-c4bb-1523" publicationId="37fe-5fde-92c8-655e" page="27">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="11"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -62,14 +62,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Sun" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c8de-ea3e-28b0-0933" page="85" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Sun" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c8de-ea3e-28b0-0933" page="27" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Sun is attached to a friendly unit engaged in combat, you may roll a D6. A score of 2 or less means that the enemy unit must re-roll all scores of 1 both in its Weapon Skill Test and Wound Test until the end of the cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Nature" hidden="false" id="dffd-7966-a8e3-88fb" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="model" import="true" name="Champion of Nature" hidden="false" id="dffd-7966-a8e3-88fb" publicationId="37fe-5fde-92c8-655e" page="27">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -90,14 +90,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Nature" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="ed45-2987-eea4-481e" page="85" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Nature" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="ed45-2987-eea4-481e" page="27" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When activating any unit within 10 cm of Champion of Nature, you may roll a D6. A score of 4 or less means that the unit may turn with no limits and add 3 cm to its move or charge range.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Gods" hidden="false" id="3c00-bf33-6125-bd05" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="model" import="true" name="Champion of Gods" hidden="false" id="3c00-bf33-6125-bd05" publicationId="37fe-5fde-92c8-655e" page="27">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -118,14 +118,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="aef7-670f-1687-f7e3" page="85" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="aef7-670f-1687-f7e3" page="27" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Gods is attached to a friendly unit engaged in combat, you may roll a D6 before the fight. A score of 3 or less means that the unit can re-roll all failed scores during the Weapon Skill Test or the Wound Test.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Mystic of the Reborn" hidden="false" id="28b1-5ae2-3b91-d5ca" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="model" import="true" name="Mystic of the Reborn" hidden="false" id="28b1-5ae2-3b91-d5ca" publicationId="37fe-5fde-92c8-655e" page="27">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -136,18 +136,18 @@
         <categoryLink name="Arox" hidden="false" id="1272-0a77-1876-788f" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="e302-3ad0-7a15-b4e2" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2" publicationId="30f0-6ecb-d1bf-eb3e" page="85"/>
-        <entryLink import="true" name="Spells &lt;= 6pts" hidden="false" id="9e62-3320-0bdf-715c" type="selectionEntryGroup" targetId="626f-4e1b-4c07-bb02" sortIndex="1" publicationId="30f0-6ecb-d1bf-eb3e" page="85"/>
+        <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="e302-3ad0-7a15-b4e2" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2" page=""/>
+        <entryLink import="true" name="Spells &lt;= 6pts" hidden="false" id="9e62-3320-0bdf-715c" type="selectionEntryGroup" targetId="626f-4e1b-4c07-bb02" sortIndex="1" page=""/>
       </entryLinks>
       <profiles>
-        <profile name="Mystic of the Reborn" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3db7-318a-73b7-3243" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+        <profile name="Mystic of the Reborn" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3db7-318a-73b7-3243" publicationId="37fe-5fde-92c8-655e" page="27">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Each friendly unit within 10 cm of Mystic of the Reborn has a charge range of M + 6 cm + D6 (instead of M + 2D6 cm). A unit can never use the Mystic’s ability at the same time it uses a Command Group bonus allowing to roll 3D6 for the charge.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Sun Seer" hidden="false" id="7448-a74d-7d57-0830" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="model" import="true" name="Sun Seer" hidden="false" id="7448-a74d-7d57-0830" publicationId="37fe-5fde-92c8-655e" page="27">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -158,23 +158,23 @@
         <categoryLink name="Arox" hidden="false" id="3f86-9c5a-8f73-beb2" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic items" hidden="false" id="5c09-2919-1546-e340" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" publicationId="30f0-6ecb-d1bf-eb3e" page="85" sortIndex="2"/>
-        <entryLink import="true" name="Spells" hidden="false" id="3056-cc70-ab83-1efb" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" publicationId="30f0-6ecb-d1bf-eb3e" page="85" sortIndex="1"/>
+        <entryLink import="true" name="Magic items" hidden="false" id="5c09-2919-1546-e340" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" page="" sortIndex="2"/>
+        <entryLink import="true" name="Spells" hidden="false" id="3056-cc70-ab83-1efb" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" page="" sortIndex="1"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Trygodrons" hidden="false" id="94ea-6ac8-c835-de96" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="unit" import="true" name="Trygodrons" hidden="false" id="94ea-6ac8-c835-de96" publicationId="37fe-5fde-92c8-655e" page="27">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="c2ea-b444-b24f-4cdb" targetId="4813-f768-c66b-e833" primary="true"/>
         <categoryLink name="Arox" hidden="false" id="1a7b-8deb-8f66-f595" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Trygodrons" hidden="false" id="89a5-7466-dfcf-86e4" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+        <selectionEntry type="model" import="true" name="Trygodrons" hidden="false" id="89a5-7466-dfcf-86e4" publicationId="37fe-5fde-92c8-655e" page="27">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="20"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <profiles>
-            <profile name="Trygodrons" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="70cb-b9bb-c149-d173" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+            <profile name="Trygodrons" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="70cb-b9bb-c149-d173" publicationId="37fe-5fde-92c8-655e" page="27">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -191,7 +191,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="18d0-94cc-ce97-50b7" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Trygodrons" hidden="true" id="3bb5-3920-9631-d209" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Trygodrons" hidden="true" id="3bb5-3920-9631-d209" publicationId="37fe-5fde-92c8-655e" page="27">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -227,7 +227,7 @@
         <infoLink name="Tearing" id="33c0-804c-e308-bc53" hidden="false" type="rule" targetId="a8d5-086f-450a-9ee7"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Desauros with Sun Monolith" hidden="false" id="f861-20b9-f1ee-a76b" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="model" import="true" name="Desauros with Sun Monolith" hidden="false" id="f861-20b9-f1ee-a76b" publicationId="37fe-5fde-92c8-655e" page="27">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="68"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -242,24 +242,24 @@
         <infoLink name="Primal Rampage" id="7c53-00e0-03cd-1294" hidden="false" type="rule" targetId="a4fa-4d41-9634-0342"/>
       </infoLinks>
       <rules>
-        <rule name="Sun Monolith" id="d74a-ef9a-3a9e-a4b8" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+        <rule name="Sun Monolith" id="d74a-ef9a-3a9e-a4b8" hidden="false" publicationId="37fe-5fde-92c8-655e" page="27">
           <description>Roll a D6 for each Wound Desauros lost in combat. Each score of 2 or less means that target enemy unit within 20 cm is dealt 2 Wounds.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Golden Guards" hidden="false" id="c65d-84ee-96b5-9d53" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+    <selectionEntry type="unit" import="true" name="Golden Guards" hidden="false" id="c65d-84ee-96b5-9d53" publicationId="37fe-5fde-92c8-655e" page="27">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="574b-66b4-9801-f388" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Arox" hidden="false" id="d69b-b116-7021-71cf" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Golden Guards" hidden="false" id="d041-42ad-3de3-fbc9" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+        <selectionEntry type="model" import="true" name="Golden Guards" hidden="false" id="d041-42ad-3de3-fbc9" publicationId="37fe-5fde-92c8-655e" page="27">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="19"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <profiles>
-            <profile name="Golden Guards" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="d514-ea53-70e0-fa1b" publicationId="30f0-6ecb-d1bf-eb3e" page="85">
+            <profile name="Golden Guards" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="d514-ea53-70e0-fa1b" publicationId="37fe-5fde-92c8-655e" page="27">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">7</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -276,7 +276,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="109d-c7b2-45f5-8754" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Golden Guards" hidden="true" id="474c-31c9-d225-b417" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Golden Guards" hidden="true" id="474c-31c9-d225-b417" publicationId="37fe-5fde-92c8-655e" page="27">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -311,7 +311,7 @@
         <infoLink name="Poisonous Spit" id="7a99-b4a1-98fb-7924" hidden="false" type="rule" targetId="b613-5d82-33d0-0fb5"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Xan’toag" hidden="false" id="a67a-3a64-b4a0-cf95" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+    <selectionEntry type="model" import="true" name="Xan’toag" hidden="false" id="a67a-3a64-b4a0-cf95" publicationId="37fe-5fde-92c8-655e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="44"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -326,29 +326,29 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="b087-1052-c406-9e73" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Ropuchon Hero" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="b772-8360-c488-96c1" page="143" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Ropuchon Hero" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="b772-8360-c488-96c1" page="65" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Xan’toag attached to a friendly unit of Ropuchons or Golden Guards grants them Frenzy (When charging, this unit doubles its Attacks (A) stat).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Trustees of the Club" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2179-569f-efc1-a5f6" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <profile name="Trustees of the Club" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2179-569f-efc1-a5f6" publicationId="37fe-5fde-92c8-655e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Before the battle, replace one base from target friendly unit of Liagulians with the Trustees of the Club. This unit gains Fearless (This unit always passes a Cold Blood Test and a Panic Test) and Will to Fight (If this unit destroyed an enemy unit, it can regroup up to 10 cm instead of 5 cm.) until the end of the battle. If Xan’toag is attached to this unit, it has Strength 4 instead of 3.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Armour of the Sun Cities" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="54d3-4885-702c-3070" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <profile name="Armour of the Sun Cities" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="54d3-4885-702c-3070" publicationId="37fe-5fde-92c8-655e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">Xan’toag can be eliminated by the enemy from the game only on a score of 1. In addition, a friendly unit that does not have any save and has Xan’toag attached, may roll a D6 for each of up to 3 Wounds it has suffered. Each score of 3 or less means a cancelled Wound.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Dragon Spear" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="d54f-943d-5c09-2f88" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <profile name="Dragon Spear" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="d54f-943d-5c09-2f88" publicationId="37fe-5fde-92c8-655e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">When attached to a friendly unit, Xan’toag grants it +8 attacks. If an enemy single model comes in contact with Xan’toag, it is immediately dealt D6 Wounds. If the enemy model survived, it can perform a test for eliminating Xan’toag.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Naulen" hidden="false" id="1a56-bc02-7017-ff19" publicationId="30f0-6ecb-d1bf-eb3e" page="144">
+    <selectionEntry type="model" import="true" name="Naulen" hidden="false" id="1a56-bc02-7017-ff19" publicationId="37fe-5fde-92c8-655e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="102"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -359,7 +359,7 @@
         <categoryLink name="Appendix" hidden="false" id="1f01-2708-2383-8f34" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Naulen" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="271c-b1a6-1787-f80f" publicationId="30f0-6ecb-d1bf-eb3e" page="144">
+        <profile name="Naulen" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="271c-b1a6-1787-f80f" publicationId="37fe-5fde-92c8-655e" page="64">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">7</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -372,13 +372,13 @@
         </profile>
       </profiles>
       <rules>
-        <rule name="Smash" id="e853-eeba-63a0-96d4" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="144">
+        <rule name="Smash" id="e853-eeba-63a0-96d4" hidden="false" publicationId="37fe-5fde-92c8-655e" page="64">
           <description>When charging, instead of gaining a +1 bonus to Strength (S), the unit’s Strength (S) is doubled.</description>
         </rule>
-        <rule name="Forced Advance" id="28db-721e-1fa9-c0fd" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="144">
+        <rule name="Forced Advance" id="28db-721e-1fa9-c0fd" hidden="false" publicationId="37fe-5fde-92c8-655e" page="64">
           <description>A Naulen cannot regroup after defeating an enemy. Instead, it must roll 3D6 and move forward a distance equal to the result. If it encounters an enemy unit, it is treated as charging, and attacks must be resolved immediately. If it encounters a friendly unit, the Naulen stops 1 cm away from it. The friendly unit in the path takes 2 Wounds. If it reaches terrain or the edge of the table, it stops 5 cm away. If the Naulen does not encounter any units, it may turn to face any direction after completing its forced move.</description>
         </rule>
-        <rule name="Devotee" id="266c-e0ec-c04b-1ad6" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="144">
+        <rule name="Devotee" id="266c-e0ec-c04b-1ad6" hidden="false" publicationId="37fe-5fde-92c8-655e" page="64">
           <description>Naulen is a single model, but it is allowed to pray.</description>
         </rule>
       </rules>
@@ -395,7 +395,7 @@
     <catalogueLink type="catalogue" name="Default Force Organization" id="f82b-cbeb-1c22-b9b9" targetId="9521-bb0a-af4b-497a"/>
   </catalogueLinks>
   <sharedRules>
-    <rule name="Hot Blood" id="b4f4-ea31-1618-e12e" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="84">
+    <rule name="Hot Blood" id="b4f4-ea31-1618-e12e" hidden="false" publicationId="37fe-5fde-92c8-655e" page="26">
       <description>The Arox army may re-roll an Initiative Test.</description>
     </rule>
   </sharedRules>
