@@ -8,7 +8,7 @@
     <catalogueLink type="catalogue" name="Default Force Organization" id="f914-8110-dabb-3076" targetId="9521-bb0a-af4b-497a"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Abazatragon" hidden="false" id="6b89-170a-e169-b0a7" publicationId="37fe-5fde-92c8-655e" page="28" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Abazatragon" hidden="false" id="6b89-170a-e169-b0a7" publicationId="37fe-5fde-92c8-655e" page="29" defaultAmount="1">
       <rules>
         <rule name="Heralds of Torment" id="026e-2cf2-ae2e-bffe" hidden="false" publicationId="37fe-5fde-92c8-655e" page="28">
           <description>The Sorgax General may issue one additional free order per cycle if the opponent has suffered certain losses during the battle. Check how many Blood Points (BP) your opponent has lost so far and compare it with the table below to find out what score you need to get to successfully issue the free order.
@@ -27,14 +27,14 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
       </costs>
       <profiles>
-        <profile name="Abazatragon" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="fe3c-eb23-a79e-96da" page="28" publicationId="37fe-5fde-92c8-655e">
+        <profile name="Abazatragon" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="fe3c-eb23-a79e-96da" page="29" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">2</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Artefacts" hidden="false" id="7979-040d-6390-a454" type="selectionEntryGroup" targetId="6502-887c-b695-528f" publicationId="30f0-6ecb-d1bf-eb3e" page="59"/>
+        <entryLink import="true" name="Artefacts" hidden="false" id="7979-040d-6390-a454" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="c884-9147-5a32-e8c0" publicationId="37fe-5fde-92c8-655e" page="29" defaultAmount="1">
@@ -48,7 +48,7 @@
         <categoryLink name="Sorgax" hidden="false" id="894e-6ca4-24eb-10f5" targetId="689d-c183-c62d-b3b6" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic Banners" hidden="false" id="d711-3c07-4f49-0bc6" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a" publicationId="30f0-6ecb-d1bf-eb3e" page="60"/>
+        <entryLink import="true" name="Magic Banners" hidden="false" id="d711-3c07-4f49-0bc6" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Champion of Night" hidden="false" id="2819-68ec-90c0-2a0e" publicationId="37fe-5fde-92c8-655e" page="29">
@@ -201,7 +201,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Martyrs of Voro-dan" hidden="true" id="9024-6546-3d5b-486d" publicationId="37fe-5fde-92c8-655e" page="28">
+        <selectionEntry type="model" import="true" name="Marauders: Martyrs of Voro-dan" hidden="true" id="9024-6546-3d5b-486d" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -281,7 +281,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Crushers on Scalyvars" hidden="true" id="b184-9d98-0d30-aa5e" publicationId="37fe-5fde-92c8-655e" page="28">
+        <selectionEntry type="model" import="true" name="Marauders: Crushers on Scalyvars" hidden="true" id="b184-9d98-0d30-aa5e" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -397,7 +397,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Vorgulians" hidden="true" id="b086-9af6-0c05-2152" publicationId="37fe-5fde-92c8-655e" page="68">
+        <selectionEntry type="model" import="true" name="Marauders: Vorgulians" hidden="true" id="b086-9af6-0c05-2152" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>

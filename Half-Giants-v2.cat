@@ -40,7 +40,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
           </costs>
           <profiles>
-            <profile name="Banner of Avantur" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="a3e2-05a3-aaa1-1ced" publicationId="30f0-6ecb-d1bf-eb3e" page="151">
+            <profile name="Banner of Avantur" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="a3e2-05a3-aaa1-1ced" publicationId="37fe-5fde-92c8-655e" page="71">
               <characteristics>
                 <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The army with this banner gains access to the Heroes of Avantur.</characteristic>
               </characteristics>
@@ -159,7 +159,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Spellweaver Spells" hidden="false" id="7f7b-cfec-eb38-a511" type="selectionEntryGroup" targetId="fea0-25ef-eab0-908f" publicationId="37fe-5fde-92c8-655e" page="71" sortIndex="1"/>
+        <entryLink import="true" name="Spellweaver Spells" hidden="false" id="7f7b-cfec-eb38-a511" type="selectionEntryGroup" targetId="fea0-25ef-eab0-908f" sortIndex="1"/>
         <entryLink import="true" name="Magic items" hidden="false" id="9c4f-3185-5610-0519" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6"/>
       </entryLinks>
       <profiles>
@@ -247,10 +247,10 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="edf1-d621-ddbd-55cb" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Half-Giants" id="fdd9-6383-40b3-073d" hidden="false" type="profile" targetId="20ca-c7e4-a805-a34c" publicationId="37fe-5fde-92c8-655e" page="31"/>
+            <infoLink name="Half-Giants" id="fdd9-6383-40b3-073d" hidden="false" type="profile" targetId="20ca-c7e4-a805-a34c"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Half-Giants" hidden="true" id="27ca-a135-f9fd-2fd3" publicationId="37fe-5fde-92c8-655e" page="31">
+        <selectionEntry type="model" import="true" name="Marauders: Half-Giants" hidden="true" id="27ca-a135-f9fd-2fd3" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -299,7 +299,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3b4c-df55-afd7-eb4e" includeChildSelections="false"/>
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Spells" hidden="false" id="740f-8caa-cfd3-d407" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" publicationId="30f0-6ecb-d1bf-eb3e" page="147" flatten="true"/>
+        <entryLink import="true" name="Spells" hidden="false" id="740f-8caa-cfd3-d407" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" flatten="true"/>
       </entryLinks>
       <constraints>
         <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6cac-24dc-9a6d-3c6f" includeChildSelections="false"/>
@@ -307,7 +307,7 @@ One Half-Giants Command Group may buy a special magic banner (Banner of Avantur)
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedProfiles>
-    <profile name="Half-Giants" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="20ca-c7e4-a805-a34c" publicationId="30f0-6ecb-d1bf-eb3e" page="89">
+    <profile name="Half-Giants" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="20ca-c7e4-a805-a34c" publicationId="37fe-5fde-92c8-655e" page="31">
       <characteristics>
         <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">7</characteristic>
         <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>

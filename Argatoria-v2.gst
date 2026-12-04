@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <gameSystem id="sys-151e-f433-5ee7-6686" name="Argatoria II" battleScribeVersion="2.03" revision="9" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
-    <categoryEntry name="General" id="e196-2339-4bc0-2d4f" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+    <categoryEntry name="General" id="e196-2339-4bc0-2d4f" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <description>As long as General is on the battlefield, his army may use the army special rule and add General’s LD during Initiative Tests.</description>
       <rules>
-        <rule name="General" id="adb1-582f-ce1b-f295" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+        <rule name="General" id="adb1-582f-ce1b-f295" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="54">
           <description>As long as General is on the battlefield, his army may use the army special rule and add General’s LD during Initiative Tests.
 
 
@@ -24,20 +24,20 @@ At any point during the Heroes actions, a General may issue an order to a friend
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="977c-a005-d322-2ee5-max" includeChildSelections="true"/>
       </constraints>
     </categoryEntry>
-    <categoryEntry name="Hero" id="0b0b-5bbc-9d5e-9b0c" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+    <categoryEntry name="Hero" id="0b0b-5bbc-9d5e-9b0c" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <constraints>
         <constraint type="min" value="4" field="selections" scope="roster" shared="true" id="1ac7-73ef-b2d9-23bf" includeChildSelections="true"/>
       </constraints>
     </categoryEntry>
-    <categoryEntry name="Vaendral" id="a9ce-3085-5e84-d8c0" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="88">
+    <categoryEntry name="Vaendral" id="a9ce-3085-5e84-d8c0" hidden="false" publicationId="37fe-5fde-92c8-655e" page="30">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Arox" id="e36e-5a5d-a1e6-02ba" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="84">
+    <categoryEntry name="Arox" id="e36e-5a5d-a1e6-02ba" hidden="false" publicationId="37fe-5fde-92c8-655e" page="26">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Command Group" id="ebd4-eb4c-38d6-ee11" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+    <categoryEntry name="Command Group" id="ebd4-eb4c-38d6-ee11" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <rules>
-        <rule name="Command Group" id="07ac-d02c-f932-0583" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+        <rule name="Command Group" id="07ac-d02c-f932-0583" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="54">
           <description>If a Command Group is attached to a friendly unit, that unit gets +1 attack when attacking the enemy. Each friendly unit within 5 cm of a Command Group may use the following rules:
 * After declaring a charge, the unit can (even despite the difficulties or obstacles) roll 3D6 for the charge instead of the roll that it could normally make, and choose the two highest dice rolls to make the charge.
 * The unit can make a special sideways or backwards move up to 10 cm + D6 instead of its standard move or charge.
@@ -61,9 +61,9 @@ At any point during the Heroes actions, a General may issue an order to a friend
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Champion" id="4f06-0f92-65f2-1c81" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+    <categoryEntry name="Champion" id="4f06-0f92-65f2-1c81" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <rules>
-        <rule name="Champion" id="c4a1-9e80-f2d4-d06b" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+        <rule name="Champion" id="c4a1-9e80-f2d4-d06b" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="54">
           <description>If a Champion is attached to a friendly unit, that unit gets +4 attacks when attacking the enemy.</description>
         </rule>
       </rules>
@@ -84,9 +84,9 @@ At any point during the Heroes actions, a General may issue an order to a friend
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Mage" id="ced7-cf0d-3b3f-c563" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+    <categoryEntry name="Mage" id="ced7-cf0d-3b3f-c563" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <rules>
-        <rule name="Mage" id="07a4-4d2a-0f7e-caa2" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
+        <rule name="Mage" id="07a4-4d2a-0f7e-caa2" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="55">
           <description>If a Mage is attached to a friendly unit, that unit gets +1 attack when attacking the enemy. Each Mage gives a friendly army an additional prayer in the cycle. Mages have access to magic spells and items which they can buy before the battle.</description>
         </rule>
       </rules>
@@ -101,9 +101,9 @@ At any point during the Heroes actions, a General may issue an order to a friend
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Legendary Hero" id="b8ea-5e96-acf3-4bca" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
+    <categoryEntry name="Legendary Hero" id="b8ea-5e96-acf3-4bca" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <rules>
-        <rule name="Legendary Hero" id="858e-2344-9b48-804a" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
+        <rule name="Legendary Hero" id="858e-2344-9b48-804a" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="55">
           <description>Extraordinary heroes with their own unique rules. They can be fielded in an army according to their description and requirements.
 
 
@@ -121,31 +121,31 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Sorgax" id="689d-c183-c62d-b3b6" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="86">
+    <categoryEntry name="Sorgax" id="689d-c183-c62d-b3b6" hidden="false" publicationId="37fe-5fde-92c8-655e" page="28">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Dirandis" id="7759-6de2-d314-078c" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+    <categoryEntry name="Dirandis" id="7759-6de2-d314-078c" hidden="false" publicationId="37fe-5fde-92c8-655e" page="32">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Gaeldor" id="8e47-50e0-8500-9a3e" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="92">
+    <categoryEntry name="Gaeldor" id="8e47-50e0-8500-9a3e" hidden="false" publicationId="37fe-5fde-92c8-655e" page="34">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Sheol-morg" id="0f65-5392-ddc8-6a61" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+    <categoryEntry name="Sheol-morg" id="0f65-5392-ddc8-6a61" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Er’Sael" id="59da-0cc8-65e1-9196" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="98">
+    <categoryEntry name="Er’Sael" id="59da-0cc8-65e1-9196" hidden="false" publicationId="37fe-5fde-92c8-655e" page="40">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Sheol-morg Lord of the Abyss" id="4f13-69c6-c113-95b8" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+    <categoryEntry name="Sheol-morg Lord of the Abyss" id="4f13-69c6-c113-95b8" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Sheol-morg Lord Necromancer" id="34fc-0aaa-8ed7-84c3" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+    <categoryEntry name="Sheol-morg Lord Necromancer" id="34fc-0aaa-8ed7-84c3" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Sheol-morg Lord of Sheol-morg" id="2139-b90b-706b-1410" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+    <categoryEntry name="Sheol-morg Lord of Sheol-morg" id="2139-b90b-706b-1410" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
       <description>Helper category for checking army type</description>
     </categoryEntry>
-    <categoryEntry name="Basic Unit" id="7089-e041-3a8b-00af" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+    <categoryEntry name="Basic Unit" id="7089-e041-3a8b-00af" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <constraints>
         <constraint type="min" value="2" field="selections" scope="roster" shared="true" id="76c5-e74f-8129-60cc" includeChildSelections="true"/>
       </constraints>
@@ -157,7 +157,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Elite Unit" id="e020-218e-a38a-c7c5" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+    <categoryEntry name="Elite Unit" id="e020-218e-a38a-c7c5" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <constraints>
         <constraint type="min" value="2" field="selections" scope="roster" shared="true" id="ccb2-226e-afaf-8d77" includeChildSelections="true"/>
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="ff12-d71c-1356-59f8" includeChildSelections="true"/>
@@ -170,7 +170,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Rare Unit" id="4813-f768-c66b-e833" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="84">
+    <categoryEntry name="Rare Unit" id="4813-f768-c66b-e833" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <constraints>
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="cb3f-eaa9-855d-2129" includeChildSelections="true"/>
       </constraints>
@@ -182,7 +182,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Unique Unit" id="9972-b434-5f13-e94b" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+    <categoryEntry name="Unique Unit" id="9972-b434-5f13-e94b" hidden="false" publicationId="37fe-5fde-92c8-655e" page="25">
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="c001-56b1-a0ef-00da" includeChildSelections="true"/>
       </constraints>
@@ -194,17 +194,17 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         </modifier>
       </modifiers>
     </categoryEntry>
-    <categoryEntry name="Mercenary Unit" id="4eea-ffdb-6cfc-9aa0" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e">
+    <categoryEntry name="Mercenary Unit" id="4eea-ffdb-6cfc-9aa0" hidden="false" publicationId="37fe-5fde-92c8-655e" page="74">
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="cbfa-e1eb-3250-5eb1" includeChildSelections="true"/>
       </constraints>
     </categoryEntry>
-    <categoryEntry name="Appendix" id="3337-e6b7-f06f-9aec" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="133"/>
-    <categoryEntry name="Marauders" id="b66e-897e-2874-0011" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="82"/>
+    <categoryEntry name="Appendix" id="3337-e6b7-f06f-9aec" hidden="false" publicationId="37fe-5fde-92c8-655e" page="53"/>
+    <categoryEntry name="Marauders" id="b66e-897e-2874-0011" hidden="false" publicationId="37fe-5fde-92c8-655e" page="24"/>
     <categoryEntry name="Options" id="cbbe-9aca-6aa9-f029" hidden="false">
       <description>Helper category for list building options</description>
     </categoryEntry>
-    <categoryEntry name="Unique Unit Without Limits" id="10d2-30d7-d100-62ec" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="156"/>
+    <categoryEntry name="Unique Unit Without Limits" id="10d2-30d7-d100-62ec" hidden="false" publicationId="37fe-5fde-92c8-655e" page="76"/>
   </categoryEntries>
   <publications>
     <publication name="Argatoria 2nd Edition Rulebook (PDF)" id="30f0-6ecb-d1bf-eb3e" hidden="false" shortName="rulebook" publisherUrl="https://www.spellcrow.com/argatoria-2nd-edition-rulebook-pdf-english-p-1242.html" publisher="Argatoria 2nd Edition Rulebook (PDF) – English" publicationDate="2025-09-27"/>
@@ -498,7 +498,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="27cf-af52-5eba-d235-max" includeChildSelections="true"/>
       </constraints>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Use competitive play rules" hidden="false" id="d93e-ad8b-24f4-06e6" publicationId="30f0-6ecb-d1bf-eb3e" page="132">
+        <selectionEntry type="upgrade" import="true" name="Use competitive play rules" hidden="false" id="d93e-ad8b-24f4-06e6" publicationId="30f0-6ecb-d1bf-eb3e" page="108">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f6b9-2a41-1bc0-008f" includeChildSelections="false"/>
             <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="b180-1ffe-8e7a-aee9" includeChildSelections="false"/>
@@ -553,7 +553,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
             </modifier>
           </modifiers>
           <rules>
-            <rule name="Competitive play" id="791a-77ec-75a7-e3b9" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="132">
+            <rule name="Competitive play" id="791a-77ec-75a7-e3b9" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="108">
               <description>Each player’s army must contain:
 – at least 40 bases for 750 army points
 – at least 50 bases for 1000 army points
@@ -567,7 +567,7 @@ Legendary Heroes cannot repeat in an army, and if both players want to deploy t
         <categoryLink name="Options" hidden="false" id="74e4-4089-081d-a501" targetId="cbbe-9aca-6aa9-f029" primary="true"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Prayers" hidden="false" id="ca9d-9ce5-552a-8956" type="selectionEntry" targetId="a750-0ab0-7a5c-fd16" defaultAmount="1" publicationId="30f0-6ecb-d1bf-eb3e" page="63">
+        <entryLink import="true" name="Prayers" hidden="false" id="ca9d-9ce5-552a-8956" type="selectionEntry" targetId="a750-0ab0-7a5c-fd16" defaultAmount="1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="roster" shared="true" id="a8a8-d706-65d5-49e0-min" includeChildSelections="true"/>
             <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="a8a8-d706-65d5-49e0-max" includeChildSelections="true"/>

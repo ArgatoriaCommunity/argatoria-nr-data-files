@@ -24,7 +24,7 @@
         </rule>
       </rules>
       <entryLinks>
-        <entryLink import="true" name="Artefacts" hidden="false" id="4742-689a-9ed9-fdf4" type="selectionEntryGroup" page="" targetId="6502-887c-b695-528f"/>
+        <entryLink import="true" name="Artefacts" hidden="false" id="4742-689a-9ed9-fdf4" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="d78a-d715-e983-44ff" publicationId="37fe-5fde-92c8-655e" page="27" defaultAmount="1">
@@ -38,7 +38,7 @@
         <categoryLink name="Arox" hidden="false" id="f9e0-9caf-a54c-64af" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic Banners" hidden="false" id="6a61-accf-2d1e-984e" type="selectionEntryGroup" page="" targetId="a82d-5866-f907-b48a"/>
+        <entryLink import="true" name="Magic Banners" hidden="false" id="6a61-accf-2d1e-984e" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Champion of Sun" hidden="false" id="a2fc-2b3c-c4bb-1523" publicationId="37fe-5fde-92c8-655e" page="27">
@@ -136,8 +136,8 @@
         <categoryLink name="Arox" hidden="false" id="1272-0a77-1876-788f" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="e302-3ad0-7a15-b4e2" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2" page=""/>
-        <entryLink import="true" name="Spells &lt;= 6pts" hidden="false" id="9e62-3320-0bdf-715c" type="selectionEntryGroup" targetId="626f-4e1b-4c07-bb02" sortIndex="1" page=""/>
+        <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="e302-3ad0-7a15-b4e2" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2"/>
+        <entryLink import="true" name="Spells &lt;= 6pts" hidden="false" id="9e62-3320-0bdf-715c" type="selectionEntryGroup" targetId="626f-4e1b-4c07-bb02" sortIndex="1"/>
       </entryLinks>
       <profiles>
         <profile name="Mystic of the Reborn" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3db7-318a-73b7-3243" publicationId="37fe-5fde-92c8-655e" page="27">
@@ -158,8 +158,8 @@
         <categoryLink name="Arox" hidden="false" id="3f86-9c5a-8f73-beb2" targetId="e36e-5a5d-a1e6-02ba" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Magic items" hidden="false" id="5c09-2919-1546-e340" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" page="" sortIndex="2"/>
-        <entryLink import="true" name="Spells" hidden="false" id="3056-cc70-ab83-1efb" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" page="" sortIndex="1"/>
+        <entryLink import="true" name="Magic items" hidden="false" id="5c09-2919-1546-e340" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
+        <entryLink import="true" name="Spells" hidden="false" id="3056-cc70-ab83-1efb" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" sortIndex="1"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Trygodrons" hidden="false" id="94ea-6ac8-c835-de96" publicationId="37fe-5fde-92c8-655e" page="27">
@@ -191,7 +191,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="18d0-94cc-ce97-50b7" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Trygodrons" hidden="true" id="3bb5-3920-9631-d209" publicationId="37fe-5fde-92c8-655e" page="27">
+        <selectionEntry type="model" import="true" name="Marauders: Trygodrons" hidden="true" id="3bb5-3920-9631-d209" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -276,7 +276,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="109d-c7b2-45f5-8754" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Golden Guards" hidden="true" id="474c-31c9-d225-b417" publicationId="37fe-5fde-92c8-655e" page="27">
+        <selectionEntry type="model" import="true" name="Marauders: Golden Guards" hidden="true" id="474c-31c9-d225-b417" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>

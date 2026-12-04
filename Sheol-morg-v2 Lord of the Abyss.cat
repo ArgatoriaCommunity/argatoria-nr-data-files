@@ -56,10 +56,10 @@
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <infoLinks>
-            <infoLink name="Amazons" id="2579-f712-0c12-721d" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a" publicationId="30f0-6ecb-d1bf-eb3e" page="66"/>
+            <infoLink name="Amazons" id="2579-f712-0c12-721d" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Priestesses of Enslavement" hidden="true" id="0b51-d2a7-a619-f345" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
+        <selectionEntry type="model" import="true" name="Marauders: Priestesses of Enslavement" hidden="true" id="0b51-d2a7-a619-f345" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -132,7 +132,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Peasants" hidden="true" id="3579-6778-d4dd-d54c" publicationId="37fe-5fde-92c8-655e" page="63">
+        <selectionEntry type="model" import="true" name="Marauders: Peasants" hidden="true" id="3579-6778-d4dd-d54c" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
