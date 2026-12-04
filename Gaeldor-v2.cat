@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="9874-f2e6-7b34-f70a" name="Gaeldor" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="9874-f2e6-7b34-f70a" name="Gaeldor" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="7" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Banners" id="3414-27e1-c3e9-da68" targetId="e6d3-3757-73e4-6ec4"/>
     <catalogueLink type="catalogue" name="Items" id="4127-2843-2dfe-bf56" targetId="9fd1-abc6-119d-b5a5"/>
@@ -9,7 +9,7 @@
     <catalogueLink type="catalogue" name="Default Force Organization" id="2485-ddb4-0ed0-a929" targetId="9521-bb0a-af4b-497a"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Gaeldaukar" hidden="false" id="9b38-dd20-21ab-eeef" defaultAmount="1" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Gaeldaukar" hidden="false" id="9b38-dd20-21ab-eeef" defaultAmount="1" publicationId="37fe-5fde-92c8-655e" page="35">
       <categoryLinks>
         <categoryLink name="General" hidden="false" id="7eb5-9f67-4b55-d0aa" targetId="e196-2339-4bc0-2d4f" primary="true"/>
         <categoryLink name="Hero" hidden="false" id="d6db-dc2c-74dc-9b9c" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
@@ -20,7 +20,7 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
       </costs>
       <profiles>
-        <profile name="Gaeldaukar" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="1486-439a-0d27-da44" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Gaeldaukar" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="1486-439a-0d27-da44" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">2</characteristic>
           </characteristics>
@@ -30,12 +30,12 @@
         <entryLink import="true" name="Artefacts" hidden="false" id="f4a5-6d65-839c-168d" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
       <rules>
-        <rule name="Wrath of the Forest" id="9140-3ac6-3b81-07ff" hidden="false" page="92" publicationId="30f0-6ecb-d1bf-eb3e">
+        <rule name="Wrath of the Forest" id="9140-3ac6-3b81-07ff" hidden="false" page="34" publicationId="37fe-5fde-92c8-655e">
           <description>Basic and Elite Units in the Gaeldor army may change any 1 rolled when moving or charging to a score of 3.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Command Group" hidden="false" id="9c21-c5b9-8673-b5b6" page="93" defaultAmount="1" publicationId="30f0-6ecb-d1bf-eb3e">
+    <selectionEntry type="upgrade" import="true" name="Command Group" hidden="false" id="9c21-c5b9-8673-b5b6" page="35" defaultAmount="1" publicationId="37fe-5fde-92c8-655e">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -49,7 +49,7 @@
         <entryLink import="true" name="Magic Banners" hidden="false" id="b173-69bd-a159-d0af" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Forest" hidden="false" id="5536-b035-4216-99cd" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Champion of Forest" hidden="false" id="5536-b035-4216-99cd" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -81,14 +81,14 @@
         </selectionEntry>
       </selectionEntries>
       <profiles>
-        <profile name="Champion of Forest" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="97a0-4209-4483-7c2b" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Champion of Forest" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="97a0-4209-4483-7c2b" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Before the battle, Champion of Forest allows the army to re-roll when rolling for terrain. When Champion of Forest is attached to a friendly unit engaged in combat, roll a D6 before the fight. A score of 3 or less means the unit gets +1 to S in this cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Beasts" hidden="false" id="f417-aad9-1678-b4a9" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Champion of Beasts" hidden="false" id="f417-aad9-1678-b4a9" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -109,14 +109,14 @@
         <categoryLink name="Gaeldor" hidden="false" id="03d7-206b-541b-b66d" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Champion of Beasts" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="d8a7-2efa-d107-6ef7" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Champion of Beasts" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="d8a7-2efa-d107-6ef7" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Roll a D6 if General failed to issue an order to Amazons on Spiders, Forest Serpents, or Wild Creatures. A score of 4 or less means that General may re-roll the failed score. Champion of Beasts attached to the listed units grants them further +2 attacks to the pool.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Hunt" hidden="false" id="b344-a04b-8da7-2953" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Champion of Hunt" hidden="false" id="b344-a04b-8da7-2953" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -137,14 +137,14 @@
         <categoryLink name="Gaeldor" hidden="false" id="8977-2695-758c-ec03" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Champion of Hunt" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="5787-3ffa-52bb-8954" page="93" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Hunt" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="5787-3ffa-52bb-8954" page="35" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Hunt is attached to a friendly unit engaged in combat, he may roll a D6 whenever the friendly unit attacks. A score of 2 or less means every score of 6 in the Weapon Skill Test counts as a successful hit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Druid" hidden="false" id="e79e-9ec1-fa62-6983" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Druid" hidden="false" id="e79e-9ec1-fa62-6983" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -159,14 +159,14 @@
         <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="7d5b-4d0b-3c0d-e156" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Druid" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="ff8a-3058-6b7e-1b42" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Druid" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="ff8a-3058-6b7e-1b42" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Each friendly unit of Oduns and each Trefloq within 10 cm of Druid can re-roll failed scores during the saving throws (Woodiness).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Beast Master" hidden="false" id="2fa9-57b9-246a-8796" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Beast Master" hidden="false" id="2fa9-57b9-246a-8796" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -181,7 +181,7 @@
         <entryLink import="true" name="Magic items" hidden="false" id="21f0-b36b-136a-9a51" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Trefloq" hidden="false" id="5bdd-3041-231b-f730" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Trefloq" hidden="false" id="5bdd-3041-231b-f730" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="56"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -191,7 +191,7 @@
         <categoryLink name="Gaeldor" hidden="false" id="506d-60bf-fb24-f050" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Trefloq" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="bda7-8663-eddd-75b9" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Trefloq" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="bda7-8663-eddd-75b9" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -209,22 +209,22 @@
         <infoLink name="Woodiness (Save)" id="ac1f-a2ba-de97-fb3c" hidden="false" type="rule" targetId="dd28-cab4-c506-32d8"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Species" id="13eb-354e-8f01-926c" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <selectionEntryGroup name="Species" id="13eb-354e-8f01-926c" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <constraints>
             <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="fdf1-3ec9-1fa3-d117-min" includeChildSelections="true"/>
             <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="fdf1-3ec9-1fa3-d117-max" includeChildSelections="true"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Oak Trefloq" hidden="false" id="0d34-5d10-a1f3-0f7e" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+            <selectionEntry type="upgrade" import="true" name="Oak Trefloq" hidden="false" id="0d34-5d10-a1f3-0f7e" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
               <rules>
-                <rule name="Oak Trefloq" id="4387-3188-1e99-1d35" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+                <rule name="Oak Trefloq" id="4387-3188-1e99-1d35" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
                   <description>Oak Trefloq gains Trample (For each successful score in the Weapon Skill Test, roll an additional D6 for hitting. Additional successful scores do not generate the new ones).</description>
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Elm Trefloq" hidden="false" id="aaf1-4f1a-55ec-b692" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+            <selectionEntry type="upgrade" import="true" name="Elm Trefloq" hidden="false" id="aaf1-4f1a-55ec-b692" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
               <rules>
-                <rule name="Elm Trefloq" id="5dfa-c2a4-67ff-0375" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+                <rule name="Elm Trefloq" id="5dfa-c2a4-67ff-0375" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
                   <description>Elm Trefloq gains Wild Speed (This unit always rolls an additional D6 when moving or charging, regardless of the situation).</description>
                 </rule>
               </rules>
@@ -245,13 +245,13 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Wild Creatures" hidden="false" id="2620-bb32-e15b-6102" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="unit" import="true" name="Wild Creatures" hidden="false" id="2620-bb32-e15b-6102" publicationId="37fe-5fde-92c8-655e" page="35">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="b21a-89a6-b219-98bb" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Gaeldor" hidden="false" id="7ea3-90fd-f71f-3dce" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Wild Creatures" hidden="false" id="e450-92c7-a025-4446" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <selectionEntry type="model" import="true" name="Wild Creatures" hidden="false" id="e450-92c7-a025-4446" publicationId="37fe-5fde-92c8-655e" page="35">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="18"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -261,7 +261,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="7b61-e9cb-09e8-c186" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Wild Creatures" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="9f1f-b604-9057-3d78">
+            <profile name="Wild Creatures" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="9f1f-b604-9057-3d78" publicationId="37fe-5fde-92c8-655e" page="35">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">5</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -274,7 +274,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Wild Creatures" hidden="true" id="74ec-dd4d-9168-e18e" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Wild Creatures" hidden="true" id="74ec-dd4d-9168-e18e" publicationId="37fe-5fde-92c8-655e" page="35">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -320,7 +320,7 @@
         <constraint type="max" value="-1" field="selections" scope="roster" shared="true" id="428b-0a07-b9a6-fff4" includeChildSelections="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Marmydon" hidden="false" id="afb5-9988-c435-5ed5" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Marmydon" hidden="false" id="afb5-9988-c435-5ed5" publicationId="37fe-5fde-92c8-655e" page="35">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="248"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -330,7 +330,7 @@
         <categoryLink name="Gaeldor" hidden="false" id="3046-f93b-c279-1ac2" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Marmydon" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="adb2-cfba-cbc1-98cf" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Marmydon" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="adb2-cfba-cbc1-98cf" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -361,7 +361,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Forest Dragon" hidden="false" id="3f61-0b0b-2652-7af0" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+    <selectionEntry type="model" import="true" name="Forest Dragon" hidden="false" id="3f61-0b0b-2652-7af0" publicationId="37fe-5fde-92c8-655e" page="35">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="2208-c4f0-9792-0c74" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Gaeldor" hidden="false" id="3971-51ed-7a3c-c0a3" targetId="8e47-50e0-8500-9a3e" primary="false"/>
@@ -371,7 +371,7 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
       </costs>
       <profiles>
-        <profile name="Forest Dragon" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="c6c7-ba01-95ba-4438" publicationId="30f0-6ecb-d1bf-eb3e" page="93">
+        <profile name="Forest Dragon" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="c6c7-ba01-95ba-4438" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -389,7 +389,7 @@
         <infoLink name="Fearless" id="d4d3-b3d3-72e7-a24a" hidden="false" type="rule" targetId="94ec-74f8-3927-8a0a"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Mar’hauk" hidden="false" id="5025-79fc-bc26-1474" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+    <selectionEntry type="model" import="true" name="Mar’hauk" hidden="false" id="5025-79fc-bc26-1474" publicationId="37fe-5fde-92c8-655e" page="73">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="43"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -404,27 +404,27 @@
         <categoryLink name="Appendix" hidden="false" id="083d-219c-aa5c-ddb9" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Mar’hauk" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="ffb3-d033-5450-79cf" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Mar’hauk" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="ffb3-d033-5450-79cf" publicationId="37fe-5fde-92c8-655e" page="73">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Mar’hauk mounts a powerful creature called Vitur. Thanks to Vitur, Mar’hauk grants the unit he is attached to +8 attacks.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Ern’s Helm" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="6244-9260-0ab5-e4e1" page="149" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Ern’s Helm" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="6244-9260-0ab5-e4e1" page="73" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">When attached to a friendly unit that has no save, Mar’hauk allows it to benefit from the power of his helm. After being dealt Wounds by an enemy unit, a friendly unit may roll a D6 for each of up to 5 Wounds it has suffered. Each score of 2 or less means a cancelled Wound.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Eagle Talon" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="274a-ab2c-87c7-e8da" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Eagle Talon" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="274a-ab2c-87c7-e8da" publicationId="37fe-5fde-92c8-655e" page="73">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">A friendly unit that Mar’hauk is attached to may re-roll 4 dice in the Wound Test + 1 die for each terrain on the battlefield.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Oaken Shield" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="b1d2-93e7-78c1-dd6b" page="149" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Oaken Shield" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="b1d2-93e7-78c1-dd6b" page="73" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If an enemy unit comes into contact with Mar’hauk, it does not roll for the hero’s death. Instead, Mar’hauk may be immediately placed anywhere up to 20 cm of the enemy unit. The shield can only be used once per battle.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Vitur" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="9223-9944-1ef1-0a47" publicationId="30f0-6ecb-d1bf-eb3e" page="149">
+        <profile name="Vitur" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="9223-9944-1ef1-0a47" publicationId="37fe-5fde-92c8-655e" page="73">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">The unit that Mar’hauk on Vitur is attached to has Fear (After a successful charge with this unit, the enemy unit (but not single model) must take a Panic Test for 1 base. If this unit is a Horde, the enemy must take a Panic Test for 2 bases instead).</characteristic>
           </characteristics>
@@ -433,27 +433,27 @@
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
-    <entryLink import="true" name="Beast Hunters" hidden="false" id="a363-f36a-afad-68f9" type="selectionEntry" targetId="991b-cd2b-4e73-0231">
+    <entryLink import="true" name="Beast Hunters" hidden="false" id="a363-f36a-afad-68f9" type="selectionEntry" targetId="991b-cd2b-4e73-0231" publicationId="37fe-5fde-92c8-655e" page="34">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="10d8-87d7-a0e0-9eb0" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Oduns" hidden="false" id="93f5-0819-4b7b-aaeb" type="selectionEntry" targetId="73f9-b91d-cca2-5c48">
+    <entryLink import="true" name="Oduns" hidden="false" id="93f5-0819-4b7b-aaeb" type="selectionEntry" targetId="73f9-b91d-cca2-5c48" publicationId="37fe-5fde-92c8-655e" page="34">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="8131-d209-6cfe-9f08" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Amazons on Spiders" hidden="false" id="abdf-d3ef-6afb-c9f3" type="selectionEntry" targetId="2da4-abe4-4334-3374">
+    <entryLink import="true" name="Amazons on Spiders" hidden="false" id="abdf-d3ef-6afb-c9f3" type="selectionEntry" targetId="2da4-abe4-4334-3374" publicationId="37fe-5fde-92c8-655e" page="34">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="55d8-20e2-39e7-41c4" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Voraks" hidden="false" id="7a53-7313-ac56-49d9" type="selectionEntry" targetId="b330-741a-7df8-a4d3">
+    <entryLink import="true" name="Voraks" hidden="false" id="7a53-7313-ac56-49d9" type="selectionEntry" targetId="b330-741a-7df8-a4d3" publicationId="37fe-5fde-92c8-655e" page="34">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="9969-026c-2b49-e6c8" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Half-Giants" hidden="false" id="736e-7b28-d10a-9b58" type="selectionEntry" targetId="de9f-fbf5-cf27-3781" publicationId="30f0-6ecb-d1bf-eb3e" page="92">
+    <entryLink import="true" name="Half-Giants" hidden="false" id="736e-7b28-d10a-9b58" type="selectionEntry" targetId="de9f-fbf5-cf27-3781" publicationId="37fe-5fde-92c8-655e" page="34">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="54c9-3f82-48ff-122a" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
@@ -462,7 +462,7 @@
         <modifier type="set" value="Marauders: Iron Oaks" field="name" affects="self.entries.27ca-a135-f9fd-2fd3"/>
       </modifiers>
     </entryLink>
-    <entryLink import="true" name="Slagors" hidden="false" id="3959-35cb-1e6d-4d27" type="selectionEntry" targetId="4752-506a-07a2-4520" publicationId="30f0-6ecb-d1bf-eb3e" page="92">
+    <entryLink import="true" name="Slagors" hidden="false" id="3959-35cb-1e6d-4d27" type="selectionEntry" targetId="4752-506a-07a2-4520" publicationId="37fe-5fde-92c8-655e" page="34">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="199b-c538-7dea-4671" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
@@ -476,7 +476,7 @@
         <categoryLink name="Gaeldor" hidden="false" id="a35b-2722-d990-12ed" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Oduns" hidden="false" id="e32c-e326-63da-1942" type="selectionEntry" publicationId="30f0-6ecb-d1bf-eb3e" page="75" targetId="73f9-b91d-cca2-5c48">
+    <entryLink import="true" name="Oduns" hidden="false" id="e32c-e326-63da-1942" type="selectionEntry" publicationId="30f0-6ecb-d1bf-eb3e" page="65" targetId="73f9-b91d-cca2-5c48">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="23ac-977d-9809-443b" targetId="8e47-50e0-8500-9a3e" primary="false"/>
         <categoryLink name="Banner of the Ancient Forest: Old Ones" hidden="false" id="66a5-0782-3e65-c368" targetId="ad34-8c86-370d-3884" primary="false"/>
@@ -487,7 +487,7 @@
         <modifier type="set" value="Marauders: Old Ones" field="name" affects="self.entries.0f74-6a6f-1730-f642"/>
       </modifiers>
       <profiles>
-        <profile name="Old Ones" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c5c0-dbbd-c73b-ff93" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Old Ones" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c5c0-dbbd-c73b-ff93" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Old Ones possess the same characteristics and abilities as Oduns, but they can also cast a Language of Beasts spell during their activation, following the general rules and conditions – see Magic spells.</characteristic>
           </characteristics>

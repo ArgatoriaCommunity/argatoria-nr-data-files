@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="3c37-26cb-3246-fc2d" name="Sheol-morg: common" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="5" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="3c37-26cb-3246-fc2d" name="Sheol-morg: common" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Banners" id="f342-dd7c-be6b-5a3b" targetId="e6d3-3757-73e4-6ec4"/>
     <catalogueLink type="catalogue" name="Items" id="0eb2-1f28-3495-8b6c" targetId="9fd1-abc6-119d-b5a5"/>
@@ -8,7 +8,7 @@
     <catalogueLink type="catalogue" name="Banner of God Nathel Units" id="10b2-c2ac-222f-6f05" targetId="9a20-8d65-b4d3-37ed" importRootEntries="true"/>
   </catalogueLinks>
   <sharedSelectionEntries>
-    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="8628-e889-806c-329b" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="8628-e889-806c-329b" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -21,7 +21,7 @@
         <entryLink import="true" name="Magic Banners" hidden="false" id="80c8-67d9-4f79-04d5" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Gehenna" hidden="false" id="76d6-c179-393e-0aa4" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Champion of Gehenna" hidden="false" id="76d6-c179-393e-0aa4" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -41,14 +41,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Gehenna" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3cd3-8f62-efa0-7804" page="97" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Gehenna" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3cd3-8f62-efa0-7804" page="39" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Gehenna is attached to a friendly unit engaged in combat, roll a D6 before the fight. A score of 3 or less means that one stat (except W) of the unit can be increased by 1 until the end of the cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Hordes" hidden="false" id="7c9f-c971-5469-4b74" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Champion of Hordes" hidden="false" id="7c9f-c971-5469-4b74" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -68,14 +68,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Hordes" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2663-2bf4-ef32-8b25" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <profile name="Champion of Hordes" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2663-2bf4-ef32-8b25" publicationId="37fe-5fde-92c8-655e" page="39">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Roll a D6 if the unit with Champion of Hordes attached made a successful charge or has been charged. A score of 3 or less means the unit which has at least 12 bases may re-roll all failed scores in the Weapon Skill Test, and if the unit was not a Horde or it lost the Horde rule, it gains (regains) the Horde rule.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of the Dark Gods" hidden="false" id="bd52-5ff4-5096-b19d" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Champion of the Dark Gods" hidden="false" id="bd52-5ff4-5096-b19d" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="16"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -95,14 +95,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of the Dark Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c481-2ea4-cffa-f638" page="97" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of the Dark Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c481-2ea4-cffa-f638" page="39" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If Champion of the Dark Gods is attached to a friendly unit engaged in combat, he always adds +5 attacks instead of +4. In addition, you may roll a D6 before the enemy unit’s attacks. A score of 3 or less means the enemy must, according to your choice, re-roll all successful scores in the Weapon Skill Test or the Wound Test.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Curser" hidden="false" id="f4f8-e737-12f1-f494" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Curser" hidden="false" id="f4f8-e737-12f1-f494" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -116,14 +116,14 @@
         <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="3b20-c03d-1fa5-a0b1" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Curser" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="10fd-ab1e-9a28-8422" page="97" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Curser" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="10fd-ab1e-9a28-8422" page="39" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">All enemy units within 30 cm of Curser get -2 cm to the charge range.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Warlock" hidden="false" id="8eea-e7f4-fc9c-e914" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Warlock" hidden="false" id="8eea-e7f4-fc9c-e914" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -137,19 +137,19 @@
         <entryLink import="true" name="Magic items" hidden="false" id="db68-da80-358d-69d3" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Warlock" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="f623-80d9-9670-519f" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <profile name="Warlock" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="f623-80d9-9670-519f" publicationId="37fe-5fde-92c8-655e" page="39">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">All friendly units within 20 cm of Warlock may re-roll a failed Prayer Test when praying for Fury.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Dark Fauns" hidden="false" id="63e4-84cd-44d4-f39e" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+    <selectionEntry type="unit" import="true" name="Dark Fauns" hidden="false" id="63e4-84cd-44d4-f39e" publicationId="37fe-5fde-92c8-655e" page="38">
       <categoryLinks>
         <categoryLink name="Elite Unit" hidden="false" id="ec53-1e15-1615-d80d" targetId="e020-218e-a38a-c7c5" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Dark Fauns" hidden="false" id="946e-df2e-da0f-b0b0" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+        <selectionEntry type="model" import="true" name="Dark Fauns" hidden="false" id="946e-df2e-da0f-b0b0" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="21"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -159,7 +159,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="50bf-61d2-6468-c4b2" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Dark Fauns" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="4698-cbe1-c724-db44" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+            <profile name="Dark Fauns" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="4698-cbe1-c724-db44" publicationId="37fe-5fde-92c8-655e" page="38">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -172,7 +172,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Dark Fauns" hidden="true" id="90b4-34e5-0e55-52bc" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Dark Fauns" hidden="true" id="90b4-34e5-0e55-52bc" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -207,9 +207,9 @@
         <infoLink name="Immunity" id="99b8-1011-cd65-1adf" hidden="false" type="rule" targetId="77c4-c412-b3ce-56e7"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Horned Warriors" hidden="false" id="7e68-13bb-f148-1d2e" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+    <selectionEntry type="unit" import="true" name="Horned Warriors" hidden="false" id="7e68-13bb-f148-1d2e" publicationId="37fe-5fde-92c8-655e" page="38">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Horned Warriors" hidden="false" id="0b8c-a7a6-bdbe-0532" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+        <selectionEntry type="model" import="true" name="Horned Warriors" hidden="false" id="0b8c-a7a6-bdbe-0532" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -219,7 +219,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="036f-4f7e-c9f3-53c7" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Horned Warriors" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="865c-e714-db29-8983" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+            <profile name="Horned Warriors" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="865c-e714-db29-8983" publicationId="37fe-5fde-92c8-655e" page="38">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -232,7 +232,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Horned Warriors" hidden="true" id="1a8c-21a7-ffa2-9d65" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Horned Warriors" hidden="true" id="1a8c-21a7-ffa2-9d65" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -276,9 +276,9 @@
         </infoLink>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Truhlaks" hidden="false" id="fe8b-bebf-15f2-666e" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+    <selectionEntry type="unit" import="true" name="Truhlaks" hidden="false" id="fe8b-bebf-15f2-666e" publicationId="37fe-5fde-92c8-655e" page="38">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Skeletons" hidden="false" id="d5ff-5fd2-894c-f853" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+        <selectionEntry type="model" import="true" name="Skeletons" hidden="false" id="d5ff-5fd2-894c-f853" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="7"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -288,7 +288,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="6ebf-2df1-75b8-b65f" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Skeletons" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="3991-d6c4-9fd2-8776" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+            <profile name="Skeletons" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="3991-d6c4-9fd2-8776" publicationId="37fe-5fde-92c8-655e" page="38">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -301,7 +301,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Truhlaks" hidden="true" id="3bbe-665f-3bd1-848d" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Truhlaks" hidden="true" id="3bbe-665f-3bd1-848d" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -339,9 +339,9 @@
         <infoLink name="Corpse Horde" id="c5d4-75e3-d67f-61a5" hidden="false" type="rule" targetId="8052-918d-4b65-e890"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Ritual Guardians" hidden="false" id="526a-dcd7-0acd-4e5b" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+    <selectionEntry type="unit" import="true" name="Ritual Guardians" hidden="false" id="526a-dcd7-0acd-4e5b" publicationId="37fe-5fde-92c8-655e" page="38">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Kozars" hidden="false" id="b428-74d6-5894-e6e9" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+        <selectionEntry type="model" import="true" name="Kozars" hidden="false" id="b428-74d6-5894-e6e9" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -351,7 +351,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="8a0b-f9f0-8d72-cde5" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Kozars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="8c70-dc68-abfb-2052">
+            <profile name="Kozars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="8c70-dc68-abfb-2052" publicationId="37fe-5fde-92c8-655e" page="38">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -364,7 +364,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Ritual Guardians" hidden="true" id="d282-c300-b043-1296" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Ritual Guardians" hidden="true" id="d282-c300-b043-1296" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -408,12 +408,12 @@
         </infoLink>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Truhlaks on Fallen Ogars" hidden="false" id="ca96-718c-b8de-69eb" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+    <selectionEntry type="unit" import="true" name="Truhlaks on Fallen Ogars" hidden="false" id="ca96-718c-b8de-69eb" publicationId="37fe-5fde-92c8-655e" page="38">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="319f-c762-a5eb-0782" targetId="4813-f768-c66b-e833" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Truhlaks on Fallen Ogars" hidden="false" id="f5ac-6dab-cc26-7caa" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+        <selectionEntry type="model" import="true" name="Truhlaks on Fallen Ogars" hidden="false" id="f5ac-6dab-cc26-7caa" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="19"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -423,7 +423,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="2b1a-bd4e-66bd-c53d" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Truhlaks on Fallen Ogars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="975f-4c5f-6dcc-e44a" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+            <profile name="Truhlaks on Fallen Ogars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="975f-4c5f-6dcc-e44a" publicationId="37fe-5fde-92c8-655e" page="38">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -436,7 +436,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Truhlaks on Fallen Ogars" hidden="true" id="70be-9df3-637a-c841" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Truhlaks on Fallen Ogars" hidden="true" id="70be-9df3-637a-c841" publicationId="37fe-5fde-92c8-655e" page="38">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -473,7 +473,7 @@
         <infoLink name="Creature" id="b3ac-c80a-1b70-9448" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Minotaur" hidden="false" id="8b88-0927-59f1-6dd8" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+    <selectionEntry type="model" import="true" name="Minotaur" hidden="false" id="8b88-0927-59f1-6dd8" publicationId="37fe-5fde-92c8-655e" page="38">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="52"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -482,7 +482,7 @@
         <categoryLink name="Rare Unit" hidden="false" id="6813-1d67-8180-1dc3" targetId="4813-f768-c66b-e833" primary="true"/>
       </categoryLinks>
       <profiles>
-        <profile name="Minotaur" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="b15c-f108-0623-0ebc" publicationId="30f0-6ecb-d1bf-eb3e" page="96">
+        <profile name="Minotaur" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="b15c-f108-0623-0ebc" publicationId="37fe-5fde-92c8-655e" page="38">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -499,12 +499,12 @@
         <infoLink name="Amok" id="2744-e39e-6d9b-a952" hidden="false" type="rule" targetId="771b-02ba-84cd-e14f"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Black Knights on Horgars" hidden="false" id="b94e-c308-d93f-1376" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="unit" import="true" name="Black Knights on Horgars" hidden="false" id="b94e-c308-d93f-1376" publicationId="37fe-5fde-92c8-655e" page="39">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="a4bc-908d-6d23-2657" targetId="9972-b434-5f13-e94b" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Black Knights on Horgars" hidden="false" id="73a8-479f-f697-d053" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <selectionEntry type="model" import="true" name="Black Knights on Horgars" hidden="false" id="73a8-479f-f697-d053" publicationId="37fe-5fde-92c8-655e" page="39">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="27"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -514,7 +514,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="fb57-f63d-bbb3-298d" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Black Knights on Horgars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="ca5c-74a6-700d-e2a5" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+            <profile name="Black Knights on Horgars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="ca5c-74a6-700d-e2a5" publicationId="37fe-5fde-92c8-655e" page="39">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -527,7 +527,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Black Knights on Horgars" hidden="true" id="1e5a-a1e7-ccf3-0b76" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Black Knights on Horgars" hidden="true" id="1e5a-a1e7-ccf3-0b76" publicationId="37fe-5fde-92c8-655e" page="39">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -565,12 +565,12 @@
         <infoLink name="Immunity" id="52a2-36e1-e1ef-7dbe" hidden="false" type="rule" targetId="77c4-c412-b3ce-56e7"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Hybrids" hidden="false" id="4909-f0f4-7f17-cefe" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="unit" import="true" name="Hybrids" hidden="false" id="4909-f0f4-7f17-cefe" publicationId="37fe-5fde-92c8-655e" page="39">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="8319-047f-5961-4918" targetId="9972-b434-5f13-e94b" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Hybrids" hidden="false" id="9a3f-75d8-c3d2-f5d4" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <selectionEntry type="model" import="true" name="Hybrids" hidden="false" id="9a3f-75d8-c3d2-f5d4" publicationId="37fe-5fde-92c8-655e" page="39">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="17"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -580,7 +580,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="82e5-b3cf-8937-9553" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Hybrids" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="6f0b-3bfd-c3f6-a104" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+            <profile name="Hybrids" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="6f0b-3bfd-c3f6-a104" publicationId="37fe-5fde-92c8-655e" page="39">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">5</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -593,7 +593,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Hybrids" hidden="true" id="09b5-5f58-5a7a-c4a0" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Hybrids" hidden="true" id="09b5-5f58-5a7a-c4a0" publicationId="37fe-5fde-92c8-655e" page="39">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -629,7 +629,7 @@
         <infoLink name="Creature" id="e5b1-b2d3-474f-b413" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Hydra" hidden="false" id="dc4c-ac3a-bbe6-2cec" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Hydra" hidden="false" id="dc4c-ac3a-bbe6-2cec" publicationId="37fe-5fde-92c8-655e" page="39">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="83"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -638,7 +638,7 @@
         <categoryLink name="Unique Unit" hidden="false" id="c580-e10d-c44c-4d8c" targetId="9972-b434-5f13-e94b" primary="true"/>
       </categoryLinks>
       <profiles>
-        <profile name="Hydra" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="40a3-6c9b-c811-37af" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <profile name="Hydra" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="40a3-6c9b-c811-37af" publicationId="37fe-5fde-92c8-655e" page="39">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">2</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -656,7 +656,7 @@
         <infoLink name="Dark Vomit" id="66c9-83a0-bd0f-6551" hidden="false" type="rule" targetId="508c-d887-a95b-6ea1"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Ahsids" hidden="false" id="f554-1c2a-bc3a-624d" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+    <selectionEntry type="unit" import="true" name="Ahsids" hidden="false" id="f554-1c2a-bc3a-624d" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
       <constraints>
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="2195-74d6-ce66-71ca" includeChildSelections="true"/>
       </constraints>
@@ -664,7 +664,7 @@
         <categoryLink name="Basic Unit" hidden="false" id="7c72-eeb3-3d98-dff1" targetId="7089-e041-3a8b-00af" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Barbarians" hidden="false" id="fbbf-8c48-3cdb-dc2e" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <selectionEntry type="model" import="true" name="Barbarians" hidden="false" id="fbbf-8c48-3cdb-dc2e" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -674,10 +674,10 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="e98e-08a2-0815-e171" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Barbarians" id="a28a-3ed6-1448-5bd9" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60" publicationId="30f0-6ecb-d1bf-eb3e" page="77"/>
+            <infoLink name="Barbarians" id="a28a-3ed6-1448-5bd9" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60" publicationId="30f0-6ecb-d1bf-eb3e" page="67"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Ahsids" hidden="true" id="2fcc-862c-1567-9abb" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Ahsids" hidden="true" id="2fcc-862c-1567-9abb" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -708,10 +708,10 @@
         </selectionEntry>
       </selectionEntries>
       <rules>
-        <rule name="Possession" id="5250-5362-ed55-b918" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <rule name="Possession" id="5250-5362-ed55-b918" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <description>When charged by the Ahsids, the enemy unit (but not single model) must take a Cold Blood Test. If the enemy unit fails the test and has an Action Die, it gets -1 to WS until the end of the cycle. If the enemy unit fails the test and does not have an Action Die, it must take a Panic Test for 3 bases.</description>
         </rule>
-        <rule name="Human Monsters" id="54d9-017f-637f-7060" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <rule name="Human Monsters" id="54d9-017f-637f-7060" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <description>As long as this unit has at least two full ranks, it has +1 to S.</description>
         </rule>
       </rules>

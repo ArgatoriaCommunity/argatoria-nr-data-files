@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="8971-e576-a1e6-f7f5" name="Dirandis" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="8" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="8971-e576-a1e6-f7f5" name="Dirandis" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="9" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Banners" id="cc42-fe10-8d98-3386" targetId="e6d3-3757-73e4-6ec4"/>
     <catalogueLink type="catalogue" name="Items" id="43ad-0573-4b51-2b2f" targetId="9fd1-abc6-119d-b5a5"/>
@@ -9,7 +9,7 @@
     <catalogueLink type="catalogue" name="Default Force Organization" id="21b8-7456-323f-b23b" targetId="9521-bb0a-af4b-497a"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Great Hunter" hidden="false" id="aba1-a89b-9784-2df5" publicationId="30f0-6ecb-d1bf-eb3e" page="91" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Great Hunter" hidden="false" id="aba1-a89b-9784-2df5" publicationId="37fe-5fde-92c8-655e" page="33" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="30"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -20,12 +20,12 @@
         <categoryLink name="Dirandis" hidden="false" id="5a3e-d0b5-55eb-5843" targetId="7759-6de2-d314-078c" primary="false"/>
       </categoryLinks>
       <rules>
-        <rule name="Devoted to Gods" id="ba17-1da5-d4ff-c3f4" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+        <rule name="Devoted to Gods" id="ba17-1da5-d4ff-c3f4" hidden="false" publicationId="37fe-5fde-92c8-655e" page="32">
           <description>Basic and Elite Units in the Dirandis army may re-roll failed Prayer Tests.</description>
         </rule>
       </rules>
       <profiles>
-        <profile name="Great Hunter" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="8c12-e26d-0203-6aab" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+        <profile name="Great Hunter" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="8c12-e26d-0203-6aab" publicationId="37fe-5fde-92c8-655e" page="33">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">3</characteristic>
           </characteristics>
@@ -35,7 +35,7 @@
         <entryLink import="true" name="Artefacts" hidden="false" id="e47a-eee4-f8b4-5649" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="0efd-3259-c6b7-db17" publicationId="30f0-6ecb-d1bf-eb3e" page="91" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="0efd-3259-c6b7-db17" publicationId="37fe-5fde-92c8-655e" page="33" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -49,7 +49,7 @@
         <entryLink import="true" name="Magic Banners" hidden="false" id="93d7-d3db-aa49-1f71" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Ice" hidden="false" id="3081-8070-0dd7-9e02" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+    <selectionEntry type="model" import="true" name="Champion of Ice" hidden="false" id="3081-8070-0dd7-9e02" publicationId="37fe-5fde-92c8-655e" page="33">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -70,14 +70,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Ice" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="df17-c19f-6ca6-dd64" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+        <profile name="Champion of Ice" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="df17-c19f-6ca6-dd64" publicationId="37fe-5fde-92c8-655e" page="33">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Ice is attached to a friendly unit engaged in combat, roll a D6 before the enemy attacks. A score of 3 or less means that the enemy gets -1 to WS until the end of the cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Fire" hidden="false" id="3941-1f25-eca7-71f4" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+    <selectionEntry type="model" import="true" name="Champion of Fire" hidden="false" id="3941-1f25-eca7-71f4" publicationId="37fe-5fde-92c8-655e" page="33">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -98,14 +98,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Fire" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="eced-cd34-b381-2eb9" page="91" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Fire" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="eced-cd34-b381-2eb9" page="33" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">When Champion of Fire is attached to a friendly unit engaged in combat, roll a D6 before the fight. A score of 3 or less means the unit gets 3 additional dice in the Wound Test until the end of the cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Storm" hidden="false" id="d39f-4ba0-d8a3-110a" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+    <selectionEntry type="model" import="true" name="Champion of Storm" hidden="false" id="d39f-4ba0-d8a3-110a" publicationId="37fe-5fde-92c8-655e" page="33">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -126,14 +126,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Storm" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="e720-3c44-2228-d342" page="91" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Storm" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="e720-3c44-2228-d342" page="33" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">After activating Champion of Storm, choose target enemy unit within 30 cm and roll a D6 for each full rank in that unit. Each score of 4 or less means that the chosen unit is dealt 1 Wound with no saves permitted.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Fortune-teller" hidden="false" id="ba85-6b38-33e0-4758" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+    <selectionEntry type="model" import="true" name="Fortune-teller" hidden="false" id="ba85-6b38-33e0-4758" publicationId="37fe-5fde-92c8-655e" page="33">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -148,14 +148,14 @@
         <entryLink import="true" name="Magic Items &lt;= 6pts" hidden="false" id="0a2a-fc1f-e3f4-4577" type="selectionEntryGroup" targetId="e75a-cbeb-298b-78ea" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Fortune-teller" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="628f-ab8d-4b82-a606" page="91" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Fortune-teller" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="628f-ab8d-4b82-a606" page="33" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If Fortune-teller is within 10 cm of Great Hunter during the Activation Roll, the player can roll a D6 once per cycle. A score of 3 or less means that the result obtained in the Activation Roll may be modified by +1 or -2. At least one unit must be activated.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Priest of the Old Gods" hidden="false" id="a94a-0341-5aa3-0e22" publicationId="30f0-6ecb-d1bf-eb3e" page="91">
+    <selectionEntry type="model" import="true" name="Priest of the Old Gods" hidden="false" id="a94a-0341-5aa3-0e22" publicationId="37fe-5fde-92c8-655e" page="33">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -170,20 +170,20 @@
         <entryLink import="true" name="Magic items" hidden="false" id="09b0-070d-55c1-7bc9" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Priest of the Old Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="7d10-c50d-be94-e7ee" page="91" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Priest of the Old Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="7d10-c50d-be94-e7ee" page="33" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">As long as Priest of the Old Gods is on the battlefield, one more friendly unit can pray during the cycle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Sasquatches" hidden="false" id="a346-c0fa-1191-c35c" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+    <selectionEntry type="unit" import="true" name="Sasquatches" hidden="false" id="a346-c0fa-1191-c35c" publicationId="37fe-5fde-92c8-655e" page="32">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="8eca-d222-de8e-0c3d" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Dirandis" hidden="false" id="d105-7be5-dabb-951f" targetId="7759-6de2-d314-078c" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Sasquatches" hidden="false" id="36c7-decf-6e07-439f" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+        <selectionEntry type="model" import="true" name="Sasquatches" hidden="false" id="36c7-decf-6e07-439f" publicationId="37fe-5fde-92c8-655e" page="32">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -193,7 +193,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="9bdf-2a4a-bf30-d276" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Sasquatches" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="a616-fa45-c5a7-8c2a">
+            <profile name="Sasquatches" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="a616-fa45-c5a7-8c2a" publicationId="37fe-5fde-92c8-655e" page="32">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">5</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -206,7 +206,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Sasquatches" hidden="true" id="a562-cba5-baae-457f" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Sasquatches" hidden="true" id="a562-cba5-baae-457f" publicationId="37fe-5fde-92c8-655e" page="32">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -240,13 +240,13 @@
         <infoLink name="Ambush" id="d840-38ad-fcaf-f575" hidden="false" type="rule" targetId="2c1c-f488-30b0-95e7"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Wilhars" hidden="false" id="5d2d-72cd-04e7-c7c5" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+    <selectionEntry type="unit" import="true" name="Wilhars" hidden="false" id="5d2d-72cd-04e7-c7c5" publicationId="37fe-5fde-92c8-655e" page="32">
       <categoryLinks>
         <categoryLink name="Unique Unit" hidden="false" id="7090-4070-d9dd-72a7" targetId="9972-b434-5f13-e94b" primary="true"/>
         <categoryLink name="Dirandis" hidden="false" id="598b-2271-6251-e947" targetId="7759-6de2-d314-078c" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Wilhars" hidden="false" id="2df7-58b1-92da-a772" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+        <selectionEntry type="model" import="true" name="Wilhars" hidden="false" id="2df7-58b1-92da-a772" publicationId="37fe-5fde-92c8-655e" page="32">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="17"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -256,7 +256,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="8682-81ab-0288-a028" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Wilhars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="b0e0-7161-6ace-7a16">
+            <profile name="Wilhars" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="b0e0-7161-6ace-7a16" publicationId="37fe-5fde-92c8-655e" page="32">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">15</characteristic>
@@ -269,7 +269,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Wilhars" hidden="true" id="296c-f36a-5a42-0b20" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Wilhars" hidden="true" id="296c-f36a-5a42-0b20" publicationId="37fe-5fde-92c8-655e" page="32">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -302,7 +302,7 @@
       <infoLinks>
         <infoLink name="Wild Speed" id="e55c-c18d-2fff-b0f7" hidden="false" type="rule" targetId="7ac5-4cf6-8848-17ac"/>
         <infoLink name="Creature" id="e07d-ca32-d8c3-edf4" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
-        <infoLink name="Frenzy" id="ae19-770c-0638-d7b8" hidden="true" type="rule" publicationId="30f0-6ecb-d1bf-eb3e" page="75" targetId="7fdc-a240-9260-7197">
+        <infoLink name="Frenzy" id="ae19-770c-0638-d7b8" hidden="true" type="rule" publicationId="30f0-6ecb-d1bf-eb3e" page="65" targetId="7fdc-a240-9260-7197">
           <modifiers>
             <modifier type="set" value="false" field="hidden">
               <conditions>
@@ -324,16 +324,16 @@
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Northern Guard" hidden="false" id="7f17-bcef-0934-d221" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+    <selectionEntry type="unit" import="true" name="Northern Guard" hidden="false" id="7f17-bcef-0934-d221" publicationId="37fe-5fde-92c8-655e" page="80">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="0ad8-ed98-e94f-564e" targetId="4813-f768-c66b-e833" primary="true"/>
         <categoryLink name="Dirandis" hidden="false" id="e78b-e336-8118-413d" targetId="7759-6de2-d314-078c" primary="false"/>
         <categoryLink name="Appendix" hidden="false" id="26ad-5968-ae0f-c3f5" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Northern Guard" hidden="false" id="d716-33bc-148f-e2c7" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+        <selectionEntry type="model" import="true" name="Northern Guard" hidden="false" id="d716-33bc-148f-e2c7" publicationId="37fe-5fde-92c8-655e" page="80">
           <costs>
-            <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="18"/>
+            <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="16"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <constraints>
@@ -341,7 +341,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="d991-5741-58f4-e2a2" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Northern Guard" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="ee07-218f-bfc9-3f8d" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+            <profile name="Northern Guard" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="ee07-218f-bfc9-3f8d" publicationId="37fe-5fde-92c8-655e" page="80">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -354,7 +354,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Northern Guard" hidden="true" id="6dec-9fe2-e330-dfff" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Northern Guard" hidden="true" id="6dec-9fe2-e330-dfff" publicationId="37fe-5fde-92c8-655e" page="80">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -388,15 +388,15 @@
         <infoLink name="Master Ambush" id="2489-8b7c-473b-573e" hidden="false" type="rule" targetId="1640-d67f-6d92-a6e6"/>
       </infoLinks>
       <rules>
-        <rule name="Counter" id="49a1-71d2-69ef-a0f3" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+        <rule name="Counter" id="49a1-71d2-69ef-a0f3" hidden="false" publicationId="37fe-5fde-92c8-655e" page="80">
           <description>If an enemy unit charged the Northern Guard unit, the Northern Guard unit will benefit from charge bonuses during its next activation in this cycle.</description>
         </rule>
-        <rule name="Perfect Shield Defence. (Save)" id="973d-1053-62c9-dc1d" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+        <rule name="Perfect Shield Defence. (Save)" id="973d-1053-62c9-dc1d" hidden="false" publicationId="37fe-5fde-92c8-655e" page="80">
           <description>For each Wound this unit is dealt, roll a D6 for Perfect Shield Defence. Each score of 2 or 1 means a cancelled Wound.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Winter Songs" hidden="false" id="dad7-45ea-8d55-6ae8" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+    <selectionEntry type="model" import="true" name="Champion of Winter Songs" hidden="false" id="dad7-45ea-8d55-6ae8" publicationId="37fe-5fde-92c8-655e" page="80">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -440,14 +440,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Winter Songs" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="566b-b85b-848e-2f8c" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+        <profile name="Champion of Winter Songs" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="566b-b85b-848e-2f8c" publicationId="37fe-5fde-92c8-655e" page="80">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If the Champion is attached to a friendly Northern Guard or Sasquatches unit, you may roll a D6. On a score of 4 or less, until the end of the cycle the unit may increase its LD to 8 or reduce it to 4, depending on the situation.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Northern Guard" hidden="false" id="3bed-79d8-c3a9-6ab9" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+    <selectionEntry type="model" import="true" name="Champion of Northern Guard" hidden="false" id="3bed-79d8-c3a9-6ab9" publicationId="37fe-5fde-92c8-655e" page="80">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="13"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -491,14 +491,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Northern Guard" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="26b9-7b6f-4453-40d4" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+        <profile name="Champion of Northern Guard" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="26b9-7b6f-4453-40d4" publicationId="37fe-5fde-92c8-655e" page="80">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">If an enemy unit makes a successful charge against the Northern Guard unit that has this Champion attached, you may roll a D6. The result is the number of attacks the enemy must subtract from their pool.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion with Snow Horn" hidden="false" id="3b19-f204-883a-7a4d" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+    <selectionEntry type="model" import="true" name="Champion with Snow Horn" hidden="false" id="3b19-f204-883a-7a4d" publicationId="37fe-5fde-92c8-655e" page="80">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="16"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -542,14 +542,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion with Snow Horn" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="f163-68e5-d22a-4bbc" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+        <profile name="Champion with Snow Horn" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="f163-68e5-d22a-4bbc" publicationId="37fe-5fde-92c8-655e" page="80">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Once per battle, the Champion with Snow Horn may roll a D6 to summon a Sasquatches unit onto the battlefield. On a result of 3 or less, you may place a rank of 4 Sasquatch bases within 15 cm of the Champion and at least 5 cm away from any enemy, facing any direction, without an Action Die.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Priest of Gunnar" hidden="false" id="6566-0b65-6574-10de" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+    <selectionEntry type="model" import="true" name="Priest of Gunnar" hidden="false" id="6566-0b65-6574-10de" publicationId="37fe-5fde-92c8-655e" page="80">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -596,7 +596,7 @@
         <entryLink import="true" name="Magic items" hidden="false" id="dce8-54bd-22da-1842" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
         <entryLink import="true" name="Spells" hidden="false" id="4e8d-855c-6872-13fa" type="selectionEntryGroup" targetId="ff1a-1e2a-e88c-753c" sortIndex="1">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Intense Blizzard" hidden="false" id="d75c-3429-96a7-886a" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+            <selectionEntry type="upgrade" import="true" name="Intense Blizzard" hidden="false" id="d75c-3429-96a7-886a" publicationId="37fe-5fde-92c8-655e" page="80">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b226-5b8e-294f-c8fe-min"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b226-5b8e-294f-c8fe-max"/>
@@ -615,7 +615,7 @@
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Vohdalir The Fearless" hidden="false" id="49ee-a8e2-2e36-3db5" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+    <selectionEntry type="model" import="true" name="Vohdalir The Fearless" hidden="false" id="49ee-a8e2-2e36-3db5" publicationId="37fe-5fde-92c8-655e" page="81">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="44"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -630,22 +630,22 @@
         <categoryLink name="Dirandis" hidden="false" id="32f8-9446-6e5d-331b" targetId="7759-6de2-d314-078c" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Ancient Ancestral Axe" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="80a9-7421-2826-8fef" publicationId="30f0-6ecb-d1bf-eb3e" page="161">
+        <profile name="Ancient Ancestral Axe" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="80a9-7421-2826-8fef" publicationId="37fe-5fde-92c8-655e" page="81">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">This axe, passed down through generations, allows Vohdalir and his companion Etho to grant a friendly unit they are attached to +8 attacks. Additionally, no saves are permitted against the attacks of the unit with Vohdalir attached.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Etho the Grim" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="93a8-cc24-e599-da61" publicationId="30f0-6ecb-d1bf-eb3e" page="161">
+        <profile name="Etho the Grim" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="93a8-cc24-e599-da61" publicationId="37fe-5fde-92c8-655e" page="81">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">This brooding Gridon may turn into a volcano of fury during combat, striking enemies with reckless abandon. If the unit with Vohdalir attached charges, roll a D6 to see if Etho goes into a frenzy. On a score of 3 or less, Etho is enraged, and you may add +D6 attacks to the unit’s total. If the result is 6, roll another D6 and add those attacks as well. If you get a 6 again, roll another D6 for further additional attacks.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Wolf Crown" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="4ef7-766e-adaa-af56" publicationId="30f0-6ecb-d1bf-eb3e" page="161">
+        <profile name="Wolf Crown" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="4ef7-766e-adaa-af56" publicationId="37fe-5fde-92c8-655e" page="81">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">When attached to a unit of Wolf Maidens or Wilhars, Vohdalir increases their WS to 4.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Fear Only the Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="aade-79ec-6090-1273" publicationId="30f0-6ecb-d1bf-eb3e" page="161">
+        <profile name="Fear Only the Gods" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="aade-79ec-6090-1273" publicationId="37fe-5fde-92c8-655e" page="81">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Vohdalir attached to a friendly unit grants it Fearless.</characteristic>
           </characteristics>
@@ -654,7 +654,7 @@
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
-    <entryLink import="true" name="Brothers of Fire" hidden="false" id="cb67-3417-1de7-2ad4" type="selectionEntry" targetId="693a-b963-b131-20d9">
+    <entryLink import="true" name="Brothers of Fire" hidden="false" id="cb67-3417-1de7-2ad4" type="selectionEntry" targetId="693a-b963-b131-20d9" page="">
       <categoryLinks>
         <categoryLink name="Dirandis" hidden="false" id="db27-13e9-0ba8-e806" targetId="7759-6de2-d314-078c" primary="false"/>
       </categoryLinks>

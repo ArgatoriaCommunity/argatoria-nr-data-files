@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="7dd5-8b91-c02b-c423" name="Sheol-morg: Lord Necromancer" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="7dd5-8b91-c02b-c423" name="Sheol-morg: Lord Necromancer" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Sheol-morg: common" id="cd87-4959-c30c-afdc" targetId="3c37-26cb-3246-fc2d" importRootEntries="true"/>
   </catalogueLinks>
@@ -88,7 +88,7 @@
     </entryLink>
   </entryLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Lord Necromancer" hidden="false" id="a570-9cca-f7a8-6152" defaultAmount="1" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+    <selectionEntry type="model" import="true" name="Lord Necromancer" hidden="false" id="a570-9cca-f7a8-6152" defaultAmount="1" publicationId="37fe-5fde-92c8-655e" page="39">
       <categoryLinks>
         <categoryLink name="General" hidden="false" id="5772-5669-b79a-292c" targetId="e196-2339-4bc0-2d4f" primary="true"/>
         <categoryLink name="Hero" hidden="false" id="452e-43ac-c3cf-1955" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
@@ -99,7 +99,7 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
       </costs>
       <profiles>
-        <profile name="Lord Necromancer" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="ff5e-7380-bc66-44e3" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <profile name="Lord Necromancer" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="ff5e-7380-bc66-44e3" publicationId="37fe-5fde-92c8-655e" page="39">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">1</characteristic>
           </characteristics>
@@ -109,12 +109,13 @@
         <entryLink import="true" name="Artefacts" hidden="false" id="a69a-3cc0-64ce-c6ce" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
       <rules>
-        <rule name="Your Souls Belong To Us!" id="22fd-fffc-3a65-7f97" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
-          <description>If Lord Necromancer’s opponent rolls a 1 or 2 in an Initiative Test, he loses the test regardless of other rules, magic in any form, modifiers, or re-roll opportunities. In addition, if the opponent’s army has lost 5 Blood Points or more, you may roll a D6 once per cycle when activating Lord Necromancer. On a score of 2 or less, you may place a unit of The Damned* (4 bases) within 20 cm of Lord Necromancer, without an Action Die and facing any direction. In the subsequent cycles, the unit receives an Action Die and can be activated normally. It does not count towards lost Blood Points when destroyed.</description>
+        <rule name="Your Souls Belong To Us!" id="22fd-fffc-3a65-7f97" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
+          <description>If Lord Necromancer’s opponent rolls a 1 or 2 in an Initiative Test, he loses the test regardless of other rules, magic in any form, modifiers, or re-roll opportunities.
+In addition, if the opponent’s army has lost 5 Blood Points or more, you may roll a D6 once per cycle when activating Lord Necromancer. On a score of 2 or less, you may place a unit of The Damned* (4 bases) within 20 cm of Lord Necromancer, without an Action Die and facing any direction. In the subsequent cycles, the unit receives an Action Die and can be activated normally. It does not count towards lost Blood Points when destroyed.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Rotgant" hidden="false" id="de09-8507-427a-6e16" publicationId="30f0-6ecb-d1bf-eb3e" page="134">
+    <selectionEntry type="model" import="true" name="Rotgant" hidden="false" id="de09-8507-427a-6e16" publicationId="37fe-5fde-92c8-655e" page="54">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="47"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -135,7 +136,7 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Rotgant" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="ed47-b5e4-3c46-2a42" publicationId="30f0-6ecb-d1bf-eb3e" page="134">
+        <profile name="Rotgant" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="ed47-b5e4-3c46-2a42" publicationId="37fe-5fde-92c8-655e" page="54">
           <characteristics>
             <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">5</characteristic>
             <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -148,31 +149,31 @@
         </profile>
       </profiles>
       <rules>
-        <rule name="Sower of Graves" id="baf4-b747-7b9c-8ad7" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="134">
-          <description>When charging, Rotgant may roll a D6. The result determines the number of additional attacks it gains. However, on a roll of 6, Rotgant does not make any attacks. Instead, it stumbles and crashes directly into the enemy. Roll 2D6 – both the enemy and the Rotgant suffer that many Wounds. No saves are permitted against the Wounds caused by the Rotgant’s fall.</description>
+        <rule name="Sower of Graves" id="baf4-b747-7b9c-8ad7" hidden="false" publicationId="37fe-5fde-92c8-655e" page="54">
+          <description>After making a successful charge, Rotgant may roll a D6. The result determines the number of additional attacks it gains. However, on a roll of 6, Rotgant does not make any attacks. Instead, it stumbles and crashes directly into the enemy. Roll 2D6 – the enemy is dealt a number of Wounds equal to the result. If the result is a double, Rotgant is dealt the same number of Wounds. No saves are permitted against the Wounds caused by the Rotgant’s fall. If Rotgant survived the fall, it will fight as normal in the subsequent cycle.</description>
         </rule>
-        <rule name="Mage Hunter" id="0d4b-0fb7-ea00-d7ce" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="134">
+        <rule name="Mage Hunter" id="0d4b-0fb7-ea00-d7ce" hidden="false" publicationId="37fe-5fde-92c8-655e" page="54">
           <description>When Rotgant comes into contact with an enemy Mage, it eliminates them from play on a roll of 4 or less, instead of the usual 2 or less.</description>
         </rule>
-        <rule name="Captured Artefacts" id="0b45-e3a6-2512-9b43" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="134">
-          <description>Once per battle, Rotgant can use a magic item, but must roll a D6 to see which item he has grabbed. Roll a D6.
-1-2 Scroll of Daze. Target enemy unit with WS 3 or greater gets -1 to WS.
-3-4 Ring of Destruction. Target unit gets +1 to S.
-6 Sack of Stuff. Unfortunately, upon examining the contents, Rotgant loses interest in the artefacts it has acquired. If Rotgant has an Action Die, it loses it.</description>
+        <rule name="Captured Artefacts" id="0b45-e3a6-2512-9b43" hidden="false" publicationId="37fe-5fde-92c8-655e" page="54">
+          <description>Once per battle, Rotgant can use a magic item, but must roll a D6 to see which item he has grabbed. Roll a D6.
+* 1-2 Scroll of Panic. Target enemy unit (but not single model) on the battlefield must immediately take a Panic Test for 2 bases.
+* 3-5 Ring of Strength. Target unit on the battlefield gains +2 to S.
+* 6 Sack of Stuff. Unfortunately, upon examining the contents, Rotgant loses interest in the artefacts it has acquired. If Rotgant has an Action Die, it loses it.</description>
         </rule>
       </rules>
       <infoLinks>
         <infoLink name="Fearless" id="1236-b76c-de6a-32dd" hidden="false" type="rule" targetId="94ec-74f8-3927-8a0a"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Ghosts" hidden="false" id="5dba-a1a4-3341-d7e8" publicationId="30f0-6ecb-d1bf-eb3e" page="135">
+    <selectionEntry type="unit" import="true" name="Ghosts" hidden="false" id="5dba-a1a4-3341-d7e8" publicationId="37fe-5fde-92c8-655e" page="55">
       <categoryLinks>
         <categoryLink name="Basic Unit" hidden="false" id="0591-980a-b70d-37c5" targetId="7089-e041-3a8b-00af" primary="true"/>
         <categoryLink name="Sheol-morg Lord Necromancer" hidden="false" id="6539-0fc8-af73-a31c" targetId="34fc-0aaa-8ed7-84c3" primary="false"/>
         <categoryLink name="Appendix" hidden="false" id="5318-c445-f6df-3cb3" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Ghosts" hidden="false" id="8752-9801-1f03-2fdf" publicationId="30f0-6ecb-d1bf-eb3e" page="135">
+        <selectionEntry type="model" import="true" name="Ghosts" hidden="false" id="8752-9801-1f03-2fdf" publicationId="37fe-5fde-92c8-655e" page="55">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -182,7 +183,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="6398-b37b-f0ed-44cd-max" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Ghosts" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="b4f6-873e-0e7b-cc33" publicationId="30f0-6ecb-d1bf-eb3e" page="135">
+            <profile name="Ghosts" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="b4f6-873e-0e7b-cc33" publicationId="37fe-5fde-92c8-655e" page="55">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">0</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -200,11 +201,11 @@
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="3afd-54d2-07c3-42e9" includeChildSelections="true"/>
       </constraints>
       <rules>
-        <rule name="Aura of Destruction" id="8d6b-fdcc-f5aa-d97a" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="135">
+        <rule name="Aura of Destruction" id="8d6b-fdcc-f5aa-d97a" hidden="false" publicationId="37fe-5fde-92c8-655e" page="55">
           <description>The Ghosts’ aura grants their weapons extraordinary properties. Ghosts do not make Wound Tests. Instead, each successful hit in the Weapon Skill Test automatically inflicts 1 Wound, and any roll of 1 on the Weapon Skill Test inflicts 2 Wounds. No saves are permitted against these attacks.</description>
         </rule>
-        <rule name="Ethereal" id="62e9-7271-488d-16a8" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="135">
-          <description>An enemy unit may only perform a Wound Test against Ghosts if it either has a Mage attached or has successfully performed a prayer before making its attack.</description>
+        <rule name="Ethereal" id="62e9-7271-488d-16a8" hidden="false" publicationId="37fe-5fde-92c8-655e" page="55">
+          <description>An enemy unit may only perform a Wound Test against Ghosts if it either has a Mage attached or has successfully performed any prayer before making its attack.</description>
         </rule>
       </rules>
       <infoLinks>
@@ -220,7 +221,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Ghosts" hidden="false" id="aba5-b126-738c-1854" publicationId="30f0-6ecb-d1bf-eb3e" page="138">
+    <selectionEntry type="model" import="true" name="Champion of Ghosts" hidden="false" id="aba5-b126-738c-1854" publicationId="37fe-5fde-92c8-655e" page="58">
       <categoryLinks>
         <categoryLink name="Champion" hidden="false" id="098d-c604-9629-9fa3" targetId="4f06-0f92-65f2-1c81" primary="true"/>
         <categoryLink name="Sheol-morg Lord Necromancer" hidden="false" id="f4bf-1a48-9547-8eee" targetId="34fc-0aaa-8ed7-84c3" primary="false"/>
@@ -245,14 +246,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Champion of Ghosts" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3b7c-6ca8-0444-8a91" publicationId="30f0-6ecb-d1bf-eb3e" page="138">
+        <profile name="Champion of Ghosts" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="3b7c-6ca8-0444-8a91" publicationId="37fe-5fde-92c8-655e" page="58">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Choose target friendly unit of Truhlaks or Ghosts within 20 cm of Champion of Ghosts and roll a D6. A score of 4 or 3 means that the chosen unit gains +1 to S. A score of 2 or less means that the chosen unit gains +1 to S and +1 to WS.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Champion of Catacombs" hidden="false" id="942b-b6ad-9a79-4afd" publicationId="30f0-6ecb-d1bf-eb3e" page="138">
+    <selectionEntry type="model" import="true" name="Champion of Catacombs" hidden="false" id="942b-b6ad-9a79-4afd" publicationId="37fe-5fde-92c8-655e" page="58">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -277,14 +278,14 @@
         <infoLink name="Skeletons Champions" id="4616-fc9e-5f49-0403" hidden="false" type="rule" targetId="5b98-0b5e-f927-ea6b"/>
       </infoLinks>
       <profiles>
-        <profile name="Champion of Catacombs" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="585e-c7a6-a05f-3924" page="138" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Champion of Catacombs" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="585e-c7a6-a05f-3924" page="58" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
-            <characteristic name="Description" typeId="0061-13d8-7fda-179e">Choose target enemy unit within 30 cm of Champion of Catacombs and roll a D6. A score of 3 or less means the chosen unit must re-roll its highest result when rolling for the charge distance. Additionally, if any enemy unit within 15 cm takes a Prayer Test, it must roll 3 dice and choose the 2 highest results.</characteristic>
+            <characteristic name="Description" typeId="0061-13d8-7fda-179e">Choose target enemy unit within 30 cm of Champion of Catacombs and roll a D6. A result of 3 or less means the chosen unit must re-roll its highest result when rolling for the charge distance. Additionally, if any enemy unit within 15 cm of the Champion takes a Prayer Test, it must roll 3 dice and choose the 2 highest results.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Champion of Graves" hidden="false" id="ae3b-0496-2aa0-9391" publicationId="30f0-6ecb-d1bf-eb3e" page="138">
+    <selectionEntry type="upgrade" import="true" name="Champion of Graves" hidden="false" id="ae3b-0496-2aa0-9391" publicationId="37fe-5fde-92c8-655e" page="58">
       <categoryLinks>
         <categoryLink name="Champion" hidden="false" id="009d-b72b-ce0d-f7b8" targetId="4f06-0f92-65f2-1c81" primary="true"/>
         <categoryLink name="Sheol-morg Lord Necromancer" hidden="false" id="5f1f-85df-9c60-a895" targetId="34fc-0aaa-8ed7-84c3" primary="false"/>
@@ -309,14 +310,14 @@
         <infoLink name="Skeletons Champions" id="26b1-e4b2-9f88-5995" hidden="false" type="rule" targetId="5b98-0b5e-f927-ea6b"/>
       </infoLinks>
       <profiles>
-        <profile name="Champion of Graves" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="5ec3-0552-b957-ec5b" publicationId="30f0-6ecb-d1bf-eb3e" page="138">
+        <profile name="Champion of Graves" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="5ec3-0552-b957-ec5b" publicationId="37fe-5fde-92c8-655e" page="58">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Choose one unit of Truhlaks or Gnils within 20 cm of Champion of Graves and roll a D6. A score of 4 or less means that the chosen unit may re-roll one D6 when rolling for the charge distance.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Skeletons Command Group" hidden="false" id="9d53-3d3e-e016-a3b1" publicationId="30f0-6ecb-d1bf-eb3e" page="139">
+    <selectionEntry type="model" import="true" name="Skeletons Command Group" hidden="false" id="9d53-3d3e-e016-a3b1" publicationId="37fe-5fde-92c8-655e" page="59">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -328,26 +329,28 @@
         <categoryLink name="Hero" hidden="false" id="d3c9-ce56-8e28-d8e9" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
       </categoryLinks>
       <rules>
-        <rule name="Skeletons Command Group" id="3204-37be-4bbd-8533" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="139">
+        <rule name="Skeletons Command Group" id="3204-37be-4bbd-8533" hidden="false" publicationId="37fe-5fde-92c8-655e" page="59">
           <description>The specific magical aura of the Skeletons Command Groups prevents them from attaching to any units, as doing so would disrupt their ability to effectively support the army. If an enemy unit comes into contact with such a Command Group and fails to eliminate it, the Command Group must be repositioned up to 15 cm away, to any location on the battlefield.
 
 
+
+
 All friendly units within 5 cm of a Skeletons Command Group may use the following rules:
-- After declaring a charge, the unit can (even despite the difficulties or obstacles) roll 3D6 for the charge instead of the roll that it could normally make, and choose the two highest dice rolls to make the charge.
-- The unit can make a special sideways or backwards move up to 10 cm + D6 instead of its standard move or charge.
-- After each lost combat, the unit of Truhlaks is allowed to re-roll a D6 roll for the additional Wounds it receives (Corpse Horde).</description>
+* After declaring a charge, the unit can (even despite the difficulties or obstacles) roll 3D6 for the charge instead of the roll that it could normally make, and choose the two highest dice rolls to make the charge.
+* The unit can make a special sideways or backwards move up to 10 cm + D6 instead of its standard move or charge.
+* After each lost combat, the unit of Truhlaks is allowed to re-roll a D6 roll for the additional Wounds it is dealt (Corpse Horde).</description>
         </rule>
       </rules>
       <entryLinks>
         <entryLink import="true" name="Magic Banners" hidden="false" id="ef99-f650-d935-b03a" type="selectionEntryGroup" targetId="a82d-5866-f907-b48a"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="The Damned" hidden="false" id="6ca0-82a1-f947-cef1" publicationId="30f0-6ecb-d1bf-eb3e" page="139" defaultAmount="1">
+    <selectionEntry type="unit" import="true" name="The Damned" hidden="false" id="6ca0-82a1-f947-cef1" publicationId="37fe-5fde-92c8-655e" page="59" defaultAmount="1">
       <categoryLinks>
         <categoryLink name="Sheol-morg Lord Necromancer" hidden="false" id="ba46-ae6d-b238-6d90" targetId="34fc-0aaa-8ed7-84c3" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="The Damned" hidden="false" id="246a-8bcd-67a4-04ea" publicationId="30f0-6ecb-d1bf-eb3e" page="139" defaultAmount="4">
+        <selectionEntry type="model" import="true" name="The Damned" hidden="false" id="246a-8bcd-67a4-04ea" publicationId="37fe-5fde-92c8-655e" page="59" defaultAmount="4">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -357,7 +360,7 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
             <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="9409-4669-405a-4a5b-max" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="The Damned" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="8f50-cc6c-f521-9b8d" publicationId="30f0-6ecb-d1bf-eb3e" page="139">
+            <profile name="The Damned" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="8f50-cc6c-f521-9b8d" publicationId="37fe-5fde-92c8-655e" page="59">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">3</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -376,19 +379,19 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
         <infoLink name="Creature" id="49c7-2bfe-21ec-0b28" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
       </infoLinks>
       <rules>
-        <rule name="Evil Feeds Evil" id="5da0-aaee-b713-8d06" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="139">
+        <rule name="Evil Feeds Evil" id="5da0-aaee-b713-8d06" hidden="false" publicationId="37fe-5fde-92c8-655e" page="59">
           <description>If Lord Necromancer attempts to summon a unit of the Damned, and there is already such a unit on the battlefield under his command, he may choose to reinforce the existing unit instead of creating a new one. When doing so, he may roll the summoning test on a 4 or less (instead of 2 or less) to summon 4 bases of the Damned. If the result is a 1, 8 bases are summoned instead of 4. A unit of the Damned may never exceed 16 bases in total.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Gnils" hidden="false" id="9eb0-90eb-3463-3012" publicationId="30f0-6ecb-d1bf-eb3e" page="136">
+    <selectionEntry type="unit" import="true" name="Gnils" hidden="false" id="9eb0-90eb-3463-3012" publicationId="37fe-5fde-92c8-655e" page="56">
       <categoryLinks>
         <categoryLink name="Elite Unit" hidden="false" id="9f01-9be7-47f0-95e3" targetId="e020-218e-a38a-c7c5" primary="true"/>
         <categoryLink name="Sheol-morg Lord Necromancer" hidden="false" id="d5af-5b45-07c5-8e07" targetId="34fc-0aaa-8ed7-84c3" primary="false"/>
         <categoryLink name="Appendix" hidden="false" id="2dbd-7b33-40ec-1b4d" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Gnils" hidden="false" id="d4f7-27c8-d44a-aade" publicationId="30f0-6ecb-d1bf-eb3e" page="136">
+        <selectionEntry type="model" import="true" name="Gnils" hidden="false" id="d4f7-27c8-d44a-aade" publicationId="37fe-5fde-92c8-655e" page="56">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -398,7 +401,7 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="3a13-bae8-a414-883b" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Gnils" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="d133-772b-4231-fd5c" publicationId="30f0-6ecb-d1bf-eb3e" page="136">
+            <profile name="Gnils" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="d133-772b-4231-fd5c" publicationId="37fe-5fde-92c8-655e" page="56">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">4</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -411,7 +414,7 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Gnils" hidden="true" id="64d1-d0b8-37f1-4827" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Gnils" hidden="true" id="64d1-d0b8-37f1-4827" publicationId="37fe-5fde-92c8-655e" page="56">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -446,10 +449,10 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
         <infoLink name="Creature" id="c0a7-d99e-1305-5f34" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
       </infoLinks>
       <rules>
-        <rule name="Rot" id="9510-9061-e50a-1be7" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="136">
+        <rule name="Rot" id="9510-9061-e50a-1be7" hidden="false" publicationId="37fe-5fde-92c8-655e" page="56">
           <description>The enemy unit (but not single model) with WS better than 2 gains -1 to WS when attacking Gnils.</description>
         </rule>
-        <rule name="Bloodthirst" id="4cf2-caeb-16de-f56a" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="136">
+        <rule name="Bloodthirst" id="4cf2-caeb-16de-f56a" hidden="false" publicationId="37fe-5fde-92c8-655e" page="56">
           <description>The unit has +1 to A when charging an enemy unit or +2 to A when charging an enemy unit that has a Horde rule.</description>
         </rule>
       </rules>
@@ -461,14 +464,14 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Mementors" hidden="false" id="4982-ad1c-8c46-303d" publicationId="30f0-6ecb-d1bf-eb3e" page="137">
+    <selectionEntry type="unit" import="true" name="Mementors" hidden="false" id="4982-ad1c-8c46-303d" publicationId="37fe-5fde-92c8-655e" page="57">
       <categoryLinks>
         <categoryLink name="Rare Unit" hidden="false" id="7edc-e930-8eb9-8e56" targetId="4813-f768-c66b-e833" primary="true"/>
         <categoryLink name="Sheol-morg Lord Necromancer" hidden="false" id="4194-36be-deeb-c81f" targetId="34fc-0aaa-8ed7-84c3" primary="false"/>
         <categoryLink name="Appendix" hidden="false" id="a225-5d1a-f04d-b61a" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Mementors" hidden="false" id="66f6-3979-0e13-232e" publicationId="30f0-6ecb-d1bf-eb3e" page="137">
+        <selectionEntry type="model" import="true" name="Mementors" hidden="false" id="66f6-3979-0e13-232e" publicationId="37fe-5fde-92c8-655e" page="57">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="19"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -478,7 +481,7 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="41e6-fd06-d7b4-075d" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Mementors" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="4efe-1106-1dd0-5bc6" publicationId="30f0-6ecb-d1bf-eb3e" page="137">
+            <profile name="Mementors" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="4efe-1106-1dd0-5bc6" publicationId="37fe-5fde-92c8-655e" page="57">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -491,7 +494,7 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Mementors" hidden="true" id="8486-56d8-a56c-d5fd" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Mementors" hidden="true" id="8486-56d8-a56c-d5fd" publicationId="37fe-5fde-92c8-655e" page="57">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -527,13 +530,13 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
         <infoLink name="Creature" id="bcff-a45e-afb9-a8c8" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
       </infoLinks>
       <rules>
-        <rule name="The Eternal Generals" id="bb5b-4106-dcd5-6044" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="137">
+        <rule name="The Eternal Generals" id="bb5b-4106-dcd5-6044" hidden="false" publicationId="37fe-5fde-92c8-655e" page="57">
           <description>If there is at least one unit of Mementors fielded in the army, the pool of General’s orders in the army is increased by 1.</description>
         </rule>
-        <rule name="Memento Ultionis" id="20e3-c2e0-a6b3-27f6" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="137">
+        <rule name="Memento Ultionis" id="20e3-c2e0-a6b3-27f6" hidden="false" publicationId="37fe-5fde-92c8-655e" page="57">
           <description>Mementors add D6 attacks to the pool when fighting an enemy unit that has a Champion attached, or 2D6 attacks if it’s a General or a Legendary Hero.</description>
         </rule>
-        <rule name="Self-reliant" id="8ba9-67ee-5101-5668" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="137">
+        <rule name="Self-reliant" id="8ba9-67ee-5101-5668" hidden="false" publicationId="37fe-5fde-92c8-655e" page="57">
           <description>No heroes can attach to this unit.</description>
         </rule>
       </rules>
@@ -545,7 +548,7 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Gnat" hidden="false" id="1a3d-e124-d9c7-c63c" publicationId="30f0-6ecb-d1bf-eb3e" page="141">
+    <selectionEntry type="model" import="true" name="Gnat" hidden="false" id="1a3d-e124-d9c7-c63c" publicationId="37fe-5fde-92c8-655e" page="61">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="57"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -560,12 +563,12 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="a466-3cb0-7c60-322b" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Azargal – The Axe of the Dead" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="ed11-76cd-7d93-d4f7" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Azargal – The Axe of the Dead" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="ed11-76cd-7d93-d4f7" page="61" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">When attached to a friendly unit, Gnat grants it +6 attacks. Furthermore, if an enemy unit is dealt a Wound during combat with the unit Gnat is attached to and is subsequently marked with a Wound, it suffers 2 further Wounds.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Horned Helm" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="08ab-25e6-e071-bdd3" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Horned Helm" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="08ab-25e6-e071-bdd3" page="61" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If the unit Gnat is attached to has Fear, the enemy unit (but not single model) must always take Panic Tests for 3 bases instead of 1 or 2. In addition, once per cycle, target friendly unit of Truhlaks within 30 cm of Gnat gets the opportunity to roll a D6 after removing its Action Die. The effects last until the end of the cycle.
 1 The unit can increase its Mobility (M) by 5 and roll again for the table. Effects are cumulative.
@@ -574,17 +577,17 @@ All friendly units within 5 cm of a Skeletons Command Group may use the followi
 6 No effect</characteristic>
           </characteristics>
         </profile>
-        <profile name="Grave Shield" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="20d2-4e1f-0a55-3222" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Grave Shield" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="20d2-4e1f-0a55-3222" page="61" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If the unit Gnat is attached to has no save, it gains save on 1s and 2s.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Servant of Death" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="cd47-cf9b-de7a-6abe" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Servant of Death" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="cd47-cf9b-de7a-6abe" page="61" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
-            <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If Gnat is killed, remove his model and place a Death Counter in his place. At the start of each cycle, roll a D6. On a score of 3 or less, you may place the Gnat model, along with an Action Die, within 10 cm of the Death Counter, then remove the counter.</characteristic>
+            <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If Gnat is killed, remove his model and place a Death Counter in his place. At the start of each cycle, roll a D6. On a result of 3 or less, you may place the Gnat model, along with an Action Die, within 10 cm of the Death Counter, then remove the counter. The opponent gains Blood Points each time they manage to kill Gnat.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gnat" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="900b-38a1-0b1a-e89c" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Gnat" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="900b-38a1-0b1a-e89c" page="61" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Gnat is allowed to attach to Truhlaks.</characteristic>
           </characteristics>

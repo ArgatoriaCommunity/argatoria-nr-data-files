@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="e6d3-3757-73e4-6ec4" name="Banners" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="e6d3-3757-73e4-6ec4" name="Banners" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <profileTypes>
     <profileType name="Magic Banner" id="528b-7cf3-4106-313f" hidden="false" kind="weapon">
       <characteristicTypes>
@@ -8,9 +8,9 @@
     </profileType>
   </profileTypes>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Banner of Glory" hidden="false" id="b270-d42c-3720-ad3f" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Glory" hidden="false" id="b270-d42c-3720-ad3f" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <profiles>
-        <profile name="Banner of Glory" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="c4be-7476-1c7e-1d06" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of Glory" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="c4be-7476-1c7e-1d06" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The army with this banner always wins draws during Initiative Tests. If the opponent also has this rule, draws must be re-rolled.</characteristic>
           </characteristics>
@@ -24,13 +24,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="6e2e-6873-3728-6239" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Battle Banner" hidden="false" id="3aa8-23d4-62b5-3807" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Battle Banner" hidden="false" id="3aa8-23d4-62b5-3807" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="2"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Battle Banner" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="4d45-15e2-3441-683f" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Battle Banner" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="4d45-15e2-3441-683f" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The range of abilities of the Command Group with this banner is 10 cm.</characteristic>
           </characteristics>
@@ -40,13 +40,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="d2d0-862e-d609-3f2c" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Blessed Banner" hidden="false" id="7afc-f537-6252-f2a2" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Blessed Banner" hidden="false" id="7afc-f537-6252-f2a2" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="8"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Blessed Banner" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="5e29-e2bc-a0f2-b074" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Blessed Banner" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="5e29-e2bc-a0f2-b074" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The army has one more prayer per cycle.</characteristic>
           </characteristics>
@@ -56,13 +56,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="30f8-dcb5-f4ab-5ccd" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Courage" hidden="false" id="7499-cceb-1f5f-665f" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Courage" hidden="false" id="7499-cceb-1f5f-665f" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="1"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of Courage" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="0195-5e8c-7049-b02b" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of Courage" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="0195-5e8c-7049-b02b" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Fearless.</characteristic>
           </characteristics>
@@ -72,13 +72,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="94ab-aede-6238-0ad9" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Persistence" hidden="false" id="b8fa-760e-073c-f1d7" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Persistence" hidden="false" id="b8fa-760e-073c-f1d7" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="2"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of Persistence" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="687d-3a22-c104-d22e">
+        <profile name="Banner of Persistence" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="687d-3a22-c104-d22e" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached can never lose charge or fight bonuses when it charges at a Horde or a unit that cancels these bonuses.</characteristic>
           </characteristics>
@@ -88,13 +88,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="f5f0-d7cf-383d-8242" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Prudence" hidden="false" id="e592-31fb-80e5-d686" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Prudence" hidden="false" id="e592-31fb-80e5-d686" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="1"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of Prudence" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="96eb-83f5-1c1d-39f2">
+        <profile name="Banner of Prudence" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="96eb-83f5-1c1d-39f2" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">After a failed charge, the unit with this Command Group attached does not move towards the foe and cannot be turned by the opponent.</characteristic>
           </characteristics>
@@ -104,15 +104,15 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="455d-5928-43d1-91db" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Destruction" hidden="false" id="978c-8402-1233-355f" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Destruction" hidden="false" id="978c-8402-1233-355f" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="3"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of Destruction" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="af42-dbeb-b4cc-a15b" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of Destruction" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="af42-dbeb-b4cc-a15b" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
-            <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">During combat, the unit with this Command Group attached does not allow the enemy unit to take any armour tests or other protection tests. In addition, the unit gets +4 attacks for attacking the foe from the side or the rear to the bonuses it already has.</characteristic>
+            <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">During combat, the unit with this Command Group attached does not allow the enemy unit to take any saving throws. In addition, the unit gets +4 attacks for attacking the foe from the side or the rear to the bonuses it already has.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -120,13 +120,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="b3c0-a54e-c1b3-68d6" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Command" hidden="false" id="27d3-73e4-9d39-b6ac" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Command" hidden="false" id="27d3-73e4-9d39-b6ac" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="6"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of Command" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="765e-acd7-0578-27b3" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of Command" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="765e-acd7-0578-27b3" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">After deploying the armies and terrain, it allows you to change the deployment of up to three units in your army, within your deployment zone.</characteristic>
           </characteristics>
@@ -136,13 +136,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="13ae-3b77-616e-741e" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Power" hidden="false" id="fe35-781f-685f-cc97" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Power" hidden="false" id="fe35-781f-685f-cc97" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="4"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of Power" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="733d-0755-2633-f0c4" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of Power" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="733d-0755-2633-f0c4" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">It allows target friendly Mage within 10 cm to re-roll a failed Magic Test. If the result of the re-roll is 6, the banner loses its power for the rest of the battle.</characteristic>
           </characteristics>
@@ -152,13 +152,13 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="7b9e-a625-22e5-a18a" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Bathed in Blood" hidden="false" id="fcc3-ca02-d201-76fd" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Bathed in Blood" hidden="false" id="fcc3-ca02-d201-76fd" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
       <profiles>
-        <profile name="Banner of the Bathed in Blood" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="cef3-cc4d-0775-daa2" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of the Bathed in Blood" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="cef3-cc4d-0775-daa2" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Bloodshed (This unit may re-roll all failed scores in the Wound Test). If the unit with this Command Group attached has Bloodshed by default, it gets +2 to S.</characteristic>
           </characteristics>
@@ -175,12 +175,12 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Lords of Beasts" hidden="false" id="52ea-a8af-bfa2-2b89" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Lords of Beasts" hidden="false" id="52ea-a8af-bfa2-2b89" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <constraints>
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="fd3f-1abd-3194-646d" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
       <profiles>
-        <profile name="Banner of the Lords of Beasts" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="fa3c-7a76-aee5-e297" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of the Lords of Beasts" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="fa3c-7a76-aee5-e297" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Momentum (When charging, this unit has an A stat increased by 1). If the unit with this Command Group attached has Momentum by default, it gets +1 to WS.</characteristic>
           </characteristics>
@@ -198,7 +198,7 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Heralds of Torment" hidden="false" id="9715-9083-9b34-2bb2" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Heralds of Torment" hidden="false" id="9715-9083-9b34-2bb2" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -214,14 +214,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Heralds of Torment" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="b3fb-3bbf-2190-9930" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of the Heralds of Torment" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="b3fb-3bbf-2190-9930" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Iron Discipline (Orders issued to this unit can be re-rolled, and each score of 1 means a free order). If the unit with this Command Group attached has Iron Discipline by default, it gets Sneaky (This unit gets +2 attacks for attacking the enemy’s flank or rear).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Wolf Brotherhood" hidden="false" id="2a7f-ca0b-8ef1-b2b5" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Wolf Brotherhood" hidden="false" id="2a7f-ca0b-8ef1-b2b5" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="20"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -237,14 +237,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Wolf Brotherhood" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="0350-192b-413f-a45e">
+        <profile name="Banner of the Wolf Brotherhood" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="0350-192b-413f-a45e" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The army with this banner fields Wolf Brothers as Basic Units instead of the Elite. Wilhars are fielded as Elite Units instead of the Unique and they have Frenzy (When charging, this unit doubles its Attacks (A) stat).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Gods’ Slayers" hidden="false" id="f241-2cb9-5ce1-8f48" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Gods’ Slayers" hidden="false" id="f241-2cb9-5ce1-8f48" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -260,14 +260,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Gods’ Slayers" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="cbb0-cdee-9b73-0dad" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of the Gods’ Slayers" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="cbb0-cdee-9b73-0dad" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Terrible Damage (Each score of 1 in the Wound Test deals an additional Wound). If the unit with this Command Group attached has Terrible Damage by default, it gets +3 to M.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Great Menagerie" hidden="false" id="dad0-0ed7-b2ec-d3e8" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Great Menagerie" hidden="false" id="dad0-0ed7-b2ec-d3e8" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="6"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -289,14 +289,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Great Menagerie" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="a587-d75f-18be-33dc" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of the Great Menagerie" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="a587-d75f-18be-33dc" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">If a Command Group with this banner is attached to a friendly unit, it supports the unit with +5 attacks instead of +1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Unbending" hidden="false" id="ad5c-3e90-6c86-ac22" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Unbending" hidden="false" id="ad5c-3e90-6c86-ac22" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -312,14 +312,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Unbending" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="b292-20ea-1749-3b3f" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of the Unbending" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="b292-20ea-1749-3b3f" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Fearless. In addition, if the unit with this Command Group attached has Focused Attack (When charging, this unit gets +1 to WS), it works at all times, not only when charging.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Baner of the Hotbloods" hidden="false" id="e0b5-03ef-b8cf-6a61" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Baner of the Hotbloods" hidden="false" id="e0b5-03ef-b8cf-6a61" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -335,14 +335,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Baner of the Hotbloods" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="8294-8a49-c2d6-a128" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Baner of the Hotbloods" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="8294-8a49-c2d6-a128" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The unit with this Command Group attached has Agile (This unit can always re-roll one D6 when moving or charging). If the unit with this Command Group attached has Agile by default, it can always re-roll one D6 when moving and up to two D6 when charging.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Goddess Ehidne" hidden="false" id="bd56-8114-c730-8363" publicationId="30f0-6ecb-d1bf-eb3e" page="76">
+    <selectionEntry type="upgrade" import="true" name="Banner of Goddess Ehidne" hidden="false" id="bd56-8114-c730-8363" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="11"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -358,14 +358,14 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of Goddess Ehidne" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="dd53-e959-b506-2f6f" publicationId="30f0-6ecb-d1bf-eb3e" page="76">
+        <profile name="Banner of Goddess Ehidne" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="dd53-e959-b506-2f6f" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The army has one more prayer per cycle. In addition, the army is allowed to field 1 unit of Priestesses of Enslavement (Basic Unit).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of God Nathel" hidden="false" id="8d0d-5b53-b71e-440d" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+    <selectionEntry type="upgrade" import="true" name="Banner of God Nathel" hidden="false" id="8d0d-5b53-b71e-440d" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="15"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -387,7 +387,7 @@
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of God Nathel" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="18e8-e859-ba56-ab20" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <profile name="Banner of God Nathel" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="18e8-e859-ba56-ab20" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">Before the battle, place three D6 dice (in a different colour than the ones you normally use) in your deployment zone. Once per cycle, you can use one of the dice to re-roll one D6 result – obtained by your opponent or yourself. You and your opponent must accept the result of the re-roll (the Nathel’s will). In addition, the army is allowed to field 1 unit of the Deceived.
 
@@ -398,7 +398,7 @@ You may field 1 Basic Unit or 1 Elite Unit (paying its standard cost per base) 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of God Seth" hidden="false" id="a044-2b2c-b08a-1e2f" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+    <selectionEntry type="upgrade" import="true" name="Banner of God Seth" hidden="false" id="a044-2b2c-b08a-1e2f" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -419,14 +419,14 @@ You may field 1 Basic Unit or 1 Elite Unit (paying its standard cost per base) 
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of God Seth" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="8f71-6266-7602-581a" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <profile name="Banner of God Seth" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="8f71-6266-7602-581a" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">Enemy units within 30 cm of a Command Group with this banner must re-roll a successful Cold Blood Test. If a Command Group with this banner is attached to a friendly unit, it supports the unit with +3 attacks instead of +1. In addition, your army is allowed to field 1 unit of Ahsids (Basic Unit).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of God Duur" hidden="false" id="b963-4ac5-58c1-3698" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+    <selectionEntry type="upgrade" import="true" name="Banner of God Duur" hidden="false" id="b963-4ac5-58c1-3698" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="8"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -448,14 +448,14 @@ You may field 1 Basic Unit or 1 Elite Unit (paying its standard cost per base) 
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of God Duur" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="c8fc-126f-d786-3981" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <profile name="Banner of God Duur" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="c8fc-126f-d786-3981" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">When the enemy unit is making a Wound Test against the unit with this Command Group attached, it may be dealt Wounds itself. For each 6 the enemy unit obtains in such Wound Test (after any re-rolls), it is dealt 1 Wound. In addition, if the enemy unit has any save, it must re-roll successful saving throws when fighting against the unit with this Command Group attached.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Death" hidden="false" id="6bcc-4a1e-0e84-2db7" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+    <selectionEntry type="upgrade" import="true" name="Banner of Death" hidden="false" id="6bcc-4a1e-0e84-2db7" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="9"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -471,14 +471,14 @@ You may field 1 Basic Unit or 1 Elite Unit (paying its standard cost per base) 
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of Death" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="1f0f-d26a-8b84-6537" publicationId="30f0-6ecb-d1bf-eb3e" page="77">
+        <profile name="Banner of Death" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="1f0f-d26a-8b84-6537" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The range of abilities of the Command Group with this banner is 10 cm. In addition, all enemy units within 20 cm of this Command Group must re-roll successful Panic Tests.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Resolve" hidden="false" id="41f5-e9c3-5ca6-e0d4" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntry type="upgrade" import="true" name="Banner of Resolve" hidden="false" id="41f5-e9c3-5ca6-e0d4" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="7"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -487,14 +487,14 @@ You may field 1 Basic Unit or 1 Elite Unit (paying its standard cost per base) 
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="e10b-ec53-279d-083e" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Banner of Resolve" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="c873-c875-441e-92a1" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+        <profile name="Banner of Resolve" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="c873-c875-441e-92a1" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">If you may activate only one unit in your turn, you may activate one additional (this means you can activate two units instead of one).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Ancient Forest" hidden="false" id="c19f-7ba0-ad85-3cea" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Ancient Forest" hidden="false" id="c19f-7ba0-ad85-3cea" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -510,15 +510,15 @@ You may field 1 Basic Unit or 1 Elite Unit (paying its standard cost per base) 
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Ancient Forest" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="9ec9-5de0-23cc-c604" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of the Ancient Forest" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="9ec9-5de0-23cc-c604" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
-            <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">In the army with this banner, Trefloqs must choose their species – Elm or Oak.
-In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts/base.</characteristic>
+            <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">In the army with this banner, each Trefloq must choose its species – Elm or Oak.
+In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts/base (Elite Unit).</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Conquest" hidden="false" id="62db-27e0-30c0-ed97" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of Conquest" hidden="false" id="62db-27e0-30c0-ed97" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="12"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -538,14 +538,14 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of Conquest" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="29e4-aa48-f073-48b3" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of Conquest" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="29e4-aa48-f073-48b3" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">A friendly unit that is activated as first in the cycle always receives a bonus of +5 cm to move or charge.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Ugruk-hor" hidden="false" id="0c17-c748-1ec7-9fed" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of Ugruk-hor" hidden="false" id="0c17-c748-1ec7-9fed" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -565,14 +565,14 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of Ugruk-hor" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="8de2-ff2f-cb65-4f7b" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of Ugruk-hor" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="8de2-ff2f-cb65-4f7b" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">Units in the army can add a rank of Marauders to the Horde that allowed to deploy them (such a Horde consists of 20 bases). Hordes consisting of exactly 20 bases may have orders issued to them by the General re-rolled.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of the Serpent" hidden="false" id="d9a1-392b-4b08-5f04" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of the Serpent" hidden="false" id="d9a1-392b-4b08-5f04" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="14"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -588,14 +588,14 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of the Serpent" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="6118-5bb5-9cad-aae2">
+        <profile name="Banner of the Serpent" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="6118-5bb5-9cad-aae2" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">The army carrying this banner fields Slagors as Basic Units instead of Rare Units. Additionally, empowered by the banner’s magic, Slagors enter a battle trance that allows them to re-roll their WS Test when charging.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Banner of Advance" hidden="false" id="6b3f-9fc4-3a3e-ab07" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <selectionEntry type="upgrade" import="true" name="Banner of Advance" hidden="false" id="6b3f-9fc4-3a3e-ab07" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="8"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -611,7 +611,7 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Banner of Advance" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="6f61-ea77-d417-ce32" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+        <profile name="Banner of Advance" typeId="528b-7cf3-4106-313f" typeName="Magic Banner" hidden="false" id="6f61-ea77-d417-ce32" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
           <characteristics>
             <characteristic name="Description" typeId="469d-bf8e-c6f6-3d7e">Ability range of this banner is 20 cm. All friendly units within this range do not lose charge bonuses when charging at an enemy Horde. In addition, each friendly unit within this range gains a bonus of +D6 cm when regrouping.</characteristic>
           </characteristics>
@@ -620,7 +620,7 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Magic Banners" id="a82d-5866-f907-b48a" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="74">
+    <selectionEntryGroup name="Magic Banners" id="a82d-5866-f907-b48a" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="64">
       <entryLinks>
         <entryLink import="true" name="Banner of Glory" hidden="false" id="562b-2ff8-e864-6800" type="selectionEntry" targetId="b270-d42c-3720-ad3f" sortIndex="8"/>
         <entryLink import="true" name="Battle Banner" hidden="false" id="9ed2-d8db-37da-b210" type="selectionEntry" targetId="3aa8-23d4-62b5-3807" sortIndex="27"/>
@@ -645,10 +645,10 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
         <entryLink import="true" name="Banner of God Duur" hidden="false" id="d780-3e6b-284e-8be4" type="selectionEntry" targetId="b963-4ac5-58c1-3698" sortIndex="9"/>
         <entryLink import="true" name="Banner of Death" hidden="false" id="3354-37ca-6ff8-ee40" type="selectionEntry" targetId="6bcc-4a1e-0e84-2db7" sortIndex="6"/>
         <entryLink import="true" name="Banner of Resolve" hidden="false" id="6add-78cc-03b1-d08c" type="selectionEntry" targetId="41f5-e9c3-5ca6-e0d4" sortIndex="16"/>
-        <entryLink import="true" name="Banner of the Ancient Forest" hidden="false" id="d291-6909-781f-54b0" type="selectionEntry" targetId="c19f-7ba0-ad85-3cea" publicationId="30f0-6ecb-d1bf-eb3e" page="75" sortIndex="17"/>
-        <entryLink import="true" name="Banner of Conquest" hidden="false" id="17d6-3a0e-65ac-69d0" type="selectionEntry" targetId="62db-27e0-30c0-ed97" publicationId="30f0-6ecb-d1bf-eb3e" page="75" sortIndex="4"/>
-        <entryLink import="true" name="Banner of Ugruk-hor" hidden="false" id="56cf-61a3-503d-7720" type="selectionEntry" targetId="0c17-c748-1ec7-9fed" publicationId="30f0-6ecb-d1bf-eb3e" page="75" sortIndex="26"/>
-        <entryLink import="true" name="Banner of the Serpent" hidden="false" id="1372-3634-3666-d6c9" type="selectionEntry" targetId="d9a1-392b-4b08-5f04" publicationId="30f0-6ecb-d1bf-eb3e" page="75" sortIndex="23"/>
+        <entryLink import="true" name="Banner of the Ancient Forest" hidden="false" id="d291-6909-781f-54b0" type="selectionEntry" targetId="c19f-7ba0-ad85-3cea" sortIndex="17"/>
+        <entryLink import="true" name="Banner of Conquest" hidden="false" id="17d6-3a0e-65ac-69d0" type="selectionEntry" targetId="62db-27e0-30c0-ed97" sortIndex="4"/>
+        <entryLink import="true" name="Banner of Ugruk-hor" hidden="false" id="56cf-61a3-503d-7720" type="selectionEntry" targetId="0c17-c748-1ec7-9fed" sortIndex="26"/>
+        <entryLink import="true" name="Banner of the Serpent" hidden="false" id="1372-3634-3666-d6c9" type="selectionEntry" targetId="d9a1-392b-4b08-5f04" sortIndex="23"/>
         <entryLink import="true" name="Banner of Advance" hidden="false" id="0255-1183-1577-6ecd" type="selectionEntry" targetId="6b3f-9fc4-3a3e-ab07" sortIndex="2"/>
       </entryLinks>
       <constraints>
@@ -664,7 +664,7 @@ In addition, the army is allowed to field 1 unit of Old Ones (Oduns) – 19 pts
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <categoryEntries>
-    <categoryEntry name="Banner of the Ancient Forest: Old Ones" id="ad34-8c86-370d-3884" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="75">
+    <categoryEntry name="Banner of the Ancient Forest: Old Ones" id="ad34-8c86-370d-3884" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="65">
       <constraints>
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="a8dc-e07b-2a28-8ac8" includeChildSelections="true" includeChildForces="true"/>
       </constraints>

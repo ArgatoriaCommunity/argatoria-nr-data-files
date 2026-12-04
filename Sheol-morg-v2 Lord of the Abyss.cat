@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="0a99-640b-c6ce-43b9" name="Sheol-morg: Lord of the Abyss" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="0a99-640b-c6ce-43b9" name="Sheol-morg: Lord of the Abyss" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Sheol-morg: common" id="ab64-bab2-37de-beae" targetId="3c37-26cb-3246-fc2d" importRootEntries="true"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Lord of the Abyss" hidden="false" id="dae9-71f4-da0c-8584" publicationId="30f0-6ecb-d1bf-eb3e" page="97" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Lord of the Abyss" hidden="false" id="dae9-71f4-da0c-8584" publicationId="37fe-5fde-92c8-655e" page="39" defaultAmount="1">
       <categoryLinks>
         <categoryLink name="General" hidden="false" id="89d9-8b40-d24e-4bb8" targetId="e196-2339-4bc0-2d4f" primary="true"/>
         <categoryLink name="Hero" hidden="false" id="b75d-3663-8796-f6c3" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
@@ -15,14 +15,14 @@
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
       </costs>
       <profiles>
-        <profile name="Lord of the Abyss" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="a282-9ea2-95b0-2201" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <profile name="Lord of the Abyss" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="a282-9ea2-95b0-2201" publicationId="37fe-5fde-92c8-655e" page="39">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">3</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <rules>
-        <rule name="Darkness is coming..." id="10be-d1aa-45e0-4433" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+        <rule name="Darkness is coming..." id="10be-d1aa-45e0-4433" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
           <description>The player is allowed to activate one unit more or less than shown in the Activation Roll. At least one unit must always be activated.</description>
         </rule>
       </rules>
@@ -30,7 +30,7 @@
         <entryLink import="true" name="Artefacts" hidden="false" id="692a-3ffa-5e2f-6151" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Priestesses of Enslavement" hidden="false" id="d2d3-b262-af6a-da10" publicationId="30f0-6ecb-d1bf-eb3e" page="76">
+    <selectionEntry type="unit" import="true" name="Priestesses of Enslavement" hidden="false" id="d2d3-b262-af6a-da10" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
       <constraints>
         <constraint type="max" value="0" field="selections" scope="roster" shared="true" id="8f92-d8bb-87a2-8855" includeChildSelections="true"/>
       </constraints>
@@ -46,7 +46,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Amazons" hidden="false" id="62f9-d07f-bf85-beb9" publicationId="30f0-6ecb-d1bf-eb3e">
+        <selectionEntry type="model" import="true" name="Amazons" hidden="false" id="62f9-d07f-bf85-beb9" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="4130-9243-83fa-fbfe" includeChildSelections="false"/>
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="5ac5-9ffa-6a9e-b1fb" includeChildSelections="false"/>
@@ -56,10 +56,10 @@
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <infoLinks>
-            <infoLink name="Amazons" id="2579-f712-0c12-721d" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a" publicationId="30f0-6ecb-d1bf-eb3e" page="76"/>
+            <infoLink name="Amazons" id="2579-f712-0c12-721d" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a" publicationId="30f0-6ecb-d1bf-eb3e" page="66"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Priestesses of Enslavement" hidden="true" id="0b51-d2a7-a619-f345" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Priestesses of Enslavement" hidden="true" id="0b51-d2a7-a619-f345" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -90,10 +90,10 @@
         </selectionEntry>
       </selectionEntries>
       <rules>
-        <rule name="Dark Charm" id="40ea-0d4b-ab1f-b82d" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="76">
+        <rule name="Dark Charm" id="40ea-0d4b-ab1f-b82d" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
           <description>When attacking this unit, the enemy unit must re-roll all 1s and 2s in the Weapon Skill Test. The result of the re-rolls must be accepted.</description>
         </rule>
-        <rule name="War Dance" id="4eac-326f-d5cd-a5ce" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="76">
+        <rule name="War Dance" id="4eac-326f-d5cd-a5ce" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="66">
           <description>Once per cycle, before this unit or the enemy unit attacks, decide which war dance this unit will perform until the end of the cycle.
 
 
@@ -102,14 +102,14 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="The Wicked" hidden="false" id="3dff-f335-4931-08ee" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+    <selectionEntry type="unit" import="true" name="The Wicked" hidden="false" id="3dff-f335-4931-08ee" publicationId="37fe-5fde-92c8-655e" page="63">
       <categoryLinks>
         <categoryLink name="Basic Unit" hidden="false" id="879d-66f3-d1a6-c7f3" targetId="7089-e041-3a8b-00af" primary="true"/>
         <categoryLink name="Sheol-morg Lord of the Abyss" hidden="false" id="d3dd-99e3-dccd-ccaf" targetId="4f13-69c6-c113-95b8" primary="false"/>
         <categoryLink name="Appendix" hidden="false" id="b60f-ff94-029b-346e" targetId="3337-e6b7-f06f-9aec" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Peasants" hidden="false" id="e446-fa39-f0c8-b6af" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <selectionEntry type="model" import="true" name="Peasants" hidden="false" id="e446-fa39-f0c8-b6af" publicationId="37fe-5fde-92c8-655e" page="63">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="10"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -119,7 +119,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="415a-bc08-c012-101a" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Peasants" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="60e0-6817-ce00-95ed" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+            <profile name="Peasants" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="60e0-6817-ce00-95ed" publicationId="37fe-5fde-92c8-655e" page="63">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">8</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -132,7 +132,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Peasants" hidden="true" id="3579-6778-d4dd-d54c" publicationId="30f0-6ecb-d1bf-eb3e" page="82">
+        <selectionEntry type="model" import="true" name="Marauders: Peasants" hidden="true" id="3579-6778-d4dd-d54c" publicationId="37fe-5fde-92c8-655e" page="63">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -160,13 +160,13 @@
         </selectionEntry>
       </selectionEntries>
       <rules>
-        <rule name="Pack" id="dd00-6290-9f21-9c34" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <rule name="Pack" id="dd00-6290-9f21-9c34" hidden="false" publicationId="37fe-5fde-92c8-655e" page="63">
           <description>When charging, this unit attacks the enemy with two ranks instead of one.</description>
         </rule>
-        <rule name="Beating the Weak" id="1088-2778-8d73-75f0" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <rule name="Beating the Weak" id="1088-2778-8d73-75f0" hidden="false" publicationId="37fe-5fde-92c8-655e" page="63">
           <description>If a unit of The Wicked has more bases than the enemy unit (but not single model) it is fighting, their Strength (S) is increased by 1.</description>
         </rule>
-        <rule name="Primitive Ritual" id="28ec-49a6-20ac-ca67" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="143">
+        <rule name="Primitive Ritual" id="28ec-49a6-20ac-ca67" hidden="false" publicationId="37fe-5fde-92c8-655e" page="63">
           <description>If a unit of The Wicked completely destroys an enemy unit and is no longer engaged in combat, it may voluntarily remove one of its own bases. That base counts as a lost Blood Point for the enemy, not for the friendly army. (Place the voluntarily removed base of The Wicked in a separate area from your casualties, so it doesn’t get mixed with other lost bases.)</description>
         </rule>
       </rules>

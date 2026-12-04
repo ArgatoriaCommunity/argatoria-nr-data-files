@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="f574-bbfd-2add-c0a3" name="Sheol-morg: Lord of Sheol-morg" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="f574-bbfd-2add-c0a3" name="Sheol-morg: Lord of Sheol-morg" gameSystemId="sys-151e-f433-5ee7-6686" gameSystemRevision="1" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Sheol-morg: common" id="3758-fd10-755d-66e2" targetId="3c37-26cb-3246-fc2d" importRootEntries="true"/>
   </catalogueLinks>
   <selectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Lord of Sheol-morg" hidden="false" id="434c-2468-be5d-26f4" publicationId="30f0-6ecb-d1bf-eb3e" page="97" defaultAmount="1">
+    <selectionEntry type="upgrade" import="true" name="Lord of Sheol-morg" hidden="false" id="434c-2468-be5d-26f4" publicationId="37fe-5fde-92c8-655e" page="39" defaultAmount="1">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="30"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -15,7 +15,7 @@
         <categoryLink name="Sheol-morg Lord of Sheol-morg" hidden="false" id="38da-8bfc-31ce-2279" targetId="2139-b90b-706b-1410" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Lord of Sheol-morg" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="dc22-1da8-e80c-339b" publicationId="30f0-6ecb-d1bf-eb3e" page="97">
+        <profile name="Lord of Sheol-morg" typeId="a4ee-546b-71a6-4250" typeName="General" hidden="false" id="dc22-1da8-e80c-339b" publicationId="37fe-5fde-92c8-655e" page="39">
           <characteristics>
             <characteristic name="LD" typeId="3e75-c7bc-9bab-8c5e">2</characteristic>
           </characteristics>
@@ -25,13 +25,13 @@
         <entryLink import="true" name="Artefacts" hidden="false" id="17c7-90a1-7361-4e9b" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
       <rules>
-        <rule name="Ab... huul! Daaqul, salib!!!" id="ac93-0227-2728-0779" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+        <rule name="Ab... huul! Daaqul, salib!!!" id="ac93-0227-2728-0779" hidden="false" publicationId="37fe-5fde-92c8-655e" page="37">
           <description>The army always fields Ritual Master (Mage).</description>
         </rule>
       </rules>
       <comment>TODO Should Feear be part of General&apos;s rule?</comment>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Myrnos" hidden="false" id="52f7-b27c-3cd8-a099" publicationId="30f0-6ecb-d1bf-eb3e" page="141">
+    <selectionEntry type="model" import="true" name="Myrnos" hidden="false" id="52f7-b27c-3cd8-a099" publicationId="37fe-5fde-92c8-655e" page="62">
       <costs>
         <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="40"/>
         <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
@@ -46,29 +46,29 @@
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="f301-6481-73af-51a8" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Myrnos" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2111-75ff-6502-8784" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Myrnos" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="2111-75ff-6502-8784" page="62" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Driven by a whirlwind of madness, Myrnos always grants 5 attacks + 1 attack for each rank of the unit he is attached to.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Hunger for Murder" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c3f2-d641-8fdd-2ec2" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Hunger for Murder" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="c3f2-d641-8fdd-2ec2" page="62" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">The regrouping range of the unit Myrnos is attached to is 3D6 cm instead of 5 cm.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Azzantir, Axe of Malice" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="d9f0-5630-b701-f6fd" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Azzantir, Axe of Malice" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="d9f0-5630-b701-f6fd" page="62" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If an enemy unit (but not single model) loses combat against a unit Myrnos is attached to, roll four D6s before the enemy takes a Cold Blood Test. For each score of 4 or less, Myrnos inflicts 1 additional Wound on the enemy unit. Any double of 6 means that the unit Myrnos is attached to loses 1 base.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Servant’s Girdle" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="1bb6-1398-8df9-5901" page="141" publicationId="30f0-6ecb-d1bf-eb3e">
+        <profile name="Servant’s Girdle" typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="1bb6-1398-8df9-5901" page="62" publicationId="37fe-5fde-92c8-655e">
           <characteristics>
             <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">If Myrnos is eliminated from battle, he does not count as a Blood Point for the opponent.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Ritual Master" hidden="false" id="0b09-e26e-843b-c135" publicationId="30f0-6ecb-d1bf-eb3e" page="95" defaultAmount="1">
+    <selectionEntry type="model" import="true" name="Ritual Master" hidden="false" id="0b09-e26e-843b-c135" publicationId="37fe-5fde-92c8-655e" page="37" defaultAmount="1">
       <categoryLinks>
         <categoryLink name="Mage" hidden="false" id="22aa-2442-2865-b5ae" targetId="ced7-cf0d-3b3f-c563" primary="true"/>
         <categoryLink name="Hero" hidden="false" id="91b9-ace8-4b4b-ece6" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
@@ -82,7 +82,7 @@
         <entryLink import="true" name="Magic items" hidden="false" id="58d5-9665-60c7-81ef" type="selectionEntryGroup" targetId="6af6-0fae-4634-bdf6" sortIndex="2"/>
       </entryLinks>
       <profiles>
-        <profile name="Ab... huul! Daaqul, salib!!!" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="dd9a-d559-6f17-9a33" publicationId="30f0-6ecb-d1bf-eb3e" page="95">
+        <profile name="Ab... huul! Daaqul, salib!!!" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="dd9a-d559-6f17-9a33" publicationId="37fe-5fde-92c8-655e" page="37">
           <characteristics>
             <characteristic name="Description" typeId="0061-13d8-7fda-179e">Before the battle, Ritual Master performs a special ritual. Roll a D6 to check which bonuses the units will have during the battle.
 1–2 Ritual of Beast
