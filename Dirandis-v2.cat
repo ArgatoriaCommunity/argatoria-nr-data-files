@@ -206,7 +206,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Sasquatches" hidden="true" id="a562-cba5-baae-457f" publicationId="37fe-5fde-92c8-655e" page="32">
+        <selectionEntry type="model" import="true" name="Marauders: Sasquatches" hidden="true" id="a562-cba5-baae-457f" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -269,7 +269,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Wilhars" hidden="true" id="296c-f36a-5a42-0b20" publicationId="37fe-5fde-92c8-655e" page="32">
+        <selectionEntry type="model" import="true" name="Marauders: Wilhars" hidden="true" id="296c-f36a-5a42-0b20" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -302,7 +302,7 @@
       <infoLinks>
         <infoLink name="Wild Speed" id="e55c-c18d-2fff-b0f7" hidden="false" type="rule" targetId="7ac5-4cf6-8848-17ac"/>
         <infoLink name="Creature" id="e07d-ca32-d8c3-edf4" hidden="false" type="rule" targetId="a55b-3121-3d83-4ad8"/>
-        <infoLink name="Frenzy" id="ae19-770c-0638-d7b8" hidden="true" type="rule" publicationId="30f0-6ecb-d1bf-eb3e" page="65" targetId="7fdc-a240-9260-7197">
+        <infoLink name="Frenzy" id="ae19-770c-0638-d7b8" hidden="true" type="rule" targetId="7fdc-a240-9260-7197">
           <modifiers>
             <modifier type="set" value="false" field="hidden">
               <conditions>
@@ -354,7 +354,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Northern Guard" hidden="true" id="6dec-9fe2-e330-dfff" publicationId="37fe-5fde-92c8-655e" page="80">
+        <selectionEntry type="model" import="true" name="Marauders: Northern Guard" hidden="true" id="6dec-9fe2-e330-dfff" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -602,7 +602,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b226-5b8e-294f-c8fe-max"/>
               </constraints>
               <profiles>
-                <profile name="Intense Blizzard" typeId="c24f-eb97-d49f-12c9" typeName="Spell" hidden="false" id="0cae-a7fd-5eed-0ea4" publicationId="30f0-6ecb-d1bf-eb3e" page="160">
+                <profile name="Intense Blizzard" typeId="c24f-eb97-d49f-12c9" typeName="Spell" hidden="false" id="0cae-a7fd-5eed-0ea4" publicationId="37fe-5fde-92c8-655e" page="80">
                   <characteristics>
                     <characteristic name="Description" typeId="fada-0619-6d75-fefe">Choose target enemy unit or units within 20 cm that are not engaged in combat and perform a Magic Test. If successful, move the unit or units 5 cm forwards or backwards in a straight line.</characteristic>
                     <characteristic name="Test" typeId="bf6f-5cc5-80ba-b400">4-</characteristic>
@@ -654,7 +654,7 @@
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
-    <entryLink import="true" name="Brothers of Fire" hidden="false" id="cb67-3417-1de7-2ad4" type="selectionEntry" targetId="693a-b963-b131-20d9" page="">
+    <entryLink import="true" name="Brothers of Fire" hidden="false" id="cb67-3417-1de7-2ad4" type="selectionEntry" targetId="693a-b963-b131-20d9">
       <categoryLinks>
         <categoryLink name="Dirandis" hidden="false" id="db27-13e9-0ba8-e806" targetId="7759-6de2-d314-078c" primary="false"/>
       </categoryLinks>

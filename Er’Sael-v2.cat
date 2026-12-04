@@ -249,7 +249,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Nerh" hidden="true" id="3403-d8ad-84bf-e62b" publicationId="37fe-5fde-92c8-655e" page="40">
+        <selectionEntry type="model" import="true" name="Marauders: Nerh" hidden="true" id="3403-d8ad-84bf-e62b" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -313,7 +313,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Monks of the Shadow Temple" hidden="true" id="5b29-ba1b-8b9b-ad8f" publicationId="37fe-5fde-92c8-655e" page="41">
+        <selectionEntry type="model" import="true" name="Marauders: Monks of the Shadow Temple" hidden="true" id="5b29-ba1b-8b9b-ad8f" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -451,7 +451,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Priests of Sael" hidden="true" id="239d-d54a-5b57-b860" publicationId="37fe-5fde-92c8-655e" page="41">
+        <selectionEntry type="model" import="true" name="Marauders: Priests of Sael" hidden="true" id="239d-d54a-5b57-b860" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>

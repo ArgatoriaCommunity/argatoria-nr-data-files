@@ -172,7 +172,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Dark Fauns" hidden="true" id="90b4-34e5-0e55-52bc" publicationId="37fe-5fde-92c8-655e" page="38">
+        <selectionEntry type="model" import="true" name="Marauders: Dark Fauns" hidden="true" id="90b4-34e5-0e55-52bc" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -232,7 +232,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Horned Warriors" hidden="true" id="1a8c-21a7-ffa2-9d65" publicationId="37fe-5fde-92c8-655e" page="38">
+        <selectionEntry type="model" import="true" name="Marauders: Horned Warriors" hidden="true" id="1a8c-21a7-ffa2-9d65" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -301,7 +301,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Truhlaks" hidden="true" id="3bbe-665f-3bd1-848d" publicationId="37fe-5fde-92c8-655e" page="38">
+        <selectionEntry type="model" import="true" name="Marauders: Truhlaks" hidden="true" id="3bbe-665f-3bd1-848d" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -364,7 +364,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Ritual Guardians" hidden="true" id="d282-c300-b043-1296" publicationId="37fe-5fde-92c8-655e" page="38">
+        <selectionEntry type="model" import="true" name="Marauders: Ritual Guardians" hidden="true" id="d282-c300-b043-1296" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -436,7 +436,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Truhlaks on Fallen Ogars" hidden="true" id="70be-9df3-637a-c841" publicationId="37fe-5fde-92c8-655e" page="38">
+        <selectionEntry type="model" import="true" name="Marauders: Truhlaks on Fallen Ogars" hidden="true" id="70be-9df3-637a-c841" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -527,7 +527,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Black Knights on Horgars" hidden="true" id="1e5a-a1e7-ccf3-0b76" publicationId="37fe-5fde-92c8-655e" page="39">
+        <selectionEntry type="model" import="true" name="Marauders: Black Knights on Horgars" hidden="true" id="1e5a-a1e7-ccf3-0b76" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -593,7 +593,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Hybrids" hidden="true" id="09b5-5f58-5a7a-c4a0" publicationId="37fe-5fde-92c8-655e" page="39">
+        <selectionEntry type="model" import="true" name="Marauders: Hybrids" hidden="true" id="09b5-5f58-5a7a-c4a0" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -674,10 +674,10 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="e98e-08a2-0815-e171" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Barbarians" id="a28a-3ed6-1448-5bd9" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60" publicationId="30f0-6ecb-d1bf-eb3e" page="67"/>
+            <infoLink name="Barbarians" id="a28a-3ed6-1448-5bd9" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Ahsids" hidden="true" id="2fcc-862c-1567-9abb" publicationId="30f0-6ecb-d1bf-eb3e" page="67">
+        <selectionEntry type="model" import="true" name="Marauders: Ahsids" hidden="true" id="2fcc-862c-1567-9abb" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -727,7 +727,7 @@
   <forceEntries>
     <forceEntry name="Open" id="c853-4826-c528-ee38" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e">
       <categoryLinks>
-        <categoryLink name="General" hidden="false" id="c95d-5fd9-96cc-63ca" publicationId="30f0-6ecb-d1bf-eb3e" page="64" targetId="e196-2339-4bc0-2d4f"/>
+        <categoryLink name="General" hidden="false" id="c95d-5fd9-96cc-63ca" targetId="e196-2339-4bc0-2d4f"/>
         <categoryLink name="Command Group" hidden="false" id="2dfa-490f-f8eb-1b48" targetId="ebd4-eb4c-38d6-ee11"/>
         <categoryLink name="Hero" hidden="false" id="103e-3b0a-beb3-57d9" targetId="0b0b-5bbc-9d5e-9b0c"/>
         <categoryLink name="Champion" hidden="false" id="2167-76e6-b99b-66d9" targetId="4f06-0f92-65f2-1c81"/>

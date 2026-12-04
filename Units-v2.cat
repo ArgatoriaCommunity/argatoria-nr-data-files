@@ -124,7 +124,7 @@
     </profile>
   </sharedProfiles>
   <sharedSelectionEntries>
-    <selectionEntry type="unit" import="true" name="The Chosen" hidden="false" id="e7f7-b1d9-0294-f3f2" publicationId="30f0-6ecb-d1bf-eb3e" page="26" defaultAmount="2">
+    <selectionEntry type="unit" import="true" name="The Chosen" hidden="false" id="e7f7-b1d9-0294-f3f2" publicationId="37fe-5fde-92c8-655e" page="26" defaultAmount="2">
       <categoryLinks>
         <categoryLink name="Basic Unit" hidden="false" id="193e-645d-bce8-13c2" targetId="7089-e041-3a8b-00af" primary="true"/>
       </categoryLinks>
@@ -146,7 +146,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="848b-2cbb-5ec4-f455" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: The Chosen" hidden="true" id="f802-d694-dd27-27f1" publicationId="37fe-5fde-92c8-655e" page="26">
+        <selectionEntry type="model" import="true" name="Marauders: The Chosen" hidden="true" id="f802-d694-dd27-27f1" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -205,7 +205,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: The Sanctified" hidden="true" id="3d71-36d2-d798-5b05" publicationId="37fe-5fde-92c8-655e" page="26">
+        <selectionEntry type="model" import="true" name="Marauders: The Sanctified" hidden="true" id="3d71-36d2-d798-5b05" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -259,7 +259,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="33df-4bb3-e57c-6dce" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: The Primaeval" hidden="true" id="10cb-d70f-26e6-e8b0" publicationId="37fe-5fde-92c8-655e" page="26">
+        <selectionEntry type="model" import="true" name="Marauders: The Primaeval" hidden="true" id="10cb-d70f-26e6-e8b0" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -312,7 +312,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="14d6-382a-91b5-323c" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Repsolians" hidden="true" id="f61b-880f-a5f3-19dc" publicationId="37fe-5fde-92c8-655e" page="26">
+        <selectionEntry type="model" import="true" name="Marauders: Repsolians" hidden="true" id="f61b-880f-a5f3-19dc" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -365,7 +365,7 @@
             <infoLink name="Reptilians" id="730c-217f-0fc6-a567" hidden="false" type="profile" targetId="15a1-c74c-e9d3-6daa"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Tormentors" hidden="true" id="7042-466f-6bcc-6143" publicationId="37fe-5fde-92c8-655e" page="28">
+        <selectionEntry type="model" import="true" name="Marauders: Tormentors" hidden="true" id="7042-466f-6bcc-6143" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -418,7 +418,7 @@
             <infoLink name="Liagulians" id="cebe-7b4c-2901-8bfd" hidden="false" type="profile" targetId="ec2b-410c-c25f-dd9e"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Scourges" hidden="true" id="650f-1b1f-0f32-c17c" publicationId="37fe-5fde-92c8-655e" page="28">
+        <selectionEntry type="model" import="true" name="Marauders: Scourges" hidden="true" id="650f-1b1f-0f32-c17c" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -455,8 +455,8 @@
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Blood Priestesses" hidden="false" id="b024-7c1b-eaff-2322" publicationId="37fe-5fde-92c8-655e" page="30" defaultAmount="2">
       <infoLinks>
-        <infoLink name="Bloodshed" id="3923-0bc3-99f4-4c74" hidden="false" type="rule" targetId="ed34-e6c4-230a-e29d" publicationId="37fe-5fde-92c8-655e" page="30"/>
-        <infoLink name="Light Shield Defence (Save)" id="924f-7119-cb3b-0495" hidden="false" type="rule" targetId="baab-8767-181d-76e6" publicationId="37fe-5fde-92c8-655e" page="30"/>
+        <infoLink name="Bloodshed" id="3923-0bc3-99f4-4c74" hidden="false" type="rule" targetId="ed34-e6c4-230a-e29d"/>
+        <infoLink name="Light Shield Defence (Save)" id="924f-7119-cb3b-0495" hidden="false" type="rule" targetId="baab-8767-181d-76e6"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Amazons" hidden="false" id="5552-3ea6-6dba-64c4" publicationId="37fe-5fde-92c8-655e" page="30">
@@ -472,7 +472,7 @@
             <infoLink name="Amazons" id="14df-ad10-fa1c-f971" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Blood Priestesses" hidden="true" id="6408-5f5e-2a6a-b633" publicationId="37fe-5fde-92c8-655e" page="30">
+        <selectionEntry type="model" import="true" name="Marauders: Blood Priestesses" hidden="true" id="6408-5f5e-2a6a-b633" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -521,10 +521,10 @@
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <infoLinks>
-            <infoLink name="Barbarians" id="705b-73c8-857e-1961" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60" publicationId="30f0-6ecb-d1bf-eb3e" page="88"/>
+            <infoLink name="Barbarians" id="705b-73c8-857e-1961" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: The Firstborn" hidden="true" id="9935-4a12-8fa2-2319" publicationId="37fe-5fde-92c8-655e" page="30">
+        <selectionEntry type="model" import="true" name="Marauders: The Firstborn" hidden="true" id="9935-4a12-8fa2-2319" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -555,8 +555,8 @@
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="Wild Charge" id="0ae2-444b-29ba-c0ee" hidden="false" type="rule" targetId="cc23-a337-2fda-4827" publicationId="37fe-5fde-92c8-655e" page="30"/>
-        <infoLink name="Fury" id="3292-0cac-cbfa-5244" hidden="false" type="rule" targetId="d05a-960e-208b-6ae0" publicationId="37fe-5fde-92c8-655e" page="30"/>
+        <infoLink name="Wild Charge" id="0ae2-444b-29ba-c0ee" hidden="false" type="rule" targetId="cc23-a337-2fda-4827"/>
+        <infoLink name="Fury" id="3292-0cac-cbfa-5244" hidden="false" type="rule" targetId="d05a-960e-208b-6ae0"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ravagers on Sungals" hidden="false" id="e323-a27a-db72-11a6" publicationId="37fe-5fde-92c8-655e" page="30">
@@ -597,7 +597,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="d79e-c430-63ef-bf15" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Ravagers on Sungals" hidden="true" id="a640-e2ab-463f-e4e1" publicationId="37fe-5fde-92c8-655e" page="30">
+        <selectionEntry type="model" import="true" name="Marauders: Ravagers on Sungals" hidden="true" id="a640-e2ab-463f-e4e1" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -628,8 +628,8 @@
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="Terrible Damage" id="b6c4-aa8e-7495-c9f0" hidden="false" type="rule" targetId="85f5-0754-5d44-b980" publicationId="37fe-5fde-92c8-655e" page="30"/>
-        <infoLink name="Fury" id="36d9-1c47-0b3e-490a" hidden="false" type="rule" targetId="d05a-960e-208b-6ae0" publicationId="37fe-5fde-92c8-655e" page="30"/>
+        <infoLink name="Terrible Damage" id="b6c4-aa8e-7495-c9f0" hidden="false" type="rule" targetId="85f5-0754-5d44-b980"/>
+        <infoLink name="Fury" id="36d9-1c47-0b3e-490a" hidden="false" type="rule" targetId="d05a-960e-208b-6ae0"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sozruits" hidden="false" id="bd46-4ca6-e612-9cdf" publicationId="37fe-5fde-92c8-655e" page="30">
@@ -663,7 +663,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="5cbc-cb53-91da-98f9" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Sozruits" hidden="true" id="bc87-49a2-1afa-3ee5" publicationId="37fe-5fde-92c8-655e" page="30">
+        <selectionEntry type="model" import="true" name="Marauders: Sozruits" hidden="true" id="bc87-49a2-1afa-3ee5" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -694,9 +694,9 @@
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="Scare" id="4f24-2e2c-0ca7-9eb7" hidden="false" type="rule" targetId="26e7-38c0-185b-7ea2" publicationId="37fe-5fde-92c8-655e" page="30"/>
-        <infoLink name="Cult" id="45dd-5dc0-3551-42d1" hidden="false" type="rule" targetId="eebf-9eef-a068-9953" publicationId="37fe-5fde-92c8-655e" page="30"/>
-        <infoLink name="The God of Slaughter Blessing" id="d6dd-f776-2030-0812" hidden="false" type="rule" targetId="e185-243b-f7bf-ca73" publicationId="37fe-5fde-92c8-655e" page="30"/>
+        <infoLink name="Scare" id="4f24-2e2c-0ca7-9eb7" hidden="false" type="rule" targetId="26e7-38c0-185b-7ea2"/>
+        <infoLink name="Cult" id="45dd-5dc0-3551-42d1" hidden="false" type="rule" targetId="eebf-9eef-a068-9953"/>
+        <infoLink name="The God of Slaughter Blessing" id="d6dd-f776-2030-0812" hidden="false" type="rule" targetId="e185-243b-f7bf-ca73"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Giant" hidden="false" id="db0e-5aab-4ae9-266d" publicationId="37fe-5fde-92c8-655e" page="31">
@@ -745,7 +745,7 @@
             <infoLink name="Slagors" id="d486-67c2-bf73-0ff4" hidden="false" type="profile" targetId="19de-f339-86cc-7583"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Slagors" hidden="true" id="0b27-af87-9978-7274" publicationId="37fe-5fde-92c8-655e" page="28">
+        <selectionEntry type="model" import="true" name="Marauders: Slagors" hidden="true" id="0b27-af87-9978-7274" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -799,7 +799,7 @@
             <infoLink name="Ropuchons" id="4747-5257-c7ba-747d" hidden="false" type="profile" targetId="d79e-2f61-5ca2-bc1e"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Ropuchons" hidden="true" id="cd14-46f5-edc2-5eb3" publicationId="37fe-5fde-92c8-655e" page="26">
+        <selectionEntry type="model" import="true" name="Marauders: Ropuchons" hidden="true" id="cd14-46f5-edc2-5eb3" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -863,7 +863,7 @@
             <infoLink name="Barbarians" id="cb18-2337-560d-7aec" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Brothers of Fire" hidden="true" id="2ddb-3e9a-b354-5602" publicationId="37fe-5fde-92c8-655e" page="32">
+        <selectionEntry type="model" import="true" name="Marauders: Brothers of Fire" hidden="true" id="2ddb-3e9a-b354-5602" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -915,10 +915,10 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="d7e5-041d-56cd-2b86" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Amazons" id="4af2-d072-300c-e76f" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a" publicationId="37fe-5fde-92c8-655e" page="32"/>
+            <infoLink name="Amazons" id="4af2-d072-300c-e76f" hidden="false" type="profile" targetId="cf3e-aaa8-7611-eb5a"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Wolf Maidens" hidden="true" id="d707-fdd7-eda5-3a05" publicationId="37fe-5fde-92c8-655e" page="32">
+        <selectionEntry type="model" import="true" name="Marauders: Wolf Maidens" hidden="true" id="d707-fdd7-eda5-3a05" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -981,7 +981,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="2b7f-0a25-cc3b-4839" includeChildSelections="false"/>
           </constraints>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Riders on Gridons" hidden="true" id="b174-3ff3-e3d7-8453" publicationId="37fe-5fde-92c8-655e" page="32">
+        <selectionEntry type="model" import="true" name="Marauders: Riders on Gridons" hidden="true" id="b174-3ff3-e3d7-8453" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1041,7 +1041,7 @@
             <constraint type="max" value="16" field="selections" scope="parent" shared="true" id="58ce-0487-c3f9-70b8" includeChildSelections="false"/>
           </constraints>
           <profiles>
-            <profile name="Wolf Brothers" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="27d8-f271-f4fe-f373" publicationId="30f0-6ecb-d1bf-eb3e" page="90">
+            <profile name="Wolf Brothers" typeId="2de0-9d39-bac9-d765" typeName="Unit" hidden="false" id="27d8-f271-f4fe-f373" publicationId="37fe-5fde-92c8-655e" page="32">
               <characteristics>
                 <characteristic name="LD" typeId="cf8f-1c29-2b6f-3031">6</characteristic>
                 <characteristic name="M" typeId="879f-49c0-b3a8-c586">10</characteristic>
@@ -1054,7 +1054,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Wolf Brothers" hidden="true" id="4a7a-914e-dddb-45f8" publicationId="37fe-5fde-92c8-655e" page="32">
+        <selectionEntry type="model" import="true" name="Marauders: Wolf Brothers" hidden="true" id="4a7a-914e-dddb-45f8" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1105,10 +1105,10 @@
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="1"/>
           </costs>
           <infoLinks>
-            <infoLink name="Barbarians" id="ea72-bad1-b38c-e8e5" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60" publicationId="37fe-5fde-92c8-655e" page="34"/>
+            <infoLink name="Barbarians" id="ea72-bad1-b38c-e8e5" hidden="false" type="profile" targetId="bec9-1a93-ba58-5d60"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Beast Hunters" hidden="true" id="120a-dda3-04fa-63a8" publicationId="37fe-5fde-92c8-655e" page="34">
+        <selectionEntry type="model" import="true" name="Marauders: Beast Hunters" hidden="true" id="120a-dda3-04fa-63a8" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1171,7 +1171,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Oduns" hidden="true" id="0f74-6a6f-1730-f642" publicationId="37fe-5fde-92c8-655e" page="34">
+        <selectionEntry type="model" import="true" name="Marauders: Oduns" hidden="true" id="0f74-6a6f-1730-f642" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1234,7 +1234,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Amazons on Spiders" hidden="true" id="ed63-4baa-d4ed-6332" publicationId="37fe-5fde-92c8-655e" page="34">
+        <selectionEntry type="model" import="true" name="Marauders: Amazons on Spiders" hidden="true" id="ed63-4baa-d4ed-6332" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1307,7 +1307,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Voraks" hidden="true" id="337c-24ae-32d2-0add" publicationId="37fe-5fde-92c8-655e" page="34">
+        <selectionEntry type="model" import="true" name="Marauders: Voraks" hidden="true" id="337c-24ae-32d2-0add" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1370,7 +1370,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Fangs of Sael" hidden="true" id="0ef8-dc44-d978-5c37" publicationId="37fe-5fde-92c8-655e" page="40">
+        <selectionEntry type="model" import="true" name="Marauders: Fangs of Sael" hidden="true" id="0ef8-dc44-d978-5c37" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1432,7 +1432,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Rogues" hidden="true" id="9b61-9e18-f65c-2d8e" publicationId="37fe-5fde-92c8-655e" page="40">
+        <selectionEntry type="model" import="true" name="Marauders: Rogues" hidden="true" id="9b61-9e18-f65c-2d8e" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1495,7 +1495,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Zadukats" hidden="true" id="ff71-520c-0555-d24a" publicationId="37fe-5fde-92c8-655e" page="40">
+        <selectionEntry type="model" import="true" name="Marauders: Zadukats" hidden="true" id="ff71-520c-0555-d24a" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1559,7 +1559,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Riders of Daaran" hidden="true" id="15b1-e780-5347-765f" publicationId="37fe-5fde-92c8-655e" page="40">
+        <selectionEntry type="model" import="true" name="Marauders: Riders of Daaran" hidden="true" id="15b1-e780-5347-765f" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -1633,7 +1633,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Skaals" hidden="true" id="9083-4341-283f-2532" publicationId="37fe-5fde-92c8-655e" page="74">
+        <selectionEntry type="model" import="true" name="Marauders: Skaals" hidden="true" id="9083-4341-283f-2532" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>

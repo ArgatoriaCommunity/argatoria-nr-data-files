@@ -32,7 +32,7 @@
         <categoryLink name="Vaendral" hidden="false" id="cd25-bf1b-f4d9-7975" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Artefacts" hidden="false" id="3195-5a1c-3520-2db5" type="selectionEntryGroup" targetId="6502-887c-b695-528f" page="59" publicationId="30f0-6ecb-d1bf-eb3e"/>
+        <entryLink import="true" name="Artefacts" hidden="false" id="3195-5a1c-3520-2db5" type="selectionEntryGroup" targetId="6502-887c-b695-528f"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Command Group" hidden="false" id="237a-e7d5-c5a0-4ce4" publicationId="37fe-5fde-92c8-655e" page="31" defaultAmount="1">
@@ -203,7 +203,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Voutars" hidden="true" id="658b-dd66-25ee-6506" publicationId="37fe-5fde-92c8-655e" page="31">
+        <selectionEntry type="model" import="true" name="Marauders: Voutars" hidden="true" id="658b-dd66-25ee-6506" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -263,7 +263,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: White Witches" hidden="true" id="49b5-7315-e28c-1d1a" publicationId="37fe-5fde-92c8-655e" page="31">
+        <selectionEntry type="model" import="true" name="Marauders: White Witches" hidden="true" id="49b5-7315-e28c-1d1a" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -358,7 +358,7 @@
         <categoryLink name="Unique Unit Without Limits" hidden="false" id="343f-ee3f-c2e5-4689" targetId="10d2-30d7-d100-62ec" primary="true"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Krakkars" hidden="false" id="2670-9b7c-e482-5476" type="selectionEntry" targetId="1465-f9c2-054e-b91f" publicationId="37fe-5fde-92c8-655e" page="76"/>
+        <entryLink import="true" name="Krakkars" hidden="false" id="2670-9b7c-e482-5476" type="selectionEntry" targetId="1465-f9c2-054e-b91f"/>
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Gladiators of the Black Sun" hidden="false" id="12cc-38d7-a3c4-ed5a" publicationId="37fe-5fde-92c8-655e" page="77">
@@ -391,7 +391,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Gladiators of the Black Sun" hidden="true" id="111d-4660-676e-2a56" publicationId="37fe-5fde-92c8-655e" page="77">
+        <selectionEntry type="model" import="true" name="Marauders: Gladiators of the Black Sun" hidden="true" id="111d-4660-676e-2a56" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -441,7 +441,7 @@
     </selectionEntry>
   </selectionEntries>
   <sharedRules>
-    <rule name="Born Warriors" id="0b70-851d-a958-a4de" hidden="false" publicationId="30f0-6ecb-d1bf-eb3e" page="88">
+    <rule name="Born Warriors" id="0b70-851d-a958-a4de" hidden="false" publicationId="37fe-5fde-92c8-655e" page="30">
       <description>The Vaendral army may re-roll any score of 1 or 6 obtained during Activation Roll.</description>
     </rule>
   </sharedRules>
@@ -485,7 +485,7 @@
         <categoryLink name="Vaendral" hidden="false" id="0597-19c5-5bfd-440f" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Zadukats" hidden="false" id="8a56-a080-a66c-0e65" type="selectionEntry" targetId="3a85-eb99-4ce9-37f1" publicationId="37fe-5fde-92c8-655e" page="79">
+    <entryLink import="true" name="Zadukats" hidden="false" id="8a56-a080-a66c-0e65" type="selectionEntry" targetId="3a85-eb99-4ce9-37f1">
       <categoryLinks>
         <categoryLink name="Mercenary Unit" hidden="false" id="1989-d044-57c0-bc69" targetId="4eea-ffdb-6cfc-9aa0" primary="true"/>
         <categoryLink name="Vaendral" hidden="false" id="6b66-539f-94ac-eded" targetId="a9ce-3085-5e84-d8c0" primary="false"/>
@@ -523,9 +523,9 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Agile Flight" id="94e6-dfd1-5507-bb7c" hidden="false" type="rule" targetId="ae73-be14-42e7-1290" publicationId="37fe-5fde-92c8-655e" page="76"/>
-        <infoLink name="Fearless" id="064e-87e8-f8ac-1e87" hidden="false" type="rule" targetId="94ec-74f8-3927-8a0a" publicationId="37fe-5fde-92c8-655e" page="76"/>
-        <infoLink name="Predator" id="cee7-4545-4f4c-cf72" hidden="false" type="rule" targetId="1e3d-b7eb-0c9f-2d12" page="76" publicationId="37fe-5fde-92c8-655e"/>
+        <infoLink name="Agile Flight" id="94e6-dfd1-5507-bb7c" hidden="false" type="rule" targetId="ae73-be14-42e7-1290"/>
+        <infoLink name="Fearless" id="064e-87e8-f8ac-1e87" hidden="false" type="rule" targetId="94ec-74f8-3927-8a0a"/>
+        <infoLink name="Predator" id="cee7-4545-4f4c-cf72" hidden="false" type="rule" targetId="1e3d-b7eb-0c9f-2d12"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Appendix" hidden="false" id="7857-46e8-a113-3aa8" targetId="3337-e6b7-f06f-9aec" primary="false"/>

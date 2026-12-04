@@ -69,17 +69,6 @@
         <categoryLink name="Hero" hidden="false" id="5a47-acdc-f0cc-f1b7" targetId="0b0b-5bbc-9d5e-9b0c" primary="false"/>
         <categoryLink name="Gaeldor" hidden="false" id="3da8-f837-ad78-dfe4" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
-      <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="New Entry" hidden="false" id="83b7-1c00-a1f1-67f9">
-          <profiles>
-            <profile name="Champion of Forest " typeId="88d9-934a-85e6-e7a3" typeName="Item" hidden="false" id="834b-5a46-7e9e-4b51">
-              <characteristics>
-                <characteristic name="Description" typeId="d8cb-c37d-4eab-001d">Before the battle, Champion of Forest allows the army to re-roll when rolling for terrain. When Champion of Forest is attached to a friendly unit engaged in combat, roll a D6 before the fight. A score of 3 or less means the unit gets +1 to S in this cycle.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-      </selectionEntries>
       <profiles>
         <profile name="Champion of Forest" typeId="c120-4b08-0021-a1b1" typeName="Ability" hidden="false" id="97a0-4209-4483-7c2b" publicationId="37fe-5fde-92c8-655e" page="35">
           <characteristics>
@@ -274,7 +263,7 @@
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="model" import="true" name="Marauders: Wild Creatures" hidden="true" id="74ec-dd4d-9168-e18e" publicationId="37fe-5fde-92c8-655e" page="35">
+        <selectionEntry type="model" import="true" name="Marauders: Wild Creatures" hidden="true" id="74ec-dd4d-9168-e18e" publicationId="37fe-5fde-92c8-655e" page="24">
           <costs>
             <cost name="Points" typeId="78f2-651d-2f2e-98bf" value="0"/>
             <cost name="Bases" typeId="4f83-a514-6b6a-5475" value="0"/>
@@ -433,27 +422,27 @@
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
-    <entryLink import="true" name="Beast Hunters" hidden="false" id="a363-f36a-afad-68f9" type="selectionEntry" targetId="991b-cd2b-4e73-0231" publicationId="37fe-5fde-92c8-655e" page="34">
+    <entryLink import="true" name="Beast Hunters" hidden="false" id="a363-f36a-afad-68f9" type="selectionEntry" targetId="991b-cd2b-4e73-0231">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="10d8-87d7-a0e0-9eb0" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Oduns" hidden="false" id="93f5-0819-4b7b-aaeb" type="selectionEntry" targetId="73f9-b91d-cca2-5c48" publicationId="37fe-5fde-92c8-655e" page="34">
+    <entryLink import="true" name="Oduns" hidden="false" id="93f5-0819-4b7b-aaeb" type="selectionEntry" targetId="73f9-b91d-cca2-5c48">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="8131-d209-6cfe-9f08" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Amazons on Spiders" hidden="false" id="abdf-d3ef-6afb-c9f3" type="selectionEntry" targetId="2da4-abe4-4334-3374" publicationId="37fe-5fde-92c8-655e" page="34">
+    <entryLink import="true" name="Amazons on Spiders" hidden="false" id="abdf-d3ef-6afb-c9f3" type="selectionEntry" targetId="2da4-abe4-4334-3374">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="55d8-20e2-39e7-41c4" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Voraks" hidden="false" id="7a53-7313-ac56-49d9" type="selectionEntry" targetId="b330-741a-7df8-a4d3" publicationId="37fe-5fde-92c8-655e" page="34">
+    <entryLink import="true" name="Voraks" hidden="false" id="7a53-7313-ac56-49d9" type="selectionEntry" targetId="b330-741a-7df8-a4d3">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="9969-026c-2b49-e6c8" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Half-Giants" hidden="false" id="736e-7b28-d10a-9b58" type="selectionEntry" targetId="de9f-fbf5-cf27-3781" publicationId="37fe-5fde-92c8-655e" page="34">
+    <entryLink import="true" name="Half-Giants" hidden="false" id="736e-7b28-d10a-9b58" type="selectionEntry" targetId="de9f-fbf5-cf27-3781">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="54c9-3f82-48ff-122a" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
@@ -462,7 +451,7 @@
         <modifier type="set" value="Marauders: Iron Oaks" field="name" affects="self.entries.27ca-a135-f9fd-2fd3"/>
       </modifiers>
     </entryLink>
-    <entryLink import="true" name="Slagors" hidden="false" id="3959-35cb-1e6d-4d27" type="selectionEntry" targetId="4752-506a-07a2-4520" publicationId="37fe-5fde-92c8-655e" page="34">
+    <entryLink import="true" name="Slagors" hidden="false" id="3959-35cb-1e6d-4d27" type="selectionEntry" targetId="4752-506a-07a2-4520">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="199b-c538-7dea-4671" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
@@ -476,7 +465,7 @@
         <categoryLink name="Gaeldor" hidden="false" id="a35b-2722-d990-12ed" targetId="8e47-50e0-8500-9a3e" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Oduns" hidden="false" id="e32c-e326-63da-1942" type="selectionEntry" publicationId="30f0-6ecb-d1bf-eb3e" page="65" targetId="73f9-b91d-cca2-5c48">
+    <entryLink import="true" name="Oduns" hidden="false" id="e32c-e326-63da-1942" type="selectionEntry" targetId="73f9-b91d-cca2-5c48">
       <categoryLinks>
         <categoryLink name="Gaeldor" hidden="false" id="23ac-977d-9809-443b" targetId="8e47-50e0-8500-9a3e" primary="false"/>
         <categoryLink name="Banner of the Ancient Forest: Old Ones" hidden="false" id="66a5-0782-3e65-c368" targetId="ad34-8c86-370d-3884" primary="false"/>
